@@ -3,16 +3,23 @@
 [Home Page](https://github.com/drnickmines/MinesDiffEQ/wiki)
 
 # First Order DEs
-## Intro to DEs
-
-[Theory]
-
-[Autonomous Equations]
+## Theory
 
 ## Solutions
 
 ## Applications
 
 # Second Order DEs
+## Theory
+
+## Solutions
+
+## Applications
+
 
 # Systems of DEs
+## Theory
+
+## Solutions
+
+## Applications
