@@ -1,4 +1,4 @@
-Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, population growth, epidemiology, etc. 
+Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, quantum mechanics, population growth, epidemiology, etc. 
 
 Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
 
