@@ -4,7 +4,7 @@ Our class will follow a pattern of theory/definitions, solution techniques, and 
 
 # Definitions
 
-##Differntial equations
+## Differential equations
 
 A <ins>Differential Equation</ins>, or DE is an equation with a derivative in it. Here are some examples:
 
@@ -32,6 +32,12 @@ An ODE has two variables. For $\large y'(x)+2y(x)=\sin(2x)$, the <ins>independen
 
 In addition to the ODE/PDE labels, we classify DEs according to <ins>order</ins> and <ins>linearity</ins>:
 
+The <ins>order</ins> of a DE is the order of the highest order derivative present in the DE. Examples:
+
+* $\large y''(t) + y'(t)y(t)^3=4$ is a second order DE
+* $\large \frac{d^3y}{dt^3}+\frac{dy}{dt}=e^{3t}$ is a third order DE
+
+A DE is linear if the _dependent variable_ and its derivatives appear linearly (meaning
 
 
 # The Goals
