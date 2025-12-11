@@ -47,11 +47,15 @@ Nonlinear:
 * $\large y''+3(y')^2+t^2y=\cos(t)$
 * $\large y'=\frac{2}{y}t$ 
 
+**Remember: it is only the dependent variable that determines whether a DE is linear or nonlinear. The independent variable plays no role here. **
+
 The following video shows what will be required of you in terms of classification of DEs:
 
 # The Goals
 
-Essentially, a DE gives us a relationship that is satisfied between a function and its derivatives. A primary goal of a differential equations class is to find all the functions that satify the given relationship. 
+Essentially, a DE gives us a relationship that is satisfied between a function and its derivatives. A primary goal of a differential equations class is to find all the functions that satify the given relationship. If a function satisfies the derivative relationship laid out in the DE, that function is called a <ins>solution</ins>. 
+
+We need to be able to determine whether a given function is a solution of a given DE. The following video provides an example of how this is done:
 
 # Section Outcomes
 
