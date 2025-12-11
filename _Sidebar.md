@@ -5,6 +5,8 @@
 # First Order DEs
 ## Theory
 
+[Section 1.1 Introduction and Definitions](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.1-Introduction-and-Definitions)
+
 ## Solutions
 
 ## Applications
