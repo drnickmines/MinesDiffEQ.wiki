@@ -1,3 +1,9 @@
+Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, population growth, epidemiology, etc. 
+
+Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
+
+# Definitions
+
 A <ins>Differential Equation</ins>, or DE is an equation with a derivative in it. Here are some examples:
 
 * $\large y'(t) + 3y(t) = \cos(t)$
@@ -15,5 +21,7 @@ A DE containing partial derivatives is called a <ins>Partial Differential Equati
 * $\large u_{xx}+u_{yy}+U_{zz}=0$
 
 In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
+
+# The Goals
 
 Essentially, a DE gives us a relationship that is satisfied between a function and its derivatives. A primary goal of a differential equations class is to find all the functions that satify the given relationship. 
