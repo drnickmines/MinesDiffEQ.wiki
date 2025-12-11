@@ -4,6 +4,8 @@ Our class will follow a pattern of theory/definitions, solution techniques, and 
 
 # Definitions
 
+##Differntial equations
+
 A <ins>Differential Equation</ins>, or DE is an equation with a derivative in it. Here are some examples:
 
 * $\large y'(t) + 3y(t) = \cos(t)$
@@ -21,6 +23,16 @@ A DE containing partial derivatives is called a <ins>Partial Differential Equati
 * $\large u_{xx}+u_{yy}+U_{zz}=0$
 
 In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
+
+## Variables
+
+An ODE has two variables. For $\large y'(x)+2y(x)=\sin(2x)$, the <ins>independent variable</ins> is $\large x$ and the <ins>dependent variable</ins> is $\large y$. 
+
+## Classifications
+
+In addition to the ODE/PDE labels, we classify DEs according to <ins>order</ins> and <ins>linearity</ins>:
+
+
 
 # The Goals
 
