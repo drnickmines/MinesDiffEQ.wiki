@@ -37,8 +37,17 @@ The <ins>order</ins> of a DE is the order of the highest order derivative presen
 * $\large y''(t) + y'(t)y(t)^3=4$ is a second order DE
 * $\large \frac{d^3y}{dt^3}+\frac{dy}{dt}=e^{3t}$ is a third order DE
 
-A DE is linear if the _dependent variable_ and its derivatives appear linearly (meaning
+A DE is <ins>linear</ins> if the _dependent variable_ and its derivatives appear linearly (meaning $\large y$, $\large y'$, $\large y''$, etc. appear only as terms like $\large c(t) y(t)$). A DE is <ins>nonlinear</ins> if it is not linear (it contains nonlinear combinations of the dependent variable such as $\large y^2$, $\large yy'$, $\large 1/y$, $\sin(y)$, $\large e^y$,etc.). Here are some examples of linear and nonlinear DEs:
 
+Linear:
+* $\large y''+3y'+t^2y=\cos(t)$ 
+* $\large y'=\frac{2}{t}y$ 
+
+Nonlinear:
+* $\large y''+3(y')^2+t^2y=\cos(t)$
+* $\large y'=\frac{2}{y}t$ 
+
+The following video shows what will be required of you in terms of classification of DEs:
 
 # The Goals
 
