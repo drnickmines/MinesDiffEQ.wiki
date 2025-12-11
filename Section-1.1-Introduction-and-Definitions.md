@@ -25,3 +25,16 @@ In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you
 # The Goals
 
 Essentially, a DE gives us a relationship that is satisfied between a function and its derivatives. A primary goal of a differential equations class is to find all the functions that satify the given relationship. 
+
+# Section Outcomes
+
+I can:
+* Identify the indpendent and dependent variables for an ODE
+* Work with either notation for a derivative ($\large y'(x)$ or $\large \frac{dy}{dt}$)
+* Determine the order of a DE
+* Determine whether a DE is linear or nonlinear
+* Show that a given function is a solution of a given DE
+
+# Other resources
+
+For more on this introduction, see https://openstax.org/books/calculus-volume-3/pages/2-1-vectors-in-the-plane
