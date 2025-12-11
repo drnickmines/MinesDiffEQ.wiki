@@ -1,5 +1,19 @@
-A <ins>Differential Equation</ins> is an equation with a derivative in it. Here are some examples:
+A <ins>Differential Equation</ins>, or DE is an equation with a derivative in it. Here are some examples:
 
 * $\large y'(t) + 3y(t) = \cos(t)$
 * $\large \frac{d^2y}{dx^2}+\left(\frac{dy}{dx}\right)^2=10$
 * $\large \frac{\partial u}{\partial t} =\frac{\partial^2 u}{\partial x^2}$
+
+As you can see, a DE can involve any number of derivatives, higher order derivatives, and partial derivatives. A DE containing regular, Calc I style derivatives is called an <ins>Ordinary Differential Equation</ins>, or ODE. Here are some ODEs:
+
+* $\large y''(t) - y'(t) + y(t) = 0$
+* $\large \frac{dy}{dx}=y(t)+e^t$
+
+A DE containing partial derivatives is called a <ins>Partial Differential Equation</ins>, or PDE. Here are some PDEs:
+
+* $\large \frac{\partial u}{\partial t}-u\frac{\partial u}{\partial x} = u^2$
+* $\large u_{xx}+u_{yy}+U_{zz}=0$
+
+In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
+
+Essentially, a DE gives us a relationship that is satisfied between a function and its derivatives. A primary goal of a differential equations class is to find all the functions that satify the given relationship. 
