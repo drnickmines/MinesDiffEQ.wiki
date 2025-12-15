@@ -1,5 +1,12 @@
 Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, quantum mechanics, population growth, epidemiology, etc. 
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/ed46c00b-900b-4042-b0c6-a0ea53e2c98b" alt="yfirst" width="400">
+
+<sup><sup>Image from: https://courses.lumenlearning.com/calculus3/chapter/double-integrals-over-nonrectangular-regions</sub></sub>
+</div>
+
 Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
 
 # Definitions
