@@ -42,7 +42,7 @@ Consider the IVP:
 * $\large y'=f(t,y)$
 * $\large y(t_0)=y_0$
 
-If the right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$, then the IVP has a unique solution (at least one some time interval containing $\large t_0$. 
+If the right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$, then the IVP has (exisatence) a unique solution (uniqueness) on some time interval containing $\large t_0$. 
 
 Note: $\large \frac{\partial f}{\partial y}$ is called the partial derivative of $\large f$ with respect to $\large y$. It is found by pretending $\large t$ is a constant and by taking a derivative with respect to $\large y$. This is the only part of Calc III in this course.
 
