@@ -34,7 +34,7 @@ Now, consider this example: $\large y'=t\sqrt{y}$ with $\large y(0)=0$
 
 STOP AND THINK: verify that both $\large y(t) = \frac{t^4}{16}$ and $\large y(t)=0$ are solutions of this IVP (that is, they satisfy both the DE and the IC). 
 
-We said that IVP typically have just one solution, but here's an IVP with at least two! We have existence but not uniqueness! Turns out, we are only guaranteed existence and uniqueness under certain conditions.
+We said that IVPs typically have just one solution, but here's an IVP with at least two! We have existence but not uniqueness! Turns out, we are only guaranteed existence and uniqueness under certain conditions.
 
 ## Existence/Uniqueness Theorem for First Order IVPs
 
