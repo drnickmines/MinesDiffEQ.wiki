@@ -1,24 +1,48 @@
-Let's drop a penny off the Empire State Building:
 
-We'd like to know how fast the penny is moving. In other we'd like to know $\large y'(t)$. But physics doesn't give us $\large y'(t)$, it gives us Newton's Second Law: $\large F(t)=ma(t)=my''(t)$. The free body diagram here is:
+Today, we will see one big definition and one big theorem.
 
-Air resistance is modeled as proportional to the velocity of the falling object ($\large y'(t)$), so we have a sum of our two forces:
+# Initial Value Problems
 
-$$\large ma(t) = mg-kv(t)$$
+We saw in Section 1.1 that DEs typically have infinitely many solutions. Here's a plot showing many of the infinitely many solutions that make up the general solution of a DE:
 
-Let's write that equation in terms of $\large v(t)$, since that's our quantity of interest.
+How can we know which solution is the solution we care about? Notice that in the plot above, no one solution crosses over another. If we pick any $\large (x,y)$ point, there is only one solution that passes through that point. This fact motivates the following definition:
 
-$$\large v'(t) = g-\frac{k}{m}v(t)$$
+An <ins> Initial Value Problem</ins> (IVP) consists of two things:
 
-Now, say we know $\large \frac{k}{m}=\frac{1}{5}$, then our DE is
+1. A differential equation
+2. A point $\large (t_0,y_0)$ that the solution must pass through, called an <ins>initial condition</ins> or IC
 
-$$\large v'(t) = 9.8-\frac{1}{5}v(t)$$
+A solution of an IVP is a function that (1) satisfies the DE and (2) goes through the given point.
 
-STOP AND THINK: Classify this DE (order and linearity)
+Here are a few examples of IVPs:
 
-<details>
-  <summary>Click to expand and reveal content</summary>
+* $\large y'=-3y+\cos(t)$ with $\large y(0)=1$ (so, we seek a function that passes through the point $\large(0,1)$)
+* $\large y'+y=0$ with $\large y(3)=10$ (note: the IC doesn't have to be for $\large t=0$, despite the word "initial")
+* $\large y''+3y'+4y=7$ with $\large y(0)=1$ and $\large y'(0)=3$ (note: a second order DE requires two ICs!)
 
-#### Answer: It's first order and linear
+Typically, a DE has infinitely many solutions, and an IVP typically has just one (the one member of the general solution that passes through the given point).
 
+The following video shows how to use ICs to find, from the general solution, the one solution of an IVP:
+
+# Existence/Uniqueness
+
+Please watch this short video about why we care about theory in DiffEQ.
+
+With IVPs, we want to know that solutions exist before we go searching for them. That is, we care about *existence* of a solution. We also want to know, if we have a solution, that it is the only solution. This is called *uniqueness*. 
+
+Now, consider this example: $\large y'=t\sqrt{y}$ with $\large y(0)=0$
+
+STOP AND THINK: verify that both $\large y(t) = \frac{t^4}{16}$ and $\large y(t)=0$ are solutions of this IVP (that is, they satisfy both the DE and the IC). 
+
+We said that IVP typically have just one solution, but here's an IVP with at least two! We have existence but not uniqueness! Turns out, we are only guaranteed existence and uniqueness under certain conditions.
+
+##<ins>Exitence/Uniqueness Theorem for First Order IVPs</ins>
+
+Consider the IVP:
+* $\large y'=f(t,y)$
+* $\large y(t_0)=y_0$
+
+If the right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0$)$, then the IVP has a unique solution (at least one some time interval containing $\large t_0$. 
+
+The following video shows how to use this theorem.
 
