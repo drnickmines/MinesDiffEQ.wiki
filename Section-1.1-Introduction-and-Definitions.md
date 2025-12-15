@@ -24,6 +24,10 @@ A DE containing partial derivatives is called a <ins>Partial Differential Equati
 
 In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
 
+The most famous DE of all time is Newton's Second Law:
+
+$$\large F = ma=mx''(t)$$
+
 ## Variables
 
 An ODE has two variables. For $\large y'(x)+2y(x)=\sin(2x)$, the <ins>independent variable</ins> is $\large x$ and the <ins>dependent variable</ins> is $\large y$. 
