@@ -7,7 +7,7 @@
 
 [Section 1.1 Introduction and Definitions](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.1-Introduction-and-Definitions)
 
-[Section 1.2 Initial Value Problems] (https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.2-Initial-Value-Problems)
+[Section 1.2 Initial Value Problems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.2-Initial-Value-Problems)
 
 ## Solutions
 
