@@ -48,4 +48,9 @@ Note: $\large \frac{\partial f}{\partial y}$ is called the partial derivative of
 
 The following video shows how to use this theorem.
 
+# Section Outcomes
+
+I can:
+* Find the solution of an IVP given the general solution of the DE and the ICs.
+* Use the existence/uniqueness theorem to determine whether an IVP is guaranteed to have a unique solution.
 
