@@ -105,7 +105,3 @@ I can:
 * Determine the order of a DE
 * Determine whether a DE is linear or nonlinear
 * Show that a given function is a solution of a given DE
-
-# Other resources
-
-For more on this introduction, see https://openstax.org/books/calculus-volume-3/pages/2-1-vectors-in-the-plane
