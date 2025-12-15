@@ -8,4 +8,6 @@ $$\large ma(t) = mg-kv(t)$$
 
 Let's write that equation in terms of $\large v(t)$, since that's our quantity of interest.
 
-$$\large mv'(t) = mg-kv(t) \text{ or } a(t) = g-\frac{k}{m}(t)$$
+$$\large mv'(t) = mg-kv(t) \text{   or   } v'(t) = g-\frac{k}{m}(t)$$
+
+
