@@ -36,7 +36,7 @@ STOP AND THINK: verify that both $\large y(t) = \frac{t^4}{16}$ and $\large y(t)
 
 We said that IVP typically have just one solution, but here's an IVP with at least two! We have existence but not uniqueness! Turns out, we are only guaranteed existence and uniqueness under certain conditions.
 
-##<ins>Exitence/Uniqueness Theorem for First Order IVPs</ins>
+##Exitence/Uniqueness Theorem for First Order IVPs
 
 Consider the IVP:
 * $\large y'=f(t,y)$
