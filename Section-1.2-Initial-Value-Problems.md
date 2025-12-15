@@ -8,6 +8,17 @@ $$\large ma(t) = mg-kv(t)$$
 
 Let's write that equation in terms of $\large v(t)$, since that's our quantity of interest.
 
-$$\large mv'(t) = mg-kv(t) \text{   or   } v'(t) = g-\frac{k}{m}(t)$$
+$$v'(t) = g-\frac{k}{m}v(t)$$
+
+Now, say we know $\large \frac{k}{m}=\frac{1}{5}$, then our DE is
+
+$$v'(t) = 9.8-\frac{1}{5}v(t)$$
+
+STOP AND THINK: Classify this DE (order and linearity)
+
+<details>
+  <summary>Click to expand and reveal content</summary>
+
+### Answer: It's first order and linear
 
 
