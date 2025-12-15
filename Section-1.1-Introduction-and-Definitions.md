@@ -18,6 +18,15 @@ The Schodinger equation is used to model all effects in quantum mechanics (such 
 <sup><sup>Image from: https://www.nature.com/articles/d41586-021-03476-5</sub></sub>
 </div>
 
+DEs are a common tool for modeling an epidemic, such as the covid outbreak modeled here:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b71b781e-14f7-4326-b572-68ec79ac14c3" alt="covidSIR" width="400">
+
+<sup><sup>Image from: https://www.medrxiv.org/content/10.1101/2020.06.01.20118893v3.full</sub></sub>
+</div>
+
 Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
 
 # Definitions
