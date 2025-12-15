@@ -1,10 +1,23 @@
-Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, quantum mechanics, population growth, epidemiology, etc. 
+Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, quantum mechanics, population growth, epidemiology, etc. Here are a few examples:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/ed46c00b-900b-4042-b0c6-a0ea53e2c98b" alt="yfirst" width="400">
+<img src="https://github.com/user-attachments/assets/ed46c00b-900b-4042-b0c6-a0ea53e2c98b" alt="aero" width="400">
 
-<sup><sup>Image from: https://courses.lumenlearning.com/calculus3/chapter/double-integrals-over-nonrectangular-regions</sub></sub>
+Fluid dynamimcs is modeled with the Navier Stokes equation, a partial differential equation. 
+
+<sup><sup>Image from: https://gqaviation.org/articles/f/basic-aerodynamics-of-an-aircraft-%7C-by-joshua-denton</sub></sub>
+</div>
+
+<img width="764" height="507" alt="quantumComputer" src= />
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/c84e591f-9427-412a-985f-b38fe00b29de" alt="quantComp" width="400">
+
+The Schodinger equation is used to model all effects in quantum mechanics (such as this quantim computer).
+
+<sup><sup>Image from: https://www.nature.com/articles/d41586-021-03476-5</sub></sub>
 </div>
 
 Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
