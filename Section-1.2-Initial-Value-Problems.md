@@ -16,7 +16,7 @@ A solution of an IVP is a function that (1) satisfies the DE and (2) goes throug
 
 Here are a few examples of IVPs:
 
-* $\large y'=-3y+\cos(t)$ with $\large y(0)=1$ (so, we seek a function that passes through the point $(0,1)$)
+* $\large y'=-3y+\cos(t)$ with $\large y(0)=1$ (so, we seek a function that passes through the point (0,1))
 * $\large y'+y=0$ with $\large y(3)=10$ (note: the IC doesn't have to be for $\large t=0$, despite the word "initial")
 * $\large y''+3y'+4y=7$ with $\large y(0)=1$ and $\large y'(0)=3$ (note: a second order DE requires two ICs!)
 
