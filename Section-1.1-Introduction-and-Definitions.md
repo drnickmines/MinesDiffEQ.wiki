@@ -26,11 +26,11 @@ In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you
 
 The most famous DE of all time is Newton's Second Law:
 
-$$\large F = ma=mx''(t)$$
+$$\large F(t) = ma(t)=mx''(t)$$
 
 ## Variables
 
-An ODE has two variables. For $\large y'(x)+2y(x)=\sin(2x)$, the <ins>independent variable</ins> is $\large x$ and the <ins>dependent variable</ins> is $\large y$. 
+An ODE has two variables. For $\large y'(x)+2y(x)=\sin(2x)$, the <ins>independent variable</ins> is $\large x$ and the <ins>dependent variable</ins> is $\large y$. The dependent variable is also known as the <ins>solution</ins> of the DE.
 
 ## Classifications
 
@@ -55,11 +55,22 @@ Nonlinear:
 
 The following video shows what will be required of you in terms of classification of DEs:
 
-# The Goals
+# The Goal of many DiffEQ problems
 
-Essentially, a DE gives us a relationship that is satisfied between a function and its derivatives. A primary goal of a differential equations class is to find all the functions that satify the given relationship. If a function satisfies the derivative relationship laid out in the DE, that function is called a <ins>solution</ins>. 
+A DE tells us about how quantities change. Essentially, a DE gives us a relationship that is satisfied between a function, its derivatives, and an independent variable. A primary goal of a differential equations class is to find all the functions that satify the given relationship. If a function satisfies the derivative relationship laid out in the DE, that function is called a <ins>solution</ins>. 
+
+The goal is summarized below:
+
+* Given: information about $\large y'$ (or $\large y''$ or $\large y'''$ or...)
+* Goal: find $\large y(t)$ itself
+
+Consider this example:
+
+We drop an object. What do we know about it? Do we know $\large y(t)$, it's position at any given time? No! Physics does not directly give us the position of the object, it only gives us the acceleration: $\large y''(t)=-g$. This is a DE! We'd like to take this information about derivatives of $\large y(t)$ and get back to $\large y(t)$ itself.
 
 We need to be able to determine whether a given function is a solution of a given DE. The following video provides an example of how this is done:
+
+In the video, we see that $\large y(t) = te^t$ is a solution of the DE $\large y''=2y'-y$. We could also show that $\large y(t)=0$ is a solution. So is $\large y(t) = ae^t+bte^t$ for any constants $\large a$ and $\large b$. _In general, a DE will have infinitely many solutions_, but they are often all of the same form (in this case, all solutions are of the form $\large y(t) = ae^t+bte^t$). We call this general form the <ins>general solution</ins>. 
 
 # Section Outcomes
 
