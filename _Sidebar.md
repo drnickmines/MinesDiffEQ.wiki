@@ -11,6 +11,8 @@
 
 ### Solutions
 
+[Section 2.1 Solutions without Solutions](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.1-Solutions-without-Solutions)
+
 ### Applications
 
 [Section 1.3 First Order Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.3-Applications-(Models))
