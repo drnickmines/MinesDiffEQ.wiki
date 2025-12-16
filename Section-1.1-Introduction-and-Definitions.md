@@ -27,6 +27,11 @@ DEs are a common tool for modeling an epidemic, such as the covid outbreak model
 <sup><sup>Image from: https://www.medrxiv.org/content/10.1101/2020.06.01.20118893v3.full</sub></sub>
 </div>
 
+>[!NOTE]
+>The most famous DE of all time is Newton's Second Law:
+>$$\large F(t) = ma(t)=mx''(t)$$
+
+
 Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
 
 # Definitions
@@ -50,10 +55,6 @@ A DE containing partial derivatives is called a <ins>Partial Differential Equati
 * $\large u_{xx}+u_{yy}+U_{zz}=0$
 
 In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
-
-The most famous DE of all time is Newton's Second Law:
-
-$$\large F(t) = ma(t)=mx''(t)$$
 
 ## Variables
 
