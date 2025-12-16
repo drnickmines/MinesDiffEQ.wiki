@@ -10,7 +10,7 @@ How can we know which solution is the solution we care about? Notice that in the
 > **An <ins>Initial Value Problem</ins> (IVP)** consists of two things:
 >
 > 1. A differential equation  
-> 2. A point $\large (t_0, y_0)$ that the solution must pass through, called an  
+> 2. A point $\large (t_0, y_0)$ the solution must pass through, called an  
 >    <ins>initial condition</ins> (IC)
 >
 > A solution of an IVP is a function that  
