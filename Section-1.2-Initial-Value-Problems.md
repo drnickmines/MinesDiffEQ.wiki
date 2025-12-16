@@ -3,7 +3,7 @@ Today, we will see one big definition and one big theorem.
 
 # Initial Value Problems
 
-We saw in Section 1.1 that DEs typically have infinitely many solutions. Here's a plot showing many of the infinitely many solutions that make up the general solution of a DE:
+We saw in Section 1.1 that DEs typically have infinitely many solutions. Here's a plot showing many of the infinitely many solutions that make up the general solution of $\large 2y'+ty=2$:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
