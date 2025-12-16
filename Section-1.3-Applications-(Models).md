@@ -13,6 +13,26 @@ $$\large P'(t) = kP(t)$$
 
 In English, the equation above reads: "The rate of change of the population at time $\large t$ is proportional to the population itself at time $\large t$." 
 
+In general, units can be helpful in understanding terms. Say we are modeling the human population of a nation. The units of $\large P'(t)$ are people/day. The units of $\large P(t)$ are people. Since the units of the left hand side and the right hand side of an equation must match, we know the units of $\large k$ are 1/day. 
+
+What if we slightly modify our DE to $\large P'(t)=kP(t)+100$. What are the units of the 100? What does that term represent?
+
+<details>
+  <summary>Click to see the answers</summary>
+
+
+<p>&nbsp;</p>
+
+  <div align="center">
+
+The units of the 100 would be people/day. Since that term creates a constant increase to the rate of change, it could represent immigration (the influx of people per day).
+
+  </div>
+
+<p>&nbsp;</p>
+</details>
+
+
 # Decay
 
 What if a quantity decays in proportion to the amount present? We get
@@ -41,4 +61,24 @@ See if you can turn the sentence above into a DE...
 
 <p>&nbsp;</p>
 </details>
+
+# Epidemiology Model
+
+Many of the models used in epidemiology (by the CDC, for example) are DEs. Here, we'll look at a very simple one. 
+
+Let's have $\large y(t)$ represent the number of people infected with a disease at time $\large t$. Let $\large N$ be the size of the population of interest. Then $\large x(t)=N-y(t)$ is the number of people _not_ infected.
+
+How does disease spread? When a member of the $\large y(t)$ infected population comes into contact with a member of the $\large x(t)$ healthy population, there's a chance of infection. We model these interactions with a product, as shown:
+
+$$\large y'(t) = kx(t)y(t)$$
+
+In English, this equation reads "The read of change of the infected population (in new cases per day) is proportional to the number of interactions between the healthy and infected populations."
+
+This model has two dependent variables in it, $\large x(t)$ and $\large y(t)$. We can fix this, since we know $\large x(t)=N-y(t)$:
+
+$$\large y'(t) = ky(t)(N-y(t))$$
+
+
+
+
  
