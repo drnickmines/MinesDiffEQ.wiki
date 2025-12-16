@@ -97,7 +97,9 @@ We drop an object. What do we know about it? Do we know $\large y(t)$, it's posi
 
 We need to be able to determine whether a given function is a solution of a given DE. The following video provides an example of how this is done:
 
-In the video, we see that $\large y(t) = te^t$ is a solution of the DE $\large y''=2y'-y$. We could also show that $\large y(t)=0$ is a solution. So is $\large y(t) = ae^t+bte^t$ for any constants $\large a$ and $\large b$ (try it!). _In general, a DE will have infinitely many solutions_, but they are often all of the same form (in this case, all solutions are of the form $\large y(t) = ae^t+bte^t$). We call this general form the <ins>general solution</ins>. 
+In the video, we see that $\large y(t) = te^t$ is a solution of the DE $\large y''=2y'-y$. We could also show that $\large y(t)=4e^t$ is a solution. So is $\large y(t)= -2te^t$. In fact, $\large y(t) = ae^t+bte^t$ is a solution for _any_ constants $\large a$ and $\large b$ (try it!). 
+
+_In general, a DE will have infinitely many solutions_, but they are often all of the same form (in this case, all solutions are of the form $\large y(t) = ae^t+bte^t$). We call this general form the <ins>general solution</ins>. 
 
 # Section Outcomes
 
