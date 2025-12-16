@@ -5,6 +5,11 @@ Today, we will see one big definition and one big theorem.
 
 We saw in Section 1.1 that DEs typically have infinitely many solutions. Here's a plot showing many of the infinitely many solutions that make up the general solution of a DE:
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/c1a009f0-8746-4d7b-85da-c099e74ff8c5" alt="genSol" width="400">
+</div>
+
 How can we know which solution is the solution we care about? Notice that in the plot above, no one solution crosses over another. If we pick any $\large (x,y)$ point, there is only one solution that passes through that point. This fact motivates the following definition:
 
 > **An <ins>Initial Value Problem</ins> (IVP)** consists of two things:
