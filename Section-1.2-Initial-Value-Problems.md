@@ -42,9 +42,13 @@ Consider the IVP:
 * $\large y'=f(t,y)$
 * $\large y(t_0)=y_0$
 
-If the right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$, then the IVP has (exisatence) a unique solution (uniqueness) on some time interval containing $\large t_0$. 
+Conditions: The right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$
+Conclusion: The IVP has (exisatence) a unique solution (uniqueness) on some time interval containing $\large t_0$. 
 
-Note: $\large \frac{\partial f}{\partial y}$ is called the partial derivative of $\large f$ with respect to $\large y$. It is found by pretending $\large t$ is a constant and by taking a derivative with respect to $\large y$. This is the only part of Calc III in this course.
+Notes: 
+1. If one of the conditions is not met, say $\large f(t,y)$ is not continuous at $\large (t_0,y_0)$, there still may be a unique solution; it just isn't guaranteed by the theorem. 
+2. The conditions involve $\large f(t,y)$, the right hand side of the DE. That is the function we check. 
+3. $\large \frac{\partial f}{\partial y}$ is called the partial derivative of $\large f$ with respect to $\large y$. It is found by pretending $\large t$ is a constant and by taking a derivative with respect to $\large y$. This is the only part of Calc III in this course.
 
 The following video shows how to use this theorem.
 
