@@ -9,7 +9,7 @@ Newton's 2nd Law $\large F = mx''$ is a mathematical model attempting to describ
 
 How do popoulations grow? If there are a lot of people, the population grows quickly. If there are few people, it grows slowly. With this in mind, we model population growth rates as proportional to the population:
 
-$$P'(t) = kP(t)$$
+$$\large P'(t) = kP(t)$$
 
 In English, the equation above reads: "The rate of change of the population at time $\large t$ is proportional to the population itself at time $\large t$." 
 
@@ -17,7 +17,7 @@ In English, the equation above reads: "The rate of change of the population at t
 
 What if a quantity decays in proportion to the amount present? We get
 
-$$P'(t) = -kP(t)$$
+$$\large P'(t) = -kP(t)$$
 
 This may model radioactive decay, the amount of medicine in the bloodstream, or the charge on a capacitor.
 
@@ -29,6 +29,6 @@ See if you can turn the sentence above into a DE...
 
 <details>
   <summary>Click to expand details</summary>
-  ### Hidden Section Header
+  ### Newton's Law of Heating
   $$\large T'(t)=k\left(T(t)-T_{surroundings}\right)$$
  
