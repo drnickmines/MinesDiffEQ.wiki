@@ -13,9 +13,7 @@ How can we know which solution is the solution we care about? Notice that in the
 > 2. A point $\large (t_0, y_0)$ the solution must pass through, called an  
 >    <ins>initial condition</ins> (IC)
 >
-> A solution of an IVP is a function that  
-> (1) satisfies the differential equation and  
-> (2) goes through the given point.
+> A solution of an IVP is a function that (1) satisfies the differential equation and (2) goes through the given point.
 
 Here are a few examples of IVPs:
 
