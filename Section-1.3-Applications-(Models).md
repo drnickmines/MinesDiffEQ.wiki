@@ -13,7 +13,7 @@ $$\large P'(t) = kP(t)$$
 
 In English, the equation above reads: "The rate of change of the population at time $\large t$ is proportional to the population itself at time $\large t$." 
 
-# Decay
+#Decay
 
 What if a quantity decays in proportion to the amount present? We get
 
@@ -21,7 +21,7 @@ $$\large P'(t) = -kP(t)$$
 
 This may model radioactive decay, the amount of medicine in the bloodstream, or the charge on a capacitor.
 
-# Newton's Law of Heating/Cooling
+#Newton's Law of Heating/Cooling
 
 Newton hypothesized that the temperature of an object will grow/decay at a rate proportional to the _difference_ between the temperature of the object and the temperature of its surroundings. 
 
@@ -29,6 +29,6 @@ See if you can turn the sentence above into a DE...
 
 <details>
   <summary>Click to expand details</summary>
-  ### Newton's Law of Heating
+  ###Newton's Law of Heating
   $$\large T'(t)=k\left(T(t)-T_{surroundings}\right)$$
  
