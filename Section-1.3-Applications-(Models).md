@@ -76,6 +76,24 @@ This model has two dependent variables in it, $\large x(t)$ and $\large y(t)$. W
 
 $$\large y'(t) = ky(t)(N-y(t))$$
 
+>[!NOTE]
+>This is the first of our models that is nonlinear!
+
+# Tank Mixing
+
+There is a problem that is universal in Intro DiffEQ. It is beloved by all! Read the following tank mixing problem description:
+
+We pour brine (saltwater) with a concentration of 2 lbs/gallon into a 300 gallon mixing tank at a rate of 4 gallons per minute. The solution is well mixed, and we drain the solution out of the bottom of the tank at a rate of 4 gallons/minute. Find a DE model for $\large A(t)$, the amount of salt (in lbs) present in the tank at time $\large t$. 
+
+The following video will outline how to do this tank mixing problem. 
+
+# Section Outcomes
+
+I can:
+* Recall and write any of first order models described in this section
+* Interpret the terms of these first order models
+* Formulate the model (DE) for a tank mixing prolbem
+
 
 
 
