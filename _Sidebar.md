@@ -3,29 +3,29 @@
 [Home Page](https://github.com/drnickmines/MinesDiffEQ/wiki)
 
 # First Order DEs
-## Theory
+### Theory
 
 [Section 1.1 Introduction and Definitions](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.1-Introduction-and-Definitions)
 
 [Section 1.2 Initial Value Problems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.2-Initial-Value-Problems)
 
-## Solutions
+### Solutions
 
-## Applications
+### Applications
 
 [Section 1.3 First Order Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.3-Applications-(Models))
 
 # Second Order DEs
-## Theory
+### Theory
 
-## Solutions
+### Solutions
 
-## Applications
+### Applications
 
 
 # Systems of DEs
-## Theory
+### Theory
 
-## Solutions
+### Solutions
 
-## Applications
+### Applications
