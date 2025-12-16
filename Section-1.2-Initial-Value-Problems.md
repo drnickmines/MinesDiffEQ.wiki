@@ -38,20 +38,18 @@ Now, consider this example: $\large y'=t\sqrt{y}$ with $\large y(0)=0$. It is tr
 We said that IVPs typically have just one solution, but here's an IVP with at least two! We have existence but not uniqueness! Turns out, we are only guaranteed existence and uniqueness under certain conditions.
 
 ## Existence/Uniqueness Theorem for First Order IVPs
-
-> The existence/uniqueness theorem:
+The existence/uniqueness theorem:
 
 >The setting: we have a first order IVP:
 >* $\large y'=f(t,y)$
 >* $\large y(t_0)=y_0$
-
 >Conditions: The right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$
 >Conclusion: The IVP has (exisatence) a unique solution (uniqueness) on some time interval containing $\large t_0$. 
 
-Notes: 
-1. If one of the conditions is not met, say $\large f(t,y)$ is not continuous at $\large (t_0,y_0)$, there still may be a unique solution; it just isn't guaranteed by the theorem. 
-2. The conditions involve $\large f(t,y)$, the right hand side of the DE. That is the function we check. 
-3. $\large \frac{\partial f}{\partial y}$ is called the partial derivative of $\large f$ with respect to $\large y$. It is found by pretending $\large t$ is a constant and by taking a derivative with respect to $\large y$. This is the only part of Calc III in this course.
+>[!NOTE]
+>1. If one of the conditions is not met, say $\large f(t,y)$ is not continuous at $\large (t_0,y_0)$, there still may be a unique solution; it just isn't guaranteed by the theorem. 
+>2. The conditions involve $\large f(t,y)$, the right hand side of the DE. That is the function we check. 
+>3. $\large \frac{\partial f}{\partial y}$ is called the partial derivative of $\large f$ with respect to $\large y$. It is found by pretending $\large t$ is a constant and by taking a derivative with respect to $\large y$. This is the only part of Calc III in this course.
 
 The following video shows how to use this theorem.
 
