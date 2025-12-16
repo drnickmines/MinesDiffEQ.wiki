@@ -13,6 +13,8 @@
 
 ## Applications
 
+[Section 1.3 First Order Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.3-Applications-(Models))
+
 # Second Order DEs
 ## Theory
 
