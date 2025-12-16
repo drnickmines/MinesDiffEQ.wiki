@@ -28,7 +28,7 @@ The following video shows how to use ICs to find, from the general solution, the
 
 Please watch this short video about why we care about theory in DiffEQ.
 
-With IVPs, we want to know that solutions exist before we go searching for them. That is, we care about *existence* of a solution. We also want to know, if we have a solution, that it is the only solution. This is called *uniqueness*. 
+With IVPs, we want to know that solutions exist before we go searching for them. That is, we care about <ins>existence</ins> of a solution. We also want to know, if we have a solution, that it is the only solution. This is called <ins>uniqueness</ins>. 
 
 Now, consider this example: $\large y'=t\sqrt{y}$ with $\large y(0)=0$
 
