@@ -95,12 +95,9 @@ $$\large y'(t) = ky(t)(N-y(t))$$
 
 # Tank Mixing
 
-<img width="718" height="555" alt="xkcd" src="https://github.com/user-attachments/assets/32a27474-6c9c-4cca-90b4-3c1945537b51" />
-
-
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/32a27474-6c9c-4cca-90b4-3c1945537b51" alt="tank" width="300">
+<img src="https://github.com/user-attachments/assets/32a27474-6c9c-4cca-90b4-3c1945537b51" alt="tank" width="400">
 
 <sup><sup>Image from: https://xkcd.com/2974/</sub></sub>
 </div>
