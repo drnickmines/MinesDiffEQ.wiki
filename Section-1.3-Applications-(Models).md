@@ -30,10 +30,15 @@ See if you can turn the sentence above into a DE...
 <details>
   <summary>Click to see the DE</summary>
 
+
+<p>&nbsp;</p>
+
   <div align="center">
 
   $$\large T'(t)=k\left(T(t)-T_{\text{surroundings}}\right)$$
 
   </div>
+
+<p>&nbsp;</p>
 </details>
  
