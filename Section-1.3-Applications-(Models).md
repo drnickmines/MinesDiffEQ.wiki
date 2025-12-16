@@ -14,6 +14,7 @@ $$\large P'(t) = kP(t)$$
 In English, the equation above reads: "The rate of change of the population at time $\large t$ is proportional to the population itself at time $\large t$." 
 
 ### Units
+
 In general, units can be helpful in understanding terms. Say we are modeling the human population of a nation. The units of $\large P'(t)$ are people/day. The units of $\large P(t)$ are people. Since the units of the left hand side and the right hand side of an equation must match, we know the units of $\large k$ are 1/day. 
 
 What if we slightly modify our DE to $\large P'(t)=kP(t)+100$. What are the units of the 100? What does that term represent?
