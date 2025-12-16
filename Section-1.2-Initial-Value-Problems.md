@@ -30,9 +30,7 @@ Please watch this short video about why we care about theory in DiffEQ.
 
 With IVPs, we want to know that solutions exist before we go searching for them. That is, we care about <ins>existence</ins> of a solution. We also want to know, if we have a solution, that it is the only solution. This is called <ins>uniqueness</ins>. 
 
-Now, consider this example: $\large y'=t\sqrt{y}$ with $\large y(0)=0$
-
-STOP AND THINK: verify that both $\large y(t) = \frac{t^4}{16}$ and $\large y(t)=0$ are solutions of this IVP (that is, they satisfy both the DE and the IC). 
+Now, consider this example: $\large y'=t\sqrt{y}$ with $\large y(0)=0$. It is true (verify this!) that both $\large y(t) = \frac{t^4}{16}$ and $\large y(t)=0$ are solutions of this IVP (that is, they satisfy both the DE and the IC). 
 
 We said that IVPs typically have just one solution, but here's an IVP with at least two! We have existence but not uniqueness! Turns out, we are only guaranteed existence and uniqueness under certain conditions.
 
