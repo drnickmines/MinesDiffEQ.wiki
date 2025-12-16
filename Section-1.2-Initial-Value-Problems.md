@@ -7,7 +7,15 @@ We saw in Section 1.1 that DEs typically have infinitely many solutions. Here's 
 
 How can we know which solution is the solution we care about? Notice that in the plot above, no one solution crosses over another. If we pick any $\large (x,y)$ point, there is only one solution that passes through that point. This fact motivates the following definition:
 
-[!NOTE]
+<div style="border: 1px solid #ddd; padding: 10px; border-radius: 5px; background-color: #f9f9f9;">
+An <ins> Initial Value Problem</ins> (IVP) consists of two things:
+
+1. A differential equation
+2. A point $\large (t_0,y_0)$ that the solution must pass through, called an <ins>initial condition</ins> or IC
+
+A solution of an IVP is a function that (1) satisfies the DE and (2) goes through the given point.
+</div>
+
 An <ins> Initial Value Problem</ins> (IVP) consists of two things:
 
 1. A differential equation
