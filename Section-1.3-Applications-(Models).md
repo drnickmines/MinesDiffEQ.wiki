@@ -25,11 +25,7 @@ What if we slightly modify our DE to $\large P'(t)=kP(t)+100$. What are the unit
 
 <p>&nbsp;</p>
 
-  <div align="center">
-
 The units of the 100 would be people/day. Since that term creates a constant increase to the rate of change, it could represent immigration (the influx of people per day).
-
-  </div>
 
 <p>&nbsp;</p>
 </details>
