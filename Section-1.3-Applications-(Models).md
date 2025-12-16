@@ -7,6 +7,13 @@ Newton's 2nd Law $\large F = mx''$ is a mathematical model attempting to describ
 
 # Population Models
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b93fd398-9497-4f89-8ee7-d1cc92d443ec" alt="petri" width="200">
+
+<sup><sup>Image from: https://bostonmedsupply.com/complete-guide-to-petri-dishes-types-sizes-and-scientific-uses/</sub></sub>
+</div>
+
 How do popoulations grow? If there are a lot of people, the population grows quickly. If there are few people, it grows slowly. With this in mind, we model population growth rates as proportional to the population:
 
 $$\large P'(t) = kP(t)$$
@@ -40,6 +47,13 @@ $$\large P'(t) = -kP(t)$$
 This may model radioactive decay, the amount of medicine in the bloodstream, or the charge on a capacitor.
 
 # Newton's Law of Heating/Cooling
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/1396edba-bcb3-44da-b6ae-e4ed8bfab45e" alt="turkey" width="200">
+
+<sup><sup>Image from: https://h2qshop.com/blogs/malcoms-recipes/72-hour-smoked-turkey?srsltid=AfmBOorbkDhmvOE_SPXAtcAkkEW6JkrSJXKdU1s1VJmbMTUvatBRGjF_</sub></sub>
+</div>
 
 Newton hypothesized that the temperature of an object will grow/decay at a rate proportional to the _difference_ between the temperature of the object and the temperature of its surroundings. 
 
