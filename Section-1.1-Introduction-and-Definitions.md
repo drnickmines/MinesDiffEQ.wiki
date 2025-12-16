@@ -79,7 +79,8 @@ Nonlinear:
 * $\large y''+3(y')^2+t^2y=\cos(t)$
 * $\large y'=\frac{2}{y}t$ 
 
-**Remember: it is only the dependent variable that determines whether a DE is linear or nonlinear. The independent variable plays no role here.**
+>[!IMPORTANT]
+>Remember: it is only the dependent variable that determines whether a DE is linear or nonlinear. The independent variable plays no role here.
 
 The following video shows what will be required of you in terms of classification of DEs:
 
