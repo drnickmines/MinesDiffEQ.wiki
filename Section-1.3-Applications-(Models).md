@@ -95,6 +95,16 @@ $$\large y'(t) = ky(t)(N-y(t))$$
 
 # Tank Mixing
 
+<img width="718" height="555" alt="xkcd" src="https://github.com/user-attachments/assets/32a27474-6c9c-4cca-90b4-3c1945537b51" />
+
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/32a27474-6c9c-4cca-90b4-3c1945537b51" alt="tank" width="300">
+
+<sup><sup>Image from: https://xkcd.com/2974/</sub></sub>
+</div>
+
 There is a problem that is universal in Intro DiffEQ. It is beloved by all! Read the following tank mixing problem description:
 
 >We pour brine (saltwater) with a concentration of 2 lbs/gallon into a 300 gallon mixing tank at a rate of 4 gallons per minute. The solution is well mixed, and we drain the solution out of the bottom of the tank at a rate of 4 gallons/minute. Find a DE model for $\large A(t)$, the amount of salt (in lbs) present in the tank at time $\large t$. 
