@@ -19,10 +19,10 @@ We can represent each slope with an arrow in the direction of the slope. These a
 
 Now, we could do many more points this way, but it makes more sense to have a computer do this. When we plot the slope of the solution at many points, we call the picture a <ins>direction field</ins> or <ins>slope field<ins>.
 
-Here is the slope field for $\large y'=2x-y$:
+The site [Geogebra Slope Field Generator](https://www.geogebra.org/m/Pd4Hn4BR) will create a slope field for us, and it will also superimpose an approximation of the actual solution. This helps us see how the slope field can be used to visualize solutions even when we don't have solutions!
 
-<img width="800" height="800" alt="slopeField2" src="https://github.com/user-attachments/assets/cf320058-c918-4af2-b514-1ff545ba91be" />
+Here is an example from the Geogebra site for $\large y'=2x-y$:
 
-From the slope field, we can see the general behavior of solutions, even though we don't have the solution! 
+<img width="898" height="500" alt="slopeField2" src="https://github.com/user-attachments/assets/ac659b6d-87e4-4ea6-b0d6-299d75b9b541" />
 
 # Autonomous Equations, Phase Lines, and Stability
