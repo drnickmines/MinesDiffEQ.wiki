@@ -46,10 +46,12 @@ Steps 3 and 4 are shown in this video:
 
 Do we get a perfect representation of the solutions in this way? No! But we get a good idea of the qualitative behaviors of the solutions, which is often all we need. 
 
+In particular, we can know the limit as $\large t\to \infty$ for any solution if we know the IC. 
+
 ## Stability
 
-Just a word on our stability classifications. Let's say we have an equilibrium solution $\large y(t)=1$ (so, if our IC is $\large y(0)=1$, we'll stay with $\large y(t)=1$ for all time). Now, here's how to interpret stable vs. unstable classifications:
+Just a word on our stability classifications. Let's say we have an equilibrium solution $\large y(t)=1$ (so, if our IC is $\large y(0)=1$, we'll stay with $\large y(t)=1$ for all time). 
 
-* If we have an IC near $\large y(0)=1$, and if the solution stays near $\large y(t)=1$ for all $\large t$, the $large y(t)=1$ equilibrium solution is stable. 
-* If we have an IC near $\large y(0)=1$, and if the solution moves away from $\large y(t)=1$ as $\large t$# increases, the $large y(t)=1$ equilibrium solution is unstable. 
+* If we have an IC near $\large y(0)=1$, and if the solution stays near $\large y(t)=1$ for all $\large t$, the $\large y(t)=1$ equilibrium solution is <ins>stable</ins>. 
+* If we have an IC near $\large y(0)=1$, and if the solution moves away from $\large y(t)=1$ as $\large t$# increases, the $large y(t)=1$ equilibrium solution is <ins>unstable</ins>. 
 
