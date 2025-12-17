@@ -2,6 +2,11 @@
  
 [Home Page](https://github.com/drnickmines/MinesDiffEQ/wiki)
 
+# Review Material
+### Partial Fraction Decomposition
+
+### Integration
+
 # First Order DEs
 ### Theory
 
@@ -12,6 +17,8 @@
 ### Solutions
 
 [Section 2.1 Solutions without Solutions](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.1-Solutions-without-Solutions)
+
+[Section 2.2 Separation of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.2-Separation-of-Variables)
 
 ### Applications
 
