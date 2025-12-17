@@ -21,7 +21,7 @@ Now, we could do many more points this way, but it makes more sense to have a co
 
 The site [Geogebra Slope Field Generator](https://www.geogebra.org/m/Pd4Hn4BR) will create a slope field for us, and it will also superimpose an approximation of the actual solution. This helps us see how the slope field can be used to visualize solutions even when we don't have solutions!
 
-Here is an example from the Geogebra site for $\large y'=2x-y$:
+Here is an example from the Geogebra site for $\large y'=\cos(y)$:
 
 <img width="898" height="500" alt="slopeField2" src="https://github.com/user-attachments/assets/ac659b6d-87e4-4ea6-b0d6-299d75b9b541" />
 
