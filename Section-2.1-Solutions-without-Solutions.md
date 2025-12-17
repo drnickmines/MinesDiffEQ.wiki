@@ -6,7 +6,10 @@ The general form for a first order DE is $\large y'(t) = f(t,y)$. What does $\la
 
 Here's an example: $\large y'=t+\sqrt{y}$. We don't know the solution $\large y(t)$, but we know its slope $\large y'(t)$ at any point. Let's make a table of values:
 
+---------------------------------------
 |$\large (t,y)$ | slope $\large y'(t)$|
+---------------------------------------
+| (1,2)         | $2+\sqrt{1}=3$      |
 ---------------------------------------
 
 # Autonomous Equations, Phase Lines, and Stability
