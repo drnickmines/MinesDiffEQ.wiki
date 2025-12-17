@@ -8,7 +8,6 @@ Here's an example: $\large y'=t+\sqrt{y}$. We don't know the solution $\large y(
 
 | $(t,y)$ | slope $f'(t)=t+\sqrt{y}$ |
 | --- | --- |
-| --- | --- |
 | $(1,2)$ | $2+\sqrt{1}=3$ |
 | $(4,0)$ | $0+\sqrt{4}=2$ |
 | $(0,-3)$ | $-3+\sqrt{0}=-3$|
