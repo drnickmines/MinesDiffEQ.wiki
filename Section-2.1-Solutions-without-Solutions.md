@@ -23,7 +23,7 @@ The site [Geogebra Slope Field Generator](https://www.geogebra.org/m/Pd4Hn4BR) w
 
 Here is an example from the Geogebra site for $\large y'=\cos(y)$:
 
-<img width="898" height="500" alt="slopeField2" src="https://github.com/user-attachments/assets/ac659b6d-87e4-4ea6-b0d6-299d75b9b541" />
+<img width="700" alt="slopeField2" src="https://github.com/user-attachments/assets/ac659b6d-87e4-4ea6-b0d6-299d75b9b541" />
 
 # Autonomous Equations
 
