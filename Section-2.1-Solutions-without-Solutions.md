@@ -55,3 +55,11 @@ Just a word on our stability classifications. Let's say we have an equilibrium s
 * If we have an IC near $\large y(0)=1$, and if the solution stays near $\large y(t)=1$ for all $\large t$, the $\large y(t)=1$ equilibrium solution is <ins>stable</ins>. 
 * If we have an IC near $\large y(0)=1$, and if the solution moves away from $\large y(t)=1$ as $\large t$# increases, the $large y(t)=1$ equilibrium solution is <ins>unstable</ins>. 
 
+# Section Outcomes
+
+I can:
+* Match DEs to their slope fields
+* Find equilibrium solutions for autonomous equations
+* Sketch a phase line
+* Classify an equilibrium solution as stable, unstable, or semi-stable
+* Answer questions about solution behaviors based on a phase line analysis
