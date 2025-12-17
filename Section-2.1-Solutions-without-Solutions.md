@@ -53,7 +53,7 @@ In particular, we can know the limit as $\large t\to \infty$ for any solution if
 Just a word on our stability classifications. Let's say we have an equilibrium solution $\large y(t)=1$ (so, if our IC is $\large y(0)=1$, we'll stay with $\large y(t)=1$ for all time). 
 
 * If we have an IC near $\large y(0)=1$, and if the solution stays near $\large y(t)=1$ for all $\large t$, the $\large y(t)=1$ equilibrium solution is <ins>stable</ins>. 
-* If we have an IC near $\large y(0)=1$, and if the solution moves away from $\large y(t)=1$ as $\large t$# increases, the $large y(t)=1$ equilibrium solution is <ins>unstable</ins>. 
+* If we have an IC near $\large y(0)=1$, and if the solution moves away from $\large y(t)=1$ as $\large t$# increases, the $\large y(t)=1$ equilibrium solution is <ins>unstable</ins>. 
 
 # Section Outcomes
 
