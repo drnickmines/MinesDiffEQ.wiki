@@ -1,6 +1,6 @@
 In Chapter 2, we will learn four techniques for solving first order DEs. But first, it should be mentioned that many (most, even!) DEs cannot be solved! Today, we will study two ways in which we can find out about the behavior of a solution without knowing the solution.
 
-# Direction Fields
+# Slope Fields
 
 The general form for a first order DE is $\large y'(t) = f(t,y)$. What does $\large y'(t) = f(t,y)$ really tell us? It gives us the slope of the solution at any point! We can use this to know the directions the solutions go in.
 
@@ -25,4 +25,31 @@ Here is an example from the Geogebra site for $\large y'=\cos(y)$:
 
 <img width="898" height="500" alt="slopeField2" src="https://github.com/user-attachments/assets/ac659b6d-87e4-4ea6-b0d6-299d75b9b541" />
 
-# Autonomous Equations, Phase Lines, and Stability
+# Autonomous Equations
+
+In general, a first order DE looks like this: $\large y'=f(t,y)$. But remember our models from Section 1.3:
+
+* $\large y'=ky$
+* $\large T'=k(T-T_{\text{surrounding}})$
+* $\large y'=ky(N-y)$
+
+Notice, there are no explicit $\large t$'s in these DEs, just $\large y$'s! A DE with the form $\large y'=f(y)$ is called an <ins>autonomous</ins> DE. There is a process we can follow to get information about how solutions of autonomous DEs behave. The process has four steps:
+
+1. Find the equilibrium solutions
+2. Draw a phase line
+3. Classify the equilibriums solutions
+4. Sketch the family of solutions
+
+Steps 1 and 2 are illustrated in this video:
+
+Steps 3 and 4 are shown in this video:
+
+Do we get a perfect representation of the solutions in this way? No! But we get a good idea of the qualitative behaviors of the solutions, which is often all we need. 
+
+## Stability
+
+Just a word on our stability classifications. Let's say we have an equilibrium solution $\large y(t)=1$ (so, if our IC is $\large y(0)=1$, we'll stay with $\large y(t)=1$ for all time). Now, here's how to interpret stable vs. unstable classifications:
+
+* If we have an IC near $\large y(0)=1$, and if the solution stays near $\large y(t)=1$ for all $\large t$, the $large y(t)=1$ equilibrium solution is stable. 
+* If we have an IC near $\large y(0)=1$, and if the solution moves away from $\large y(t)=1$ as $\large t$# increases, the $large y(t)=1$ equilibrium solution is unstable. 
+
