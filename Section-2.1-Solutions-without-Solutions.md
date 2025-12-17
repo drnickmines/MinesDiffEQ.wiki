@@ -15,7 +15,7 @@ Here's an example: $\large y'=t+\sqrt{y}$. We don't know the solution $\large y(
 
 We can represent each slope with an arrow in the direction of the slope. These arrows point in the direction of the solution at that point:
 
-<img width="550" height="413" alt="slopeField" src="https://github.com/user-attachments/assets/b58cc728-d2d8-46fb-9cab-6489b430e893" />
+<img width="450" alt="slopeField" src="https://github.com/user-attachments/assets/b58cc728-d2d8-46fb-9cab-6489b430e893" />
 
 Now, we could do many more points this way, but it makes more sense to have a computer do this. When we plot the slope of the solution at many points, we call the picture a <ins>direction field</ins> or <ins>slope field<ins>.
 
