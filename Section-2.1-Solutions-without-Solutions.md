@@ -2,4 +2,4 @@ In Chapter 2, we will learn four techniques for solving first order DEs. But fir
 
 # Direction Fields
 
-# Autonomous Equations, Phase Lines, and Stability of Solutions
+# Autonomous Equations, Phase Lines, and Stability
