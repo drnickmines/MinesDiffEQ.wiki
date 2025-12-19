@@ -26,9 +26,9 @@ The steps are:
 Here's another example:
 
 >[!NOTE]
-* This is for _linear_ first order DEs only
-* Remember to make the coefficient of $\large y'$ a 1
-* We often end up using exponent/log rules in the integrating factor
+>* This is for _linear_ first order DEs only
+>* Remember to make the coefficient of $\large y'$ a 1
+>* We often end up using exponent/log rules in the integrating factor
 
 The exponent/log rules that come in handy are shown below:
 * $\large e^{\ln(t)}=t$
