@@ -8,6 +8,8 @@
 
 [Change of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Review:-change-of-variables-(u%E2%80%90sub))
 
+[Integration by Parts](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-by-Parts)
+
 # First Order DEs
 ### Theory
 
