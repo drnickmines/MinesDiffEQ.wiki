@@ -5,20 +5,23 @@ In this section, we will see a second approach for certain linear DEs. Why a sec
 
 The method is called the <ins>Method of Undetermined Coefficients</ins> or <ins>MUC</ins>. We can use it on equations of the form:
 
-$$\large y'+ay=q(t)$$
+$$\large y'+ay=f(t)$$
 
 >[!NOTE]
 >* The coefficient of the $\large y$ must be a _constant_, which is not true for linear DEs in general. 
->* The right hand side $\large q(t)$ must be an exponential function, a sine or cosine function, a polynomial, or some combination of those functions. 
+>* The right hand side $\large f(t)$ must be an exponential function, a sine or cosine function, a polynomial, or some combination of those functions. 
+>* It is once again important that we start _exactly_ in this form (so we may need to divide to make the coefficient of $\large y'$ a one).
 
-Ler's illustrate the method with an example: $\large 2y'+6y=e^{-t}$.
+The method breaks the general solution up into two parts: $\large y(t) = y_h(t)+y_p(t)$. 
 
-* Step 1: put the DE in standard form, $\large y'+3y=\frac{1}{2}e^{-t}$.
-* Step 2: the first part of the solution, which we call $\large y_h(t)$, is always $\large Ce^{-at}$. Here we have $\large y_h(t) = Ce^{-3t}$
-* Step 3: the second part of the solution, which we call $\large y_p(t)$, depends on what we have for the right hand side $\large q(t)$. We want something that could satisfy the DE. The video shows how we arrive at the fact that $\large y_p(t)$ must be an exponential function $\large Ae^{-t}$.
+* $\large $y_h(t)$ is called the <ins>homogeneous solution</ins>, and it is the general solution of $\large y'+ay=0$. It is always $\large y_h(t) = Ce^{-at}$. 
+* $\large $y_p(t)$ is called the <ins>particular solution</ins>, and MUC is a technique for finding it.
 
-Video
+In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$.
 
-* Step 4: plug $\large y_p(t) into the DE to see what value of $\large A$ (the undetermined coefficient) will work.
-* Step 5: our complete general solution is $\large y(t) = y_h(t)+y_p(t)$. In our example we have $\large y(t) = Ce^{-3t}+\frac{1}{4}e^{-t}$.
+We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table shows us the possibilities:
 
+|------|
+|$\large f(t)$|$\large y_p(t)$ form|
+|---|---|
+|------|
