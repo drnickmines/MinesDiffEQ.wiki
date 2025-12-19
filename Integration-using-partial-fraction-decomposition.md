@@ -14,5 +14,5 @@ Here are some other integrals that need this approach. They are shown along with
 
 * $\large \displaystyle\int\frac{3}{4x(5-x)}dx=\int\frac{A}{x}+\int\frac{B}{5-x}$
 * $\large \displaystyle\int\frac{1}{x(x^2+1)}dx=\int\frac{A}{x}+\int\frac{Bx+C}{x^2+1}$
-* $\large \displaystyle\int\frac{1}{x^2(x+1)}dx=\int\frac{A}{x}+\frac{B}{x^2}+\int\frac{C}{x+1}$
-* $\large \displaystyle\int\frac{7}{x(x^2-1)}dx=\int\frac{A}{x}+\int\frac{B}{x-1}+\frac{C}{x+1}$
+* $\large \displaystyle\int\frac{1}{x^2(x+1)}dx=\int\frac{A}{x}+\int\frac{B}{x^2}+\int\frac{C}{x+1}$
+* $\large \displaystyle\int\frac{7}{x(x^2-1)}dx=\int\frac{A}{x}+\int\frac{B}{x-1}+\int\frac{C}{x+1}$
