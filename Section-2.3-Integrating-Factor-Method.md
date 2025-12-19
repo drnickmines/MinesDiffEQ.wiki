@@ -37,7 +37,7 @@ The exponent/log rules that come in handy are shown below:
 * $\large e^{t+\ln(t)}=e^te^{\ln(t)}=te^t$
 * $\large e^{-2\ln(t)}=e^{\ln(t^{-2})}=\frac{1}{t^2}$
 
-#Method Selection
+# Method Selection
 
 We have two methods so far:
 
