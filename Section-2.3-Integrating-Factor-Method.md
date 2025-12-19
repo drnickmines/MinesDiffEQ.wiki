@@ -7,7 +7,7 @@ This method only works if we start _exactly_ in the general form shown above. If
 
 At the heart of the method is the definition of a function we call an <ins>integrating factor</ins>. Using the $\large p(t)$ from the DE listed above, the integrating factor is defined as:
 
-$$\large \displaystyle \mu(x) = e^{\int p(t)dt}$$
+$$\large \displaystyle \mu(t) = e^{\int p(t)dt}$$
 
 The method involves various integrals and relies on the following product rule from calculus:
 
