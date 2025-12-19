@@ -10,6 +10,8 @@
 
 [Integration by Parts](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-by-Parts)
 
+[Partial Fraction Decomposition](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-using-partial-fraction-decomposition)
+
 # First Order DEs
 ### Theory
 
