@@ -23,9 +23,10 @@
 
 [Section 2.1 Solutions without Solutions](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.1-Solutions-without-Solutions)
 
-[Section 2.2 Integrating Factor Method](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.3-Integrating-Factor-Method)
-
 [Section 2.2 Separation of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.2-Separation-of-Variables)
+
+[Section 2.3 Integrating Factor Method](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.3-Integrating-Factor-Method)
+
 
 ### Applications
 
