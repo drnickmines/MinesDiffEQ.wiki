@@ -27,6 +27,8 @@
 
 [Section 2.3 Integrating Factor Method](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.3-Integrating-Factor-Method)
 
+[Bonus Section: Method of Undetermined Coefficients](https://github.com/drnickmines/MinesDiffEQ/wiki/Bonus-Section:-The-Method-of-Undetermined-Coefficients-(MUC))
+
 
 ### Applications
 
