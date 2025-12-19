@@ -17,7 +17,7 @@ The method breaks the general solution up into two parts: $\large y(t) = y_h(t)+
 * $\large $y_h(t)$ is called the <ins>homogeneous solution</ins>, and it is the general solution of $\large y'+ay=0$. It is always $\large y_h(t) = Ce^{-at}$. 
 * $\large $y_p(t)$ is called the <ins>particular solution</ins>, and MUC is a technique for finding it.
 
-In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$.
+In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$:
 
 We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table includes examples to cover the possibilities we may encounter:
 
@@ -29,3 +29,19 @@ We see from the video that the processes is fairly formulaic, but we do need to 
 |$\large t^2e^{-t}$|$\large (At^2+Bt+C)e^{-t}$|
 |$\large t^2\sin(3t)$|$\large (At^2+Bt+C)\sin(3t)+(Dt^2+Et+F)\cos(3t)$|
 |$\large e^{-2t}+\sin(t)$|$\+large Ae^{-2t}+B\sin(t)+C\cos(t)$|
+
+Here's another example in a video:
+
+# The exception
+
+>[!WARNING]
+> There is one situation where the $\large y_p(t)$ form from the table is incorrect. If the form for $\large y_p(t)$ is already taken by $\large y_h(t)$, the $\large y_p(t)$ won't work! In this case, we need to add an extra $\large t$ to the $\large y_p(t)$ form, and then it will work out just fine.
+
+Here's an example of when and how we use the "extra t":
+
+# Section Outcomes
+
+I can:
+* Solve appropriate linear equations with MUC.
+* Know the proper form for $\large y_p(t)$, including cases where we need the extra t.
+
