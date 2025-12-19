@@ -26,6 +26,6 @@ We see from the video that the processes is fairly formulaic, but we do need to 
 |$\large e^{4t}$|$\large Ae^{4t}$|
 |$\large \sin(2t)$ or $\large \cos(2t)$|$\large A\sin(2t)+B\cos(2t)$|
 |$\large t^3$|$\large At^3+Bt^2+Ct+D$|
-|$\large t^2e^{-t}$|$\large (At^2+bt+C)e^{-t}$|
-|$\large t^2\sin(3t)$|$\large (At^2+bt+C)\sin(3t)+(At^2+bt+C)\cos(3t)$|
-|$\large e^{-2t}+\sin(t)$|$\large Ae^{-2t}+B\sin(t)+C\cos(t)$|
+|$\large t^2e^{-t}$|$\large (At^2+Bt+C)e^{-t}$|
+|$\large t^2\sin(3t)$|$\large (At^2+Bt+C)\sin(3t)+(Dt^2+Et+F)\cos(3t)$|
+|$\large e^{-2t}+\sin(t)$|$\+large Ae^{-2t}+B\sin(t)+C\cos(t)$|
