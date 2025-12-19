@@ -3,7 +3,6 @@
 [Home Page](https://github.com/drnickmines/MinesDiffEQ/wiki)
 
 # Review Material
-### Partial Fraction Decomposition
 
 ### Integration
 
