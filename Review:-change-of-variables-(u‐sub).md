@@ -7,11 +7,12 @@ Change of variables (or u-sub) is the first integration technique we learned in 
 Here's a video with an example to remind us of the process:
 
 <div align="center">
-      <a href="https://youtu.be/yBv77i_ADCw?si=CnbD6uye3J6FNbH2">
-     <img 
-      src="https://youtu.be/yBv77i_ADCw?si.jpg" 
-      alt="U-Sub" 
-      style="width:100%;">
-      </a>
-    </div>
+  <a href="https://youtu.be/yBv77i_ADCw">
+    <img
+      src="https://img.youtube.com/vi/yBv77i_ADCw/maxresdefault.jpg"
+      alt="U-Sub"
+      style="width:100%; max-width:600px;"
+    >
+  </a>
+</div>
 
