@@ -21,7 +21,11 @@ In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$.
 
 We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table shows us the possibilities:
 
-|------|
 |$\large f(t)$|$\large y_p(t)$ form|
 |---|---|
-|------|
+|$\large e^{at}$|$\large Ae^{at}$|
+|---|---|
+|$\large e^{at}$|$\large Ae^{at}$|
+|---|---|
+|$\large e^{at}$|$\large Ae^{at}$|
+
