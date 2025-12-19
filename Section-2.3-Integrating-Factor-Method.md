@@ -3,7 +3,7 @@ Today, we learn the Integratinf Factor Method, a method that works for _any line
 $$\large y'+p(t)y=q(t)$$
 
 >[!WARNING]
-This method only works if we start exactly in the general form shown above. If the coefficient of $\large y'$ is not 1, we must divide through by the coefficient to be exactly in the right form!
+This method only works if we start _exactly_ in the general form shown above. If the coefficient of $\large y'$ is not 1, we must make it 1!
 
 At the heart of the method is the definition of a function we call an <ins>integrating factor</ins>. Using the $\large p(t)$ from the DE listed above, the integrating factor is defined as:
 
