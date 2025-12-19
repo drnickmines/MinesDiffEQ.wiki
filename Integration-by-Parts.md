@@ -14,8 +14,6 @@ Here's a video reminder of how this works:
   </a>
 </div>
 
-https://youtu.be/lkjxbur5v-s?si=8NWuXhRZDaSAPvsH
-
 Here are more integrals that can be evaluated with integraion by parts:
 
 * $\large \displaystyle\int xe^{-2x}dx$
