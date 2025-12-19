@@ -19,11 +19,13 @@ The method breaks the general solution up into two parts: $\large y(t) = y_h(t)+
 
 In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$.
 
-We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table shows us the possibilities:
+We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table includes examples to cover the possibilities we may encounter:
 
 |$\large f(t)$|$\large y_p(t)$ form|
 |---|---|
-|$\large e^{at}$|$\large Ae^{at}$|
-|$\large e^{at}$|$\large Ae^{at}$|
-|$\large e^{at}$|$\large Ae^{at}$|
-
+|$\large e^{4t}$|$\large Ae^{4t}$|
+|$\large \sin(2t)$ or $\large \cos(2t)$|$\large A\sin(2t)+B\cos(2t)$|
+|$\large t^3$|$\large At^3+Bt^2+Ct+D$|
+|$\large t^2e^{-t}$|$\large (At^2+bt+C)e^{-t}$|
+|$\large t^2\sin(3t)$|$\large (At^2+bt+C)\sin(3t)+(At^2+bt+C)\cos(3t)$|
+|$\large e^{-2t}+\sin(t)$|$\large Ae^{-2t}+B\sin(t)+C\cos(t)$|
