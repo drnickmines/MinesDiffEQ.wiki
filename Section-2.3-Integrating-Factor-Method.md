@@ -20,17 +20,31 @@ The steps are:
 1. Make sure the DE is in the right form!
 2. Form the integrating factor $\large \mu(t)=e^{\int p(t) dt}$
 3. Multiply the entire DE by the integrating factor.
-4. Integrate both sides. Because of the product rule above, the left hand side will be $\large y(t)\mu(t)$ after integrating both sides. 
+4. Integrate both sides. Because of the product rule above, the left hand side will be $\large y(t)\mu(t)$ after integrating both sides. Remember a $\large +C$ constant of integration on the integral on the right hand side.
 5. Solve for $\large y(t)$
 
 Here's another example:
 
 >[!NOTE]
->* This is for _linear_ first order DEs only
->* Remember to make the coefficient of $\large y'$ a 1
->* We often end up using exponent/log rules in the integrating factor
+>* This is for _linear_ first order DEs only.
+>* Remember to make the coefficient of $\large y'$ a 1.
+>* Remember the constant of integration on the right hand side integral.
+>* We often end up using exponent/log rules in the integrating factor.
 
 The exponent/log rules that come in handy are shown below:
 * $\large e^{\ln(t)}=t$
 * $\large e^{t+\ln(t)}=e^te^{\ln(t)}=te^t$
 * $\large e^{-2\ln(t)}=e^{\ln(t^{-2})}=\frac{1}{t^2}$
+
+#Method Selection
+
+We have two methods so far:
+
+* Separation of variables for separable equations
+* Integrating factor method for linear equations
+* Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either approach.
+
+# Section Outcomes
+
+I can:
+* Solve linear DEs using the integrating factor method
