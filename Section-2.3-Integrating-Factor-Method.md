@@ -18,10 +18,11 @@ The best way to learn this method is to see it! Here's a video example:
 The steps are:
 
 1. Make sure the DE is in the right form!
-2. Form the integrating factor $\large \mu(t)=e^{\int p(t) dt}$
+2. Form the integrating factor $\large \mu(t)=e^{\int p(t) dt}$.
 3. Multiply the entire DE by the integrating factor.
 4. Integrate both sides. Because of the product rule above, the left hand side will be $\large y(t)\mu(t)$ after integrating both sides. Remember a $\large +C$ constant of integration on the integral on the right hand side.
-5. Solve for $\large y(t)$
+5. Solve for $\large y(t)$.
+6. Plug in the IC to find $\large C$ (if we have an IVP).
 
 Here's another example:
 
