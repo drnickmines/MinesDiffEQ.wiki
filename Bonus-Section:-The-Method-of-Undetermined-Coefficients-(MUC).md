@@ -9,7 +9,7 @@ $$\large y'+ay=q(t)$$
 
 >[!NOTE]
 >* The coefficient of the $\large y$ must be a _constant_, which is not true for linear DEs in general. 
->* The right hand side $\large q(t)$ must be some combination of exponentials, sines and cosines, and polynomials. 
+>* The right hand side $\large q(t)$ must be an exponential function, a sine or cosine function, a polynomial, or some combination of those functions. 
 
 Ler's illustrate the method with an example: $\large 2y'+6y=e^{-t}$.
 
