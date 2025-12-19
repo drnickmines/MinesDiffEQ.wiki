@@ -6,4 +6,12 @@ Change of variables (or u-sub) is the first integration technique we learned in 
 
 Here's a video with an example to remind us of the process:
 
-https://youtu.be/yBv77i_ADCw?si=CnbD6uye3J6FNbH2
+<div align="center">
+      <a href="https://youtu.be/yBv77i_ADCw?si=CnbD6uye3J6FNbH2">
+     <img 
+      src="https://youtu.be/yBv77i_ADCw?si/0.jpg" 
+      alt="Dot and Cross Products" 
+      style="width:100%;">
+      </a>
+    </div>
+
