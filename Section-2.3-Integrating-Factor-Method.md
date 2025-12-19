@@ -20,7 +20,7 @@ The steps are:
 1. Make sure the DE is in the right form!
 2. Form the integrating factor $\large \mu(t)=e^{\int p(t) dt}$
 3. Multiply the entire DE by the integrating factor.
-4. Integrate both sides. Because of the product rule above, the left hand side will be $\large \left( y(t)e^{\int p(t)dt}\right)$ after integrating both sides. 
+4. Integrate both sides. Because of the product rule above, the left hand side will be $\large y(t)\mu(t)$ after integrating both sides. 
 5. Solve for $\large y(t)$
 
 Here's another example:
