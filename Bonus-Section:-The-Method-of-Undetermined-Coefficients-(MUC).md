@@ -14,8 +14,8 @@ $$\large y'+ay=f(t)$$
 
 The method breaks the general solution up into two parts: $\large y(t) = y_h(t)+y_p(t)$. 
 
-* $\large $y_h(t)$ is called the <ins>homogeneous solution</ins>, and it is the general solution of $\large y'+ay=0$. It is always $\large y_h(t) = Ce^{-at}$. 
-* $\large $y_p(t)$ is called the <ins>particular solution</ins>, and MUC is a technique for finding it.
+* $\large y_h(t)$ is called the <ins>homogeneous solution</ins>, and it is the general solution of $\large y'+ay=0$. It is always $\large y_h(t) = Ce^{-at}$. 
+* $\large y_p(t)$ is called the <ins>particular solution</ins>, and MUC is a technique for finding it.
 
 In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$:
 
