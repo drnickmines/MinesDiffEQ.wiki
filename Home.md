@@ -10,7 +10,7 @@ Use the links to the right to navigate the various section pages.
        width="500">
   <br>
   <sup>
-    Animation from:
+    Animation from Wikipedia Commons:
     <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
       Source link
     </a>
