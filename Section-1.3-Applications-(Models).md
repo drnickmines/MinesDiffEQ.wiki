@@ -6,12 +6,13 @@ A <ins>mathematical model</ins> is an equation attempting to describe some behav
 Newton's 2nd Law $\large F = mx''$ is a mathematical model attempting to describe the reaction of an object to an applied force. It happens to be a very good model, meaning it accurately describes the phenomenon in question (it's so good, we call it a law!). 
 
 # Population Models
+![Physarum_polycephalum_on_a_Petri_dish]()
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/b93fd398-9497-4f89-8ee7-d1cc92d443ec" alt="petri" width="200">
+<img src="https://github.com/user-attachments/assets/7480e4c6-1d72-4f5e-a27b-aa063ec8dc7b" alt="petri" width="300">
 
-<sup><sup>Image from: https://bostonmedsupply.com/complete-guide-to-petri-dishes-types-sizes-and-scientific-uses/</sub></sub>
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_on_a_Petri_dish..jpg</sub></sub>
 </div>
 
 How do popoulations grow? If there are a lot of people, the population grows quickly. If there are few people, it grows slowly. With this in mind, we model population growth rates as proportional to the population:
