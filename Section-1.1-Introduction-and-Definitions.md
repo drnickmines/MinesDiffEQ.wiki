@@ -1,6 +1,6 @@
 Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, quantum mechanics, population growth, epidemiology, etc. Here are a few examples:
 
-[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://mediashare.university.edu/media/VIDEO_LINK)
+[![Watch MATH225 Tank Video](path/to/thumbnail.png)](https://mediaspace.mines.edu/media/MATH225%20%7C%20Tank/1_8fuhurfl)
 
 
 Fluid dynamimcs is modeled with the Navier Stokes equation, a partial differential equation:
