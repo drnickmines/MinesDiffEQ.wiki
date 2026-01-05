@@ -1,5 +1,8 @@
 Differential equations is a field of mathematics that is useful in any dynamic (changing) situation. It uses calculus (derivatives and integrals) to model things like projectile motion, electricity and magnetism, fluid dynamics, quantum mechanics, population growth, epidemiology, etc. Here are a few examples:
 
+[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://mediashare.university.edu/media/VIDEO_LINK)
+
+
 Fluid dynamimcs is modeled with the Navier Stokes equation, a partial differential equation:
 
 <p align="center"
@@ -84,6 +87,15 @@ Nonlinear:
 
 The following video shows what will be required of you in terms of classification of DEs:
 
+<div align="center">
+      <a href="https://youtu.be/EhGglkXatas?si=y6Vfx83ApDy68nRW">
+     <img 
+      src="https://img.youtube.com/vi/EhGglkXatas/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 # The Goal of DiffEQ problems
 
 A DE tells us about how quantities change. It gives us a relationship that is satisfied between a function, its derivatives, and an independent variable. Our goal is summarized below:
@@ -96,6 +108,15 @@ Consider this example:
 We drop an object. What do we know about it? Do we know $\large y(t)$, it's position at any given time? No! Physics does not directly give us the position of the object, it only gives us the acceleration: $\large y''(t)=-g$. This is a DE! We'd like to take this information about derivatives of $\large y(t)$ and get back to $\large y(t)$ itself.
 
 We need to be able to determine whether a given function is a solution of a given DE. The following video provides an example of how this is done:
+
+<div align="center">
+      <a href="https://youtu.be/EhGglkXatas?si=y6Vfx83ApDy68nRW">
+     <img 
+      src="https://img.youtube.com/vi/EhGglkXatas/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 In the video, we see that $\large y(t) = te^t$ is a solution of the DE $\large y''=2y'-y$. We could also show that $\large y(t)=4e^t$ is a solution. So is $\large y(t)= -2te^t$. In fact, $\large y(t) = ae^t+bte^t$ is a solution for _any_ constants $\large a$ and $\large b$ (try it!). 
 
