@@ -50,7 +50,7 @@ This may model radioactive decay, the amount of medicine in the bloodstream, or 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/89d8ccc0-104d-4296-8429-228ba15af2aa" alt="turkey" width="200">
+<img src="https://github.com/user-attachments/assets/89d8ccc0-104d-4296-8429-228ba15af2aa" alt="turkey" width="300">
 
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:2021_roast_turkey.jpg</sub></sub>
 </div>
