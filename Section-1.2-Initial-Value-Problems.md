@@ -30,9 +30,27 @@ Typically, a DE has infinitely many solutions, and an IVP typically has just one
 
 The following video shows how to use ICs to find, from the general solution, the one solution of an IVP:
 
+<div align="center">
+      <a href="https://youtu.be/pSYCtU6_bq8">
+     <img 
+      src="https://img.youtube.com/vi/pSYCtU6_bq8/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 # Existence/Uniqueness
 
-Please watch this short video about why we care about theory in DiffEQ.
+Please watch this short video about why we care about theory in DiffEQ:
+
+<div align="center">
+      <a href="https://youtu.be/Ou5ek3-b6lg">
+     <img 
+      src="https://img.youtube.com/vi/Ou5ek3-b6lg/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 With IVPs, we want to know that solutions exist before we go searching for them. That is, we care about <ins>existence</ins> of a solution. We also want to know, if we have a solution, that it is the only solution. This is called <ins>uniqueness</ins>. 
 
@@ -55,6 +73,15 @@ The existence/uniqueness theorem:
 >3. $\large \frac{\partial f}{\partial y}$ is called the partial derivative of $\large f$ with respect to $\large y$. It is found by pretending $\large t$ is a constant and by taking a derivative with respect to $\large y$. This is the only part of Calc III in this course.
 
 The following video shows how to use this theorem.
+
+<div align="center">
+      <a href="https://youtu.be/40NUkfJfVDo">
+     <img 
+      src="https://img.youtube.com/vi/40NUkfJfVDo/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Section Outcomes
 
