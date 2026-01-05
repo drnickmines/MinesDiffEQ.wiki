@@ -113,17 +113,17 @@ The following video will outline how to do this tank mixing problem:
 <details>
   <summary>Click for a link to an XKCD joke about mixing tank problems.</summary>
 
-
-<p>&nbsp;</p>
+  <p>&nbsp;</p>
 
   <div align="center">
 
-  $$\large T'(t)=k\left(T(t)-T_{\text{surroundings}}\right)$$
+  [https://xkcd.com/2974/](https://xkcd.com/2974/)
 
   </div>
 
-<p>&nbsp;</p>
+  <p>&nbsp;</p>
 </details>
+
 
 
 # Section Outcomes
