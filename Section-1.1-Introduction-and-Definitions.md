@@ -85,9 +85,9 @@ Nonlinear:
 The following video shows what will be required of you in terms of classification of DEs:
 
 <div align="center">
-      <a href="https://youtu.be/EhGglkXatas?si=y6Vfx83ApDy68nRW">
+      <a href="https://youtu.be/pSYCtU6_bq8">
      <img 
-      src="https://img.youtube.com/vi/EhGglkXatas/0.jpg" 
+      src="https://img.youtube.com/vi/pSYCtU6_bq8/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
