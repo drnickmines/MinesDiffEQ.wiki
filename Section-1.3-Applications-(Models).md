@@ -110,20 +110,7 @@ The following video will outline how to do this tank mixing problem:
       </a>
     </div>
 
-<details>
-  <summary>Click for a link to an XKCD joke about mixing tank problems.</summary>
-
-  <p>&nbsp;</p>
-
-  <div align="center">
-
-  [https://xkcd.com/2974/](https://xkcd.com/2974/)
-
-  </div>
-
-  <p>&nbsp;</p>
-</details>
-
+Here's a link to an XKCD joke about the tank mixing problems: [https://xkcd.com/2974/](https://xkcd.com/2974/)
 
 
 # Section Outcomes
