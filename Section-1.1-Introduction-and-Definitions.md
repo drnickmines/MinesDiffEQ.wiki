@@ -52,7 +52,7 @@ As you can see, a DE can involve any number of derivatives, higher order derivat
 A DE containing partial derivatives is called a <ins>Partial Differential Equation</ins>, or PDE. Here are some PDEs:
 
 * $\large \displaystyle\frac{\partial u}{\partial t}-u\frac{\partial u}{\partial x} = u^2$
-* $\large \displaystyle u_{xx}+u_{yy}+U_{zz}=0$
+* $\large \displaystyle u_{xx}+u_{yy}+u_{zz}=0$
 
 In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
 
