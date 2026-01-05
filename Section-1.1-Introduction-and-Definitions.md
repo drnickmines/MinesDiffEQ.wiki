@@ -107,9 +107,9 @@ We drop an object. What do we know about it? Do we know $\large y(t)$, it's posi
 We need to be able to determine whether a given function is a solution of a given DE. The following video provides an example of how this is done:
 
 <div align="center">
-      <a href="https://youtu.be/EhGglkXatas?si=y6Vfx83ApDy68nRW">
+      <a href="https://youtu.be/zfRTTwDRd_4">
      <img 
-      src="https://img.youtube.com/vi/EhGglkXatas/0.jpg" 
+      src="https://img.youtube.com/vi/zfRTTwDRd_4/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
