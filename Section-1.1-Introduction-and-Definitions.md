@@ -41,8 +41,8 @@ Our class will follow a pattern of theory/definitions, solution techniques, and 
 A <ins>Differential Equation</ins>, or DE is an equation with a derivative in it. Here are some examples:
 
 * $\large y'(t) + 3y(t) = \cos(t)$
-* $\large \displaystyle\frac{d^2y}{dx^2}+\left(\frac{dy}{dx}\right)^2=10$
-* $\large \displaystyle\frac{\partial u}{\partial t} =\frac{\partial^2 u}{\partial x^2}$
+* $\large \displaystyle \frac{d^2y}{dx^2}+\left(\frac{dy}{dx}\right)^2=10$
+* $\large \displaystyle \frac{\partial u}{\partial t} =\frac{\partial^2 u}{\partial x^2}$
 
 As you can see, a DE can involve any number of derivatives, higher order derivatives, and partial derivatives. A DE containing regular, Calc I style derivatives is called an <ins>Ordinary Differential Equation</ins>, or ODE. Here are some ODEs:
 
