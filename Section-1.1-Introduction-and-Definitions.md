@@ -13,9 +13,9 @@ The Schodinger equation is used to model all effects in quantum mechanics (such 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/c84e591f-9427-412a-985f-b38fe00b29de" alt="quantComp" width="400">
+<img src="https://github.com/user-attachments/assets/cb711d26-70a4-4573-8f6b-f73c0a039230" alt="quantComp" width="400">
 
-<sup><sup>Image from: https://www.nature.com/articles/d41586-021-03476-5</sub></sub>
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg</sub></sub>
 </div>
 
 DEs are a common tool for modeling an epidemic, such as the covid outbreak modeled here:
