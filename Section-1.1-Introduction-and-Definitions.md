@@ -22,15 +22,14 @@ DEs are a common tool for modeling an epidemic, such as the covid outbreak model
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/b71b781e-14f7-4326-b572-68ec79ac14c3" alt="covidSIR" width="400">
+<img src="https://github.com/user-attachments/assets/34512946-e9a1-413d-af9f-bba9664b1e2e" alt="covidSIR" width="400">
 
-<sup><sup>Image from: https://www.medrxiv.org/content/10.1101/2020.06.01.20118893v3.full</sub></sub>
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Malaysian_COVID-19_SIR_curves_(as_of_2020-3-26_noon).png</sub></sub>
 </div>
 
 >[!NOTE]
 >The most famous DE of all time is Newton's Second Law:
 >$$\large F(t) = ma(t)=mx''(t)$$
-
 
 Our class will follow a pattern of theory/definitions, solution techniques, and then applications. We will repeat this pattern three times this semester.
 
