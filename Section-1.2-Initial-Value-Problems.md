@@ -31,9 +31,9 @@ Typically, a DE has infinitely many solutions, and an IVP typically has just one
 The following video shows how to use ICs to find, from the general solution, the one solution of an IVP:
 
 <div align="center">
-      <a href="https://youtu.be/pSYCtU6_bq8">
+      <a href="https://youtu.be/z4V0YNm8qeA">
      <img 
-      src="https://img.youtube.com/vi/pSYCtU6_bq8/0.jpg" 
+      src="https://img.youtube.com/vi/z4V0YNm8qeA/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
