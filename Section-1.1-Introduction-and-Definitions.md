@@ -4,9 +4,9 @@ Fluid dynamimcs is modeled with the Navier Stokes equation, a partial differenti
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/ed46c00b-900b-4042-b0c6-a0ea53e2c98b" alt="aero" width="400">
+<img src="https://github.com/user-attachments/assets/a602dff7-f8fd-4a21-af52-26974cbc122d" alt="aero" width="400">
 
-<sup><sup>Image from: https://gqaviation.org/articles/f/basic-aerodynamics-of-an-aircraft-%7C-by-joshua-denton</sub></sub>
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:CFD_Shuttle.jpg</sub></sub>
 </div>
 
 The Schodinger equation is used to model all effects in quantum mechanics (such as this quantim computer).
