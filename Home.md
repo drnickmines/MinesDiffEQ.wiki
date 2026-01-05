@@ -11,3 +11,17 @@ Use the links to the right to navigate the various section pages.
 
 <sup><sup>Image from: https://kitchingroup.cheme.cmu.edu/blog/2013/02/21/Phase-portraits-of-a-system-of-ODEs/</sub></sub>
 </div>
+
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1ce34967-1985-4e79-bf5f-bf5708fe18c3"
+       alt="Phase portrait animation"
+       width="500">
+  <br>
+  <sup>
+    Animation from:
+    <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
+      [Source link](https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file)
+    </a>
+  </sup>
+</div>
