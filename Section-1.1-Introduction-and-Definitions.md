@@ -41,18 +41,18 @@ Our class will follow a pattern of theory/definitions, solution techniques, and 
 A <ins>Differential Equation</ins>, or DE is an equation with a derivative in it. Here are some examples:
 
 * $\large y'(t) + 3y(t) = \cos(t)$
-* $\large \frac{d^2y}{dx^2}+\left(\frac{dy}{dx}\right)^2=10$
-* $\large \frac{\partial u}{\partial t} =\frac{\partial^2 u}{\partial x^2}$
+* $\large \displaystyle\frac{d^2y}{dx^2}+\left(\frac{dy}{dx}\right)^2=10$
+* $\large \displaystyle\frac{\partial u}{\partial t} =\frac{\partial^2 u}{\partial x^2}$
 
 As you can see, a DE can involve any number of derivatives, higher order derivatives, and partial derivatives. A DE containing regular, Calc I style derivatives is called an <ins>Ordinary Differential Equation</ins>, or ODE. Here are some ODEs:
 
 * $\large y''(t) - y'(t) + y(t) = 0$
-* $\large \frac{dy}{dx}=y(t)+e^t$
+* $\large \displaystyle\frac{dy}{dx}=y(t)+e^t$
 
 A DE containing partial derivatives is called a <ins>Partial Differential Equation</ins>, or PDE. Here are some PDEs:
 
-* $\large \frac{\partial u}{\partial t}-u\frac{\partial u}{\partial x} = u^2$
-* $\large u_{xx}+u_{yy}+U_{zz}=0$
+* $\large \displaystyle\frac{\partial u}{\partial t}-u\frac{\partial u}{\partial x} = u^2$
+* $\large \displaystyleu_{xx}+u_{yy}+U_{zz}=0$
 
 In MATH225, we will study ODEs only. There is a class for PDEs, MATH455, and you can take it after this semester!
 
@@ -67,7 +67,7 @@ In addition to the ODE/PDE labels, we classify DEs according to <ins>order</ins>
 The <ins>order</ins> of a DE is the order of the highest order derivative present in the DE. Examples:
 
 * $\large y''(t) + y'(t)y(t)^3=4$ is a second order DE
-* $\large \frac{d^3y}{dt^3}+\frac{dy}{dt}=e^{3t}$ is a third order DE
+* $\large \displaystyle\frac{d^3y}{dt^3}+\frac{dy}{dt}=e^{3t}$ is a third order DE
 
 A DE is <ins>linear</ins> if the _dependent variable_ and its derivatives appear linearly (meaning $\large y$, $\large y'$, $\large y''$, etc. appear only as terms like $\large c(t) y(t)$). A DE is <ins>nonlinear</ins> if it is not linear (it contains nonlinear combinations of the dependent variable such as $\large y^2$, $\large yy'$, $\large 1/y$, $\sin(y)$, $\large e^y$,etc.). Here are some examples of linear and nonlinear DEs:
 
@@ -77,7 +77,7 @@ Linear:
 
 Nonlinear:
 * $\large y''+3(y')^2+t^2y=\cos(t)$
-* $\large y'=\frac{2}{y}t$ 
+* $\large \displaystyley'=\frac{2}{y}t$ 
 
 >[!IMPORTANT]
 >Remember: it is only the dependent variable that determines whether a DE is linear or nonlinear. The independent variable plays no role here.
