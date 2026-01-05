@@ -6,7 +6,6 @@ A <ins>mathematical model</ins> is an equation attempting to describe some behav
 Newton's 2nd Law $\large F = mx''$ is a mathematical model attempting to describe the reaction of an object to an applied force. It happens to be a very good model, meaning it accurately describes the phenomenon in question (it's so good, we call it a law!). 
 
 # Population Models
-![Physarum_polycephalum_on_a_Petri_dish]()
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -51,9 +50,9 @@ This may model radioactive decay, the amount of medicine in the bloodstream, or 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/1396edba-bcb3-44da-b6ae-e4ed8bfab45e" alt="turkey" width="200">
+<img src="https://github.com/user-attachments/assets/89d8ccc0-104d-4296-8429-228ba15af2aa" alt="turkey" width="200">
 
-<sup><sup>Image from: https://h2qshop.com/blogs/malcoms-recipes/72-hour-smoked-turkey?srsltid=AfmBOorbkDhmvOE_SPXAtcAkkEW6JkrSJXKdU1s1VJmbMTUvatBRGjF_</sub></sub>
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:2021_roast_turkey.jpg</sub></sub>
 </div>
 
 Newton hypothesized that the temperature of an object will grow/decay at a rate proportional to the _difference_ between the temperature of the object and the temperature of its surroundings. 
