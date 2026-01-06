@@ -15,28 +15,32 @@ We have three techniques that *may* work for a linear DE: separation of variable
 * Growth/decay: $\large y'=ky$. 
 
 <details> 
-  <summary>Q1: What techniques can we use (click to see the answer)? </summary>
+  <summary>What techniques can we use (click to see the answer)? </summary>
+
    Answer: All three can be used (I prefer separation of variables).
 </details>
 
 * Heating/cooling: $\large T'=k(T-T_{\text{surrounding}})$
 
 <details> 
-  <summary>Q1: What techniques can we use (click to see the answer)? </summary>
+  <summary>What techniques can we use (click to see the answer)? </summary>
+
    Answer: All three can be used (I prefer separation of variables).
 </details>
 
 * Tank mixing with equal flow rates in and out: $\large A'=a-b\frac{A}{c}$
 
 <details> 
-  <summary>Q1: What techniques can we use (click to see the answer)? </summary>
+  <summary>What techniques can we use (click to see the answer)? </summary>
+
    Answer: All three can be used (I prefer integrating factors).
 </details>
 
 * Tank mixing with unequal flow rates in and out: $\large A'=a-b\frac{A}{c-dt}$
 
 <details> 
-  <summary>Q1: What techniques can we use (click to see the answer)? </summary>
+  <summary>What techniques can we use (click to see the answer)? </summary>
+
    Answer: Only integrating factors can be used (it is not separable for separation of variables, and it does not have constant coefficients for MUC).
 </details>
 
