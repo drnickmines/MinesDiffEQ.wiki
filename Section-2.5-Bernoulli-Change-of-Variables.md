@@ -20,6 +20,9 @@ $\displaystyle \large u'(t) + p(t)(1-n)u(t) = q(t)$
 
 </div>
 
+> ### Key Equation
+> 
+> $$\large u'(t) + p(t)(1-n)u(t) = q(t)$$
 
 
 
