@@ -20,7 +20,7 @@ Since this is a linear DE, we can now use the method of integrating factors (or 
 
 In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$:
 
-Let's do another! Here, we'll solve $\large y'=5y+e^{-2x}y^{-2}$:
+Let's do another! Here, we'll solve $\large y'=5y+e^{-2x}y^{-2}$ with $\large y(0)=2$:
 
 >[!NOTE]
 > This works even if $\large n$ is a fraction!
