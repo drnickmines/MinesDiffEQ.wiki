@@ -16,9 +16,12 @@ With that calculation, we will be able to replace all $\large y(t)$ and $\large 
 
 <div style="border:1px solid #999; padding:12px; border-radius:6px; background:#f9f9f9; text-align:center;">
 
-$$\large u'(t) +p(t)(1-n)u(t)=q(t)$$
+$$
+\large u'(t) + p(t)(1-n)u(t) = q(t)
+$$
 
 </div>
+
 
 
 Since this is a linear DE, we can now use the method of integrating factors (or possibly the method of undetermined coefficients) to solve for $\large u(t)$. As a final step, we write the solution in terms of $\large y(t)$, the original dependent variable.
