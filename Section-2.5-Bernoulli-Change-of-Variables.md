@@ -16,11 +16,10 @@ With that calculation, we will be able to replace all $\large y(t)$ and $\large 
 
 <div style="border:1px solid #999; padding:12px; border-radius:6px; background:#f9f9f9; text-align:center;">
 
-$$
-\large u'(t) + p(t)(1-n)u(t) = q(t)
-$$
+$\displaystyle \large u'(t) + p(t)(1-n)u(t) = q(t)$
 
 </div>
+
 
 
 
