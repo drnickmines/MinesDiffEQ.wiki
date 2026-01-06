@@ -30,8 +30,6 @@ We see from the video that the processes is fairly formulaic, but we do need to 
 |$\large t^2\sin(3t)$|$\large (At^2+Bt+C)\sin(3t)+(Dt^2+Et+F)\cos(3t)$|
 |$\large e^{-2t}+\sin(t)$|$\large Ae^{-2t}+B\sin(t)+C\cos(t)$|
 
-Here's another example in a video:
-
 # The exception
 
 >[!WARNING]
