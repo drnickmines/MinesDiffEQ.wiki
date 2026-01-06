@@ -16,3 +16,16 @@ Use the links to the right to navigate the various section pages.
     </a>
   </sup>
 </div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"
+       alt="Euler Cauchy Equations"
+       width="500">
+  <br>
+  <sup>
+    Animation from Wikipedia Commons:
+    <a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
+      Source link
+    </a>
+  </sup>
+</div>
