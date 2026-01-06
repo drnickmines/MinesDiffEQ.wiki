@@ -2,7 +2,8 @@ Back in Section 1.3, we developed DE models for population growth, radiactive de
 
 There could be many questions of interest for a modeling situation: Can we land this rover on Mars? Will a vaccination campaign prevent an epidemic? In our homework and on tests, we will primarily do problems like the following population question:
 
->[!NOTE]We see in the video a multistep process:
+>[!NOTE]
+>We see in the video a multistep process:
 >1. Formulate the model (write down the DE)
 >2. Solve the DE.
 >3. Use the extra information given in the problem to find the rate constant (the constant of proportionality in the model).
