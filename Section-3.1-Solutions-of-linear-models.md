@@ -18,9 +18,9 @@ We have three techniques that *may* work for a linear DE: separation of variable
   <summary>What techniques can we use (click to see the answer)? </summary>
 
 <br>
-<center>
+<p align="center">
    Answer: All three can be used (I prefer separation of variables).
-</center>
+</p>
 
 </details>
 
@@ -29,7 +29,13 @@ We have three techniques that *may* work for a linear DE: separation of variable
 <details> 
   <summary>What techniques can we use (click to see the answer)? </summary>
 
+<br>
+<p align="center">
+
    Answer: All three can be used (I prefer separation of variables).
+
+</p>
+
 </details>
 
 * Tank mixing with equal flow rates in and out: $\large A'=a-b\frac{A}{c}$
@@ -37,7 +43,13 @@ We have three techniques that *may* work for a linear DE: separation of variable
 <details> 
   <summary>What techniques can we use (click to see the answer)? </summary>
 
+<br>
+<p align="center">
+
    Answer: All three can be used (I prefer integrating factors).
+
+</p>
+
 </details>
 
 * Tank mixing with unequal flow rates in and out: $\large A'=a-b\frac{A}{c-dt}$
@@ -45,7 +57,13 @@ We have three techniques that *may* work for a linear DE: separation of variable
 <details> 
   <summary>What techniques can we use (click to see the answer)? </summary>
 
+<br>
+<p align="center">
+
    Answer: Only integrating factors can be used (it is not separable for separation of variables, and it does not have constant coefficients for MUC).
+
+</p>
+
 </details>
 
 
