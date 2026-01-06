@@ -15,19 +15,23 @@ Welcome to the Mines DiffEQ class pages!
   </tr>
 </table>
 
-<table align="center" style="font-size:0.15em;">
+<table align="center">
   <tr>
     <td align="center" width="300">
-      Animation from Wikipedia Commons:
-      <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
-        Source link
-      </a>
+      <small>
+        Animation from Wikipedia Commons:
+        <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
+          Source link
+        </a>
+      </small>
     </td>
     <td align="center" width="300">
-      Image from Wikipedia Commons:
-      <a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
-        Source link
-      </a>
+      <small>
+        Image from Wikipedia Commons:
+        <a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
+          Source link
+        </a>
+      </small>
     </td>
   </tr>
 </table>
