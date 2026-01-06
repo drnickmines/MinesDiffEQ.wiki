@@ -33,7 +33,7 @@ The result is the following linear DE in $\large u(t)$:
 > $$\large u'(t) + p(t)(1-n)u(t) = q(t)$$
 
 
-Since this is a linear DE, we can now use the method of integrating factors (or possibly the method of undetermined coefficients) to solve for $\large u(t)$. As a final step, we write the solution in terms of $\large y(t)$, the original dependent variable.
+Since this is a linear DE, we can now use the method of integrating factors (or possibly the method of undetermined coefficients if we have constant coefficients in our DE) to solve for $\large u(t)$. As a final step, we write the solution in terms of $\large y(t)$, the original dependent variable.
 
 In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$:
 
