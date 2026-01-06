@@ -7,7 +7,7 @@ Use the links to the right to navigate the various section pages.
 <div align="center">
   <img src="https://github.com/user-attachments/assets/1ce34967-1985-4e79-bf5f-bf5708fe18c3"
        alt="Phase portrait animation"
-       width="500">
+       width="300">
   <br>
   <sup>
     Animation from Wikipedia Commons:
@@ -20,10 +20,10 @@ Use the links to the right to navigate the various section pages.
 <div align="center">
   <img src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"
        alt="Euler Cauchy Equations"
-       width="500">
+       width="300">
   <br>
   <sup>
-    Animation from Wikipedia Commons:
+    Image from Wikipedia Commons:
     <a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
       Source link
     </a>
