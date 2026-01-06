@@ -4,6 +4,9 @@ $$\large y'+p(t)y=q(t)y^n$$
 
 where $\large n$ is something other than 0 or 1. As you can see, this is a nonlinear DE. 
 
+>[!TIP]
+>For this technique, the DE must be in the exact form shown above. You may need to divide through by something or rearrange some terms to get it into this form.
+
 Jacob Bernoulli, one of many famous Bernoulli's in science and mathematics,
 
 ![Jakob_Bernoulli](https://github.com/user-attachments/assets/98a25f58-30d2-452d-a2c3-cca1d1139cf3)
