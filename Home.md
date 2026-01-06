@@ -15,7 +15,7 @@ Welcome to the Mines DiffEQ class pages!
   </tr>
 </table>
 
-<table align="center" style="font-size:0.35em;">
+<table align="center" style="font-size:0.15em;">
   <tr>
     <td align="center" width="300">
       Animation from Wikipedia Commons:
