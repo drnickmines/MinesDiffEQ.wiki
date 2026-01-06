@@ -15,7 +15,7 @@ Welcome to the Mines DiffEQ class pages!
   </tr>
 </table>
 
-<table align="center" style="font-size:0.8em;">
+<table align="center" style="font-size:0.65em;">
   <tr>
     <td align="center" width="300">
       Animation from Wikipedia Commons:
@@ -31,7 +31,6 @@ Welcome to the Mines DiffEQ class pages!
     </td>
   </tr>
 </table>
-
 
 We will have readings here associated with most lectures. The readings should be done before class and should take less than 20 minutes. Most readings will have 1-2 associated short videos. This will allow us more time in class for practice on problems.
 
