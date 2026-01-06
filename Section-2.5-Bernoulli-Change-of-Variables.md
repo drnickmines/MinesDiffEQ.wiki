@@ -10,7 +10,7 @@ Jacob Bernoulli, one of many famous Bernoulli's in science and mathematics,
 
 found that the change of variables $\displaystyle\large u(t) = y(t)^{1-n}$ will allow us to solve any DE of the above form. Our aim is to replace all the $\large y's$ with $\large  u's$. The chain rule is our key to make this work:
 
-$$\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)=\frac{(1-n)y'(t)}{y(t)^{n}}\Longrightarrow y'(t) = \frac{u'(t)y(t)^2}{1-n}$$
+$$\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)=\frac{(1-n)y'(t)}{y(t)^{n}}\Longrightarrow y'(t) = \frac{u'(t)y(t)^n}{1-n}$$
 
 With that calculation, we will be able to replace all $\large y(t)$ and $\large y'(t)$ pieces in the DE with $\large u(t)$ and $\large u'(t)$. We will end up with the following linear DE in $\large u(t)$:
 
