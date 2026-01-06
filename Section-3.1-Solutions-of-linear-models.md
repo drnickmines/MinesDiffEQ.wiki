@@ -60,7 +60,10 @@ We have three techniques that *may* work for a linear DE: separation of variable
 
 </details>
 
+# Section Outcomes
 
-
+I can:
+* Formulate and solve first order linear models (groth/decay, heating/cooling, and tank mixing).
+* Answer questions about the solutions (interpret solutions in context of the physical problem).
 
 
