@@ -17,7 +17,11 @@ We have three techniques that *may* work for a linear DE: separation of variable
 <details> 
   <summary>What techniques can we use (click to see the answer)? </summary>
 
+<br>
+<center>
    Answer: All three can be used (I prefer separation of variables).
+</center>
+
 </details>
 
 * Heating/cooling: $\large T'=k(T-T_{\text{surrounding}})$
