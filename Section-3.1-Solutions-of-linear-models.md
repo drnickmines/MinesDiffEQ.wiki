@@ -2,13 +2,12 @@ Back in Section 1.3, we developed DE models for population growth, radiactive de
 
 There could be many questions of interest for a modeling situation: Can we land this rover on Mars? Will a vaccination campaign prevent an epidemic? In our homework and on tests, we will primarily do problems like the following population question:
 
-We see in the video a multistep process:
-
-1. Formulate the model (write down the DE)
-2. Solve the DE.
-3. Use the extra information given in the problem to find the rate constant (the constant of proportionality in the model).
-4. Use the IC to find the constant.
-5. Use the solution to answer whatever question was asked.
+>[!NOTE]We see in the video a multistep process:
+>1. Formulate the model (write down the DE)
+>2. Solve the DE.
+>3. Use the extra information given in the problem to find the rate constant (the constant of proportionality in the model).
+>4. Use the IC to find the constant.
+>5. Use the solution to answer whatever question was asked.
 
 We have three techniques that *may* work for a linear DE: separation of variables, integrating factors, and MUC. Think about each of our models; which technique(s) will work to solve this model?
 
