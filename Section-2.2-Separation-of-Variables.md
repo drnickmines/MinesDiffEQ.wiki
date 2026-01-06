@@ -17,9 +17,6 @@ Here's an example:
 
 Here's an example of a DE that is not separable: $\large y'+2yt+3=t$. Go ahead, try to completely separate the $\large y$'s and $\large t$'s. You can't do it! 
 
-And here's another example of the method. In this case, we have to do a bit of algebra to separate the variables:
-
-
 # Section Outcomes
 
 I can:
