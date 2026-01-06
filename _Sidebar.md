@@ -35,7 +35,7 @@
 
 [Section 1.3 First Order Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.3-Applications-(Models))
 
-[Section 3.1 Solving First Order Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-3.1-Solutions-of-linear-models)
+[Section 3.1 Solutions of Linear Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-3.1-Solutions-of-linear-models)
 
 # Second Order DEs
 ### Theory
