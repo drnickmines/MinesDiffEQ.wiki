@@ -10,6 +10,8 @@ There could be many questions of interest for a modeling situation: Can we land 
 >4. Use the IC to find the constant.
 >5. Use the solution to answer whatever question was asked.
 
+# Solution techniques
+
 We have three techniques that *may* work for a linear DE: separation of variables, integrating factors, and MUC. Think about each of our models; which technique(s) will work to solve this model?
 
 * Growth/decay: $\large y'=ky$. 
