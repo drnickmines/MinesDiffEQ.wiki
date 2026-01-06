@@ -2,6 +2,14 @@ Welcome to the Mines DiffEQ class pages!
 
 <table align="center">
   <tr>
+    <td><img width="300" src="https://github.com/user-attachments/assets/1ce34967-1985-4e79-bf5f-bf5708fe18c3"></td>
+    <td><img width="300" src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"></td>
+  </tr>
+</table>
+
+
+<table align="center">
+  <tr>
     <td align="center" style="padding:10px;">
       <img src="https://github.com/user-attachments/assets/1ce34967-1985-4e79-bf5f-bf5708fe18c3"
            alt="Phase portrait animation"
