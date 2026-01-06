@@ -1,6 +1,6 @@
 There are many approaches to DEs that are based on a change of variables. As an example of this type of approach, we will learn about one specific instance of it. The Bernoulli change of variables can be used on any DE of the form:
 
-$$\large y''+p(t)y'=q(t)y^n$$
+$$\large y'+p(t)y=q(t)y^n$$
 
 where $\large n$ is something other than 0 or 1. As you can see, this is a nonlinear DE. 
 
@@ -8,5 +8,14 @@ Jacob Bernoulli, one of many famous Bernoulli's in science and mathematics,
 
 ![Jakob_Bernoulli](https://github.com/user-attachments/assets/98a25f58-30d2-452d-a2c3-cca1d1139cf3)
 
-found that the change of variables $\displaystyle\large u = \frac{1}{y^n}$ will allow us to solve any DE of the above form. Our aim is to replace all the $\large y's$ with $\large  u's$. The chain rule is our key to make this work:
+found that the change of variables $\displaystyle\large u(t) = y(t)^{1-n}$ will allow us to solve any DE of the above form. Our aim is to replace all the $\large y's$ with $\large  u's$. The chain rule is our key to make this work:
 
+$$\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)=\frac{(1-n)y'(t)}{y(t)^{n}}$$
+
+With that calculation, we will be able to replace all $\large y(t)$ and $\large y'(t)$ pieces in the DE with $\large u(t)$ and $\large u'(t)$. We will end up with the following linear DE in $\large u(t)$:
+
+$$\large u'(t) +p(t)(1-n)u(t)=q(t)u(t)$$
+
+Since this is a linear DE, we can now use the method of integrating factors (or possibly the method of undetermined coefficients) to solve for $\large u(t)$. As a final step, we write the solution in terms of $\large y(t)$, the original dependent variable.
+
+In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$
