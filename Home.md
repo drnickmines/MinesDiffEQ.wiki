@@ -14,4 +14,24 @@ Use the links to the right to navigate the various section pages.
     <sup>
       Animation from Wikipedia Commons:
       <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
+        Source link
+      </a>
+    </sup>
+  </div>
+
+  <div style="display:inline-block; margin:0 20px; vertical-align:top;">
+    <img src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"
+         alt="Euler Cauchy Equations"
+         width="300">
+    <br>
+    <sup>
+      Image from Wikipedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
+        Source link
+      </a>
+    </sup>
+  </div>
+
+</div>
+
 
