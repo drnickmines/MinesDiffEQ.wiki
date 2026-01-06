@@ -24,8 +24,6 @@ The steps are:
 5. Solve for $\large y(t)$.
 6. Plug in the IC to find $\large C$ (if we have an IVP).
 
-Here's another example:
-
 >[!NOTE]
 >* This is for _linear_ first order DEs only.
 >* Remember to make the coefficient of $\large y'$ a 1.
