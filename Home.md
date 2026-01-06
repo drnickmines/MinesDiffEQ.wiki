@@ -15,9 +15,6 @@ Use the links to the right to navigate the various section pages.
       Source link
     </a>
   </sup>
-</div>
-
-<div align="center">
   <img src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"
        alt="Euler Cauchy Equations"
        width="300">
