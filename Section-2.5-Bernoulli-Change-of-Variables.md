@@ -14,7 +14,7 @@ $$\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)=\frac{(1-n)y'(t)}{y(t)^{n}}\L
 
 With that calculation, we will be able to replace all $\large y(t)$ and $\large y'(t)$ pieces in the DE with $\large u(t)$ and $\large u'(t)$. We will end up with the following linear DE in $\large u(t)$:
 
-> ### Linear DE after the change of variables
+> [!IMPORTANT]
 > 
 > $$\large u'(t) + p(t)(1-n)u(t) = q(t)$$
 
