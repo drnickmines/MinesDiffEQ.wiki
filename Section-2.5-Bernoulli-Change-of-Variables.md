@@ -16,11 +16,17 @@ Jacob Bernoulli, one of many famous Bernoulli's in science and mathematics,
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Jakob_Bernoulli.jpeg</sub></sub>
 </div>
 
-found that the change of variables $\displaystyle\large u(t) = y(t)^{1-n}$ will allow us to solve any DE of the above form. Our aim is to replace all the $\large y's$ with $\large  u's$. The chain rule is our key to make this work:
+found that the change of variables $\displaystyle\large u(t) = y(t)^{1-n}$ will allow us to solve any DE of the above form. Our aim is to replace all the $\large y's$ with $\large  u's$. The chain rule is our key to make this work (we have a power rule for the outside function, and the $\large y(t)$ is our "inside function" for this chain rule):
 
 $$\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)=\frac{(1-n)y'(t)}{y(t)^{n}}\Longrightarrow y'(t) = \frac{u'(t)y(t)^n}{1-n}$$
 
-With that calculation, we will be able to replace all $\large y(t)$ and $\large y'(t)$ pieces in the DE with $\large u(t)$ and $\large u'(t)$. We will end up with the following linear DE in $\large u(t)$:
+With that calculation, we will be able to replace all $\large y(t)$ and $\large y'(t)$ pieces in the DE with $\large u(t)$ and $\large u'(t)$. Follow these steps:
+
+>1. Replace the $\large y'(t)$ using our chain rule result above: $\large \displaystyle y'(t) = \frac{u'(t)y(t)^n}{1-n}$.
+>2. Isolate the $\large u'(t)$ by multiplying through by $\large (1-n)$ and dividing through by $\large y(t)^n$.
+>3. The middle term will have a $\large y(t)^{1-n}$. Replace this with $\large u(t)$ according to the definition of $\large u(t)$. 
+
+The result is the following linear DE in $\large u(t)$:
 
 > [!IMPORTANT]
 > 
