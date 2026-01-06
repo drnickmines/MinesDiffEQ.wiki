@@ -29,6 +29,7 @@
 
 [Bonus Section: Method of Undetermined Coefficients](https://github.com/drnickmines/MinesDiffEQ/wiki/Bonus-Section:-The-Method-of-Undetermined-Coefficients-(MUC))
 
+[Section 2.5 Bernoulli Change of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.5-Bernoulli-Change-of-Variables)
 
 ### Applications
 
