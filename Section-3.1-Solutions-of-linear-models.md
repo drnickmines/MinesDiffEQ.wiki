@@ -31,9 +31,7 @@ We have three techniques that *may* work for a linear DE: separation of variable
 
 <br>
 <p align="center">
-
    Answer: All three can be used (I prefer separation of variables).
-
 </p>
 
 </details>
@@ -45,9 +43,7 @@ We have three techniques that *may* work for a linear DE: separation of variable
 
 <br>
 <p align="center">
-
    Answer: All three can be used (I prefer integrating factors).
-
 </p>
 
 </details>
@@ -59,9 +55,7 @@ We have three techniques that *may* work for a linear DE: separation of variable
 
 <br>
 <p align="center">
-
    Answer: Only integrating factors can be used (it is not separable for separation of variables, and it does not have constant coefficients for MUC).
-
 </p>
 
 </details>
