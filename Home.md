@@ -15,40 +15,11 @@ Welcome to the Mines DiffEQ class pages!
   </tr>
 </table>
 
-<table align="center">
-  <tr>
-    <td><img width="300" src="..."></td>
-    <td><img width="300" src="..."></td>
-  </tr>
-</table>
-
 <sub>
-Animation from Wikipedia Commons: [Source link](...)
+Animation from Wikipedia Commons: [https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file](...)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-Image from Wikipedia Commons: [Source link](...)
+Image from Wikipedia Commons: [https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg](...)
 </sub>
-
-
-<table align="center">
-  <tr>
-    <td align="center" width="300">
-      <small><small>
-        Animation from Wikipedia Commons:
-        <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
-          Source link
-        </a>
-      </small></small>
-    </td>
-    <td align="center" width="300">
-      <small>
-        Image from Wikipedia Commons:
-        <a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
-          Source link
-        </a>
-      </small>
-    </td>
-  </tr>
-</table>
 
 We will have readings here associated with most lectures. The readings should be done before class and should take less than 20 minutes. Most readings will have 1-2 associated short videos. This will allow us more time in class for practice on problems.
 
