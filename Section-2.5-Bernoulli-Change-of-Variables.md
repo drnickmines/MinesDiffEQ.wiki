@@ -18,4 +18,16 @@ $$\large u'(t) +p(t)(1-n)u(t)=q(t)u(t)$$
 
 Since this is a linear DE, we can now use the method of integrating factors (or possibly the method of undetermined coefficients) to solve for $\large u(t)$. As a final step, we write the solution in terms of $\large y(t)$, the original dependent variable.
 
-In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$
+In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$:
+
+Let's do another! Here, we'll solve $\large y'=5y+e^{-2x}y^{-2}$:
+
+>[!NOTE]
+> This works even if $\large n$ is a fraction!
+
+# Section Outcomes
+
+I can:
+* Recognize when a DE is in the Bernoulli form.
+* Perform a change of variables to transform a Bernoulli DE to a linear DE. 
+* Solve a Bernoulli DE (or IVP).
