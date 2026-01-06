@@ -9,7 +9,7 @@ Use the links to the right to navigate the various section pages.
   <div style="display:inline-block; margin:0 20px; vertical-align:top;">
     <img src="https://github.com/user-attachments/assets/1ce34967-1985-4e79-bf5f-bf5708fe18c3"
          alt="Phase portrait animation"
-         width="300">
+         width="200">
     <br>
     <sup>
       Animation from Wikipedia Commons:
@@ -22,7 +22,7 @@ Use the links to the right to navigate the various section pages.
   <div style="display:inline-block; margin:0 20px; vertical-align:top;">
     <img src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"
          alt="Euler Cauchy Equations"
-         width="300">
+         width="200">
     <br>
     <sup>
       Image from Wikipedia Commons:
