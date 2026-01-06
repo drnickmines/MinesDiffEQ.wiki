@@ -17,6 +17,20 @@ Welcome to the Mines DiffEQ class pages!
 
 <table align="center">
   <tr>
+    <td><img width="300" src="..."></td>
+    <td><img width="300" src="..."></td>
+  </tr>
+</table>
+
+<sub>
+Animation from Wikipedia Commons: [Source link](...)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Image from Wikipedia Commons: [Source link](...)
+</sub>
+
+
+<table align="center">
+  <tr>
     <td align="center" width="300">
       <small><small>
         Animation from Wikipedia Commons:
