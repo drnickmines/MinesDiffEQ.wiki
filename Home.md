@@ -18,12 +18,12 @@ Welcome to the Mines DiffEQ class pages!
 <table align="center">
   <tr>
     <td align="center" width="300">
-      <small>
+      <small><small>
         Animation from Wikipedia Commons:
         <a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
           Source link
         </a>
-      </small>
+      </small></small>
     </td>
     <td align="center" width="300">
       <small>
