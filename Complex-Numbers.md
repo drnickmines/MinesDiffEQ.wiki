@@ -8,7 +8,7 @@ This is a quick recap of everything we need to know about complex numbers:
 * We write complex numbers in this form $\large z = a+bi$. We call $\large a$ the *real part* of $\large z$, and we call $\large b$ the *imaginary part* of $\large z$. Note, both the real part $\large a$ and the imaginary part $\large b$ are real numbers!
 * If $\large z = a+bi$, then we call $\large \bar{z}=a-bi$ the *complex conjugate* of $\large z$.
 
-* Euler's formula
+# Euler's formula
  
 A famous result (which we can prove using Taylor series) from Euler relates complex exponentials to oscillating trig functions:
 
