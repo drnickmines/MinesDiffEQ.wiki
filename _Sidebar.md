@@ -6,7 +6,7 @@
 
 ### Algebra
 
-[Log/Exponent Rules]
+[Log/Exponent Rules](https://github.com/drnickmines/MinesDiffEQ/wiki/Log-and-Exponent-Rules)
 
 [Real and Complex Roots]
 
