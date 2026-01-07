@@ -27,14 +27,9 @@ We will encounter problems like the following this semester:
 
   <p>&nbsp;</p>
 
-  <strong>Step 1: Combine the logarithms</strong>  
-  <p>
-  Using the log rule, we write
-  </p>
-
-  $$
-  \ln\!\left(\frac{x}{x+1}\right)=2
-  $$
+  <strong>Step 1: Use a log rule to combine the logarithms:</strong>  
+  
+  $$\ln\!\left(\frac{x}{x+1}\right)=2$$
 
   <p>&nbsp;</p>
 
