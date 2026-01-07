@@ -17,9 +17,9 @@ We can do a phase line analysis of the solutions, and we can see that the family
 
 The entire population eventually gets sick, or, in the case of population modeling, the population approaches the carrying capacity. The solutions we arrive at will have this behavior, and they will be of the form:
 
-$$\large \displaystyle y(t) = \frac{a}{b+ce^{dt}}$$
+$$\large \displaystyle y(t) = \frac{a}{b+ce^{-dt}}$$
 
-for constanat $\large a, b, c, d$.
+for constanat $\large a, b, c, d$. Functions of this form are called *logistics functions*.
 
 # Section Outcomes
 
