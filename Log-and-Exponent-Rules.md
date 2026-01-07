@@ -5,8 +5,8 @@ This is just a quick reminder of the log/exponent rules that will come up regula
 * $\large e^0=1$
 * $\large e^{-x}=\frac{1}{e^x}$
 * $\large e^{x+y}=e^xe^y$
-* $\large e^{x-y}= e^xe^{-y}=\frac{e^x}{e^y}
-* $\large \left(e^x\right)^y = e^{xy}
+* $\large e^{x-y}= e^xe^{-y}=\frac{e^x}{e^y}$
+* $\large \left(e^x\right)^y = e^{xy}$
 
 #  The Log Rules
 
