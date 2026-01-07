@@ -13,8 +13,6 @@ We can do a phase line analysis of the solutions, and we can see that the family
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/014d9a9c-42d1-4cac-89d7-d509d4360f5d" alt="logistic" width="400">
-
-<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:CFD_Shuttle.jpg</sub></sub>
 </div>
 
 We can see that the entire population eventually gets sick, or, in the case of population modeling, the population approaches the carrying capacity. 
