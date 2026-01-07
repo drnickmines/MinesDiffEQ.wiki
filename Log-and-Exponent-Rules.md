@@ -49,9 +49,9 @@ We will encounter problems like the following this semester:
 
   $$\large \displaystyle x - xe^2 = e^2$$
 
-  $$\large \displaystyle x(1 - e^2) = e^2$$
+  $$\large \displaystyle \Rightarrow x(1 - e^2) = e^2$$
 
-  $$\large \displaystyle x = \frac{e^2}{1 - e^2}$$
+  $$\large \displaystyle \Rightarrow x = \frac{e^2}{1 - e^2}$$
 
   <p>&nbsp;</p>
 </details>
