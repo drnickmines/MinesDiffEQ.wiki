@@ -29,29 +29,29 @@ We will encounter problems like the following this semester:
 
   <strong>Step 1: Use a log rule to combine the logarithms:</strong>  
   
-  $$\ln\left(\frac{x}{x+1}\right)=2$$
+  $$\large \displaystyle \ln\left(\frac{x}{x+1}\right)=2$$
 
   <p>&nbsp;</p>
 
   <strong>Step 2: Exponentiate both sides to get rid of the log</strong>  
   
-  $$e^{\ln\left(\frac{x}{x+1}\right)}=\frac{x}{x+1}=e^2$$
+  $$\large \displaystyle e^{\ln\left(\frac{x}{x+1}\right)}=\frac{x}{x+1}=e^2$$
 
   <p>&nbsp;</p>
 
   <strong>Step 3:Multiply both sides by <em>(x+1)</em> and distribute:
 
-  $$  x = e^2(x+1) = xe^2 + e^2 $$
+  $$\large \displaystyle x = e^2(x+1) = xe^2 + e^2$$
 
   <p>&nbsp;</p>
 
   <strong>Step 4:Move all <em>x</em>-terms to one side, factor, and divide:
 
-  $$  x - xe^2 = e^2 $$
+  $$\large \displaystyle x - xe^2 = e^2$$
 
-  $$  x(1 - e^2) = e^2$$
+  $$\large \displaystyle x(1 - e^2) = e^2$$
 
-  $$  x = \frac{e^2}{1 - e^2}$$
+  $$\large \displaystyle x = \frac{e^2}{1 - e^2}$$
 
   <p>&nbsp;</p>
 </details>
