@@ -10,7 +10,7 @@
 
 [Complex Numbers](https://github.com/drnickmines/MinesDiffEQ/wiki/Complex-Numbers)
 
-[Real and Complex Roots]
+[Real and Complex Roots](https://github.com/drnickmines/MinesDiffEQ/wiki/Real-and-Complex-Roots)
 
 ### Integration
 
