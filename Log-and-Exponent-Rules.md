@@ -39,13 +39,13 @@ We will encounter problems like the following this semester:
 
   <p>&nbsp;</p>
 
-  <strong>Step 3:Multiply both sides by <em>(x+1)</em> and distribute:
+  <strong>Step 3:Multiply both sides by $\large (x+1)$ and distribute:
 
   $$\large \displaystyle x = e^2(x+1) = xe^2 + e^2$$
 
   <p>&nbsp;</p>
 
-  <strong>Step 4:Move all <em>x</em>-terms to one side, factor, and divide:
+  <strong>Step 4:Move all $\large x$-terms to one side, factor, and divide:
 
   $$\large \displaystyle x - xe^2 = e^2$$
 
@@ -56,3 +56,23 @@ We will encounter problems like the following this semester:
   <p>&nbsp;</p>
 </details>
 
+* Simplify $\large e^{2\ln(x)}$
+
+<details>
+  <summary><strong>Click to see the solution</strong></summary>
+
+  <p>&nbsp;</p>
+
+There is a temptation to think the exponential and log cancel each other and to say $\large e^{2\ln(x)}=2x$. This is not correct!
+
+The expoential and log are inverse functions, but the 2 is in the way. We need an exponential of a log, not an expoential of 2 times a log. So we use one of our log rules to put the coefficient on the log inside the log as an exponent:
+
+$$\large e^{2\ln(x)}=e^{\ln(x^2)}$$
+
+Now we have the expoential of a log, and these cancel. Our result is:
+
+$$\large e^{2\ln(x)}=e^{\ln(x^2)}=x^2$$
+
+That expression simplifies nicely to just $\large x^2$.
+
+</details>
