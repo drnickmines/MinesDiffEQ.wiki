@@ -7,9 +7,9 @@ At various points this semester, we will need to find roots of quadratic polynom
 
   <p>&nbsp;</p>
 
-<span style="color: blue;">
+<div style="color:#0066cc;">
 We set the right hand side to 0: $\large x^2-4x=0$. We see that we can factor out an $\large x$, so we do that: $\large x(x-4)=0$. If the product of two factors is 0, one of the two factors must be 0, so we have $\large x=0$ and $\large x-4=0$. The roots are therefore $\large x=0$ and $\large x=4$. 
-</span>
+</div>
 
 </details>
 
