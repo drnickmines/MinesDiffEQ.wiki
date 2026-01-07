@@ -19,7 +19,7 @@ The entire population eventually gets sick, or, in the case of population modeli
 
 $$\large \displaystyle y(t) = \frac{a}{b+ce^{-dt}}$$
 
-for constanat $\large a, b, c, d$. Functions of this form are called *logistics functions*.
+for constanat $\large a, b, c, d$. Functions of this form are called *logistic functions*.
 
 # Section Outcomes
 
