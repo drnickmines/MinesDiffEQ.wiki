@@ -8,9 +8,21 @@ We have two nonlinear models:
 
 The model can be solved either by separation of variables or a Bernoulli transformation. It is a long process either way, but we think the Bernoulli approach is a bit quicker and easier. It's too long for a video, so we will lead you through the process in class.
 
+We can do a phase line analysis of the solutions, and we can see that the family of solutions looks something like this:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/014d9a9c-42d1-4cac-89d7-d509d4360f5d" alt="logistic" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:CFD_Shuttle.jpg</sub></sub>
+</div>
+
+We can see that the entire population eventually gets sick, or, in the case of population modeling, the population approaches the carrying capacity. 
+
 # Section Outcomes
 
 I can:
+
 * Formulate and solve first order nonlinear models (epidemiology, logistic growth).
 * Answer questions about the solutions (interpret solutions in context of the physical problem).
 
