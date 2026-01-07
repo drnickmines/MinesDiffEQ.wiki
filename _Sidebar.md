@@ -8,6 +8,8 @@
 
 [Log/Exponent Rules](https://github.com/drnickmines/MinesDiffEQ/wiki/Log-and-Exponent-Rules)
 
+[Complex Numbers](https://github.com/drnickmines/MinesDiffEQ/wiki/Complex-Numbers)
+
 [Real and Complex Roots]
 
 ### Integration
