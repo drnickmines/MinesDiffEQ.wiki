@@ -4,6 +4,12 @@
 
 # Review Material
 
+### Algebra
+
+[Log/Exponent Rules]
+
+[Real and Complex Roots]
+
 ### Integration
 
 [Change of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Review:-change-of-variables-(u%E2%80%90sub))
