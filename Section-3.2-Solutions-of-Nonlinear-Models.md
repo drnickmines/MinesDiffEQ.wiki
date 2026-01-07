@@ -1,7 +1,7 @@
 We have two nonlinear models:
 
 * Epidemiology: $\large y' = ky(N-y)$
-* Logistic Population Growth:  $\large \displaystyle y'=ky(1-\frac{y}{C})$
+* Logistic Population Growth:  $\large \displaystyle y'=ky\left(1-\frac{y}{C}\right)$
 
 >[!NOTE]
 >These two DEs are the same! We use the same model for the two situations, so we really only have one nonlinear model!
