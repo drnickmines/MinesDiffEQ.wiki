@@ -101,7 +101,7 @@ $$\large y'(t) = kx(t)y(t)$$
 
 In English, this equation reads "The read of change of the infected population (in new cases per day) is proportional to the number of interactions between the healthy and infected populations."
 
-This model has two dependent variables in it, $\large x(t)$ and $\large y(t)$. We can fix this, since we know $\large x(t)=N-y(t)$:
+This nonlinear model has two dependent variables in it, $\large x(t)$ and $\large y(t)$. We can fix this, since we know $\large x(t)=N-y(t)$:
 
 $$\large y'(t) = ky(t)(N-y(t))$$
 
