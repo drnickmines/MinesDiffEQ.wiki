@@ -49,6 +49,18 @@ $$\large P'(t) = -kP(t)$$
 
 This may model radioactive decay, the amount of medicine in the bloodstream, or the charge on a capacitor.
 
+# Logistic Growth
+
+The simple growth model above can be accurate for some situations, but it will lead to exponential growth for all time. Real populations are more complicated than that! The logistic growth model add a *carrying capacity*:
+
+$$\large y'(t) = ky(t)\left(1-\frac{y(t)}{C}\right)$$
+
+This is a nonlinear model. We will investigate it more later, but for now, notice the following:
+
+* If $\large y(t)>C$, the population shrinks ($\large y'(t)<0$).
+* If $\large y(t)<C$, the population grows ($\large y'(t)>0$).
+
+
 # Newton's Law of Heating/Cooling
 
 <p align="center"
