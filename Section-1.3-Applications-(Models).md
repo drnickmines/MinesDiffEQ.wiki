@@ -18,7 +18,10 @@ How do popoulations grow? If there are a lot of people, the population grows qui
 
 $$\large P'(t) = kP(t)$$
 
-In English, the equation above reads: "The rate of change of the population at time $\large t$ is proportional to the population itself at time $\large t$." 
+In English, the equation above reads: "The rate of change of the population at time $\large t$ is proportional to the population itself at time $\large t$." Here are two specific examples of this:
+
+* The number of births per day in the USA is proportional to how many people are in the USA.
+* The amount of money I gained in interest today is proportional to how much money is in my account.
 
 ### Units
 
