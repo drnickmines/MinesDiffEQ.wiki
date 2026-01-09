@@ -5,7 +5,7 @@ A <ins>mathematical model</ins> is an equation attempting to describe some behav
 
 Newton's 2nd Law $\large F = mx''$ is a mathematical model attempting to describe the reaction of an object to an applied force. It happens to be a very good model, meaning it accurately describes the phenomenon in question (it's so good, we call it a law!). 
 
-# Population Models
+# Simple Growth
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
