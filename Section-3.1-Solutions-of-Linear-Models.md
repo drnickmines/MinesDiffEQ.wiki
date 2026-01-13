@@ -1,6 +1,6 @@
 Back in Section 1.3, we developed DE models for population growth, radiactive decay, heating/cooling, disease spread, and tank mixing. Now that we have the tools to solve the DEs involved, we will return to the models. In this section, we focus on the linear models (growth/decay, heating/cooling, and tank mixing).
 
-There could be many questions of interest for a modeling situation: Can we land this rover on Mars? Will a vaccination campaign prevent an epidemic? In our homework and on tests, we will primarily do problems like the following population question:
+There could be many questions of interest for a modeling situation: Can we land this rover on Mars? Will a vaccination campaign prevent an epidemic? In our homework and on tests, we will primarily do problems like the following heating/cooling question:
 
 >[!NOTE]
 >We see in the video a multistep process:
