@@ -21,3 +21,8 @@ $$
 In this example, the rate of change of $\large x(t)$ depends on both $\large x(t)$ and $\large y(t)$. This system is called a *coupled* system because the dependent variables are intertwined or interdependent; that is, we need to know both $\large x$ and $\large y$ to find out about $\large x'$ and $\large y'$. In a coupled system, we have to solve the entire system simultaneously. We will learn some techniques for this in Chapters 8 and 10. 
 
 For now, we can look at a few systems that are not coupled. 
+
+The following diagram illustrates a cascade of radioactive decay:
+
+We can model this cascade with the following system of DEs:
+
