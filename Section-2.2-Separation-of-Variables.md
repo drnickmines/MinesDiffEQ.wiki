@@ -1,4 +1,4 @@
-Now that we've seen the theory and some models for first order DEs, it's time to start learning how we can solve them! Remember, when we find a solutions of a DE, we are essentially "undoing" a derivative. So, it shouldn't suprise you to hear that many solution techniques involve integrals.
+Now that we've seen the theory and some models for first order DEs, it's time to start learning how we can solve them! Remember, when we find a solutions of a DE, we are essentially "undoing" a derivative. So, it shouldn't surprise you to hear that many solution techniques involve integrals.
 
 Our first technique is called separation of variables. It's a really simple idea, but sometimes the algebra and calculus is tricky! The steps are
 
