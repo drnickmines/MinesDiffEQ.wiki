@@ -2,7 +2,7 @@ This section is really just a little sneak peak at Chapters 8 and 10. Why is it 
 
 # Multiple Dependent Variables
 
-Up to this point, every situation we've modeled involves a single dependent variable we care about. In many situations, however, there are multiple interacting dependent variables we care about. When that happens, our models are *systems* of differential equations. In math, the word system just means more than one. 
+Up to this point, every situation we've modeled involves a single dependent variable. In many situations, however, there are multiple interacting dependent variables we care about. When that happens, our models are *systems* of differential equations. In math, the word system just means more than one. 
 
 Here are some physical examples of systems of DEs:
 
