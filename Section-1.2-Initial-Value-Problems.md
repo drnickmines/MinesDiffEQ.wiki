@@ -64,8 +64,10 @@ The existence/uniqueness theorem:
 >The setting: we have a first order IVP:
 >* $\large y'=f(t,y)$
 >* $\large y(t_0)=y_0$
->Conditions: The right hand side $\large f(t,y)$ and it's partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$
->Conclusion: The IVP has (exisatence) a unique solution (uniqueness) on some time interval containing $\large t_0$. 
+>
+>Conditions: The right hand side $\large f(t,y)$ and its partial derivative $\large\frac{\partial f}{\partial y}(t,y)$ are both continuous at $\large (t_0,y_0)$
+>
+>Conclusion: The IVP has (existence) a unique solution (uniqueness) on some time interval containing $\large t_0$. 
 
 >[!NOTE]
 >1. If one of the conditions is not met, say $\large f(t,y)$ is not continuous at $\large (t_0,y_0)$, there still may be a unique solution; it just isn't guaranteed by the theorem. 
