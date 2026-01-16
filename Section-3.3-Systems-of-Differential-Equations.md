@@ -6,9 +6,34 @@ Up to this point, every situation we've modeled involves a single dependent vari
 
 Here are some physical examples of systems of DEs:
 
-* Instead of a single species, we may be interested in two species competing for the same resources. Instead of a single dependent variable, we have two interrelated dependent variables, one for each species.
+* Instead of a single species, we may be interested in two species in the same ecosystem, such as the predator/prey relationship shown in the picture. Instead of a single population, we have two interrelated populations to track.
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/ee3eb240-a701-4f14-bb45-93c88df3a943" alt="predator" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg</sub></sub>
+</div>
+
 * In an HVAC problem, we might care about the temperature in each room of a house. There may be 10 different temperatures we'd like to track, and they are all related to each other since heat flows between neighboring rooms.
-* The solar system: we want to track the x,  y, and z positions of 9 planets and the sun, so we have 30 dependnent variables! They all interact with each other through gravity.
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/c8b3039e-90ec-480d-94fb-374da1f77918" alt="HVAC" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Figure_3-_Example_of_the_Connectivity_of_a_Heating,_Ventilation,_and_Air-Conditioning_System_via_the_Internet_(15713104463).jpg</sub></sub>
+</div>
+
+* The solar system: we want to track the x,  y, and z positions of 9 planets and the sun, so we have 30 
+dependnent variables! They all interact with each other through gravity.
+
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/60ebec14-592f-4eae-87e1-77cc07984ce5" alt="solarSys" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Solar_System_graphic_by_NASA_(wide).png</sub></sub>
+</div>
 
 Mathematically, a system of DEs looks like this:
 
