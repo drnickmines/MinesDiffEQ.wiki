@@ -53,8 +53,20 @@ For now, there is one type of system of DEs we will set up and solve...
 
 We've done tank mixing with a single tank. When we have two connected tanks, we get a system of DEs. The quantity of salt in tank A is one dependent variable, and the amount in tank B is another. This can lead to a system of DEs we can solve. 
 
-Consider the following problem:
+Consider the following problem and the picture that goes with it:
 
 > Tanks A and B connected as shown in the diagram. Tank A holds 300 gallons of brine and initially contains 10 pounds of salt. Tank B holds 80 gallons of brine and initially contains 5 pounds of salt. Brine with a concentration of 3 pounds/gallon is poured into Tank A at a rate of 3 gallons/minute. Tank A drains into Tank B at a rate of 3 gallons/minute, and brine drains out of Tank B at a rate of 3 gallons/minute. Find $\large A(t)$ and $\large B(t)$, the amount of salt in tanks A and B at time $\large t$.
+
+There are three steps to solve this problem, and we've made a video for each step:
+
+Step 1: Set up the system of DEs:
+
+
+Step 2: Solve first first DE (the uncoupled DE):
+
+
+Step 3: Plug the solution of the first DE into the second DE, and solve the second DE:
+
+
 
 
