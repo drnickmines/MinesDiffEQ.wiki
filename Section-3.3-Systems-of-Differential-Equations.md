@@ -10,7 +10,7 @@ Here are some physical examples of systems of DEs:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/ee3eb240-a701-4f14-bb45-93c88df3a943" alt="predator" width="400">
+<img src="https://github.com/user-attachments/assets/ee3eb240-a701-4f14-bb45-93c88df3a943" alt="predator" width="300">
 
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg</sub></sub>
 </div>
@@ -19,7 +19,7 @@ Here are some physical examples of systems of DEs:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/c8b3039e-90ec-480d-94fb-374da1f77918" alt="HVAC" width="400">
+<img src="https://github.com/user-attachments/assets/c8b3039e-90ec-480d-94fb-374da1f77918" alt="HVAC" width="300">
 
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Figure_3-_Example_of_the_Connectivity_of_a_Heating,_Ventilation,_and_Air-Conditioning_System_via_the_Internet_(15713104463).jpg</sub></sub>
 </div>
