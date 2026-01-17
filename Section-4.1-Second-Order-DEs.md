@@ -12,7 +12,7 @@ $$\large ay''+by'+cy=f(t)$$
 
 These are second order and linear. They are also constant coefficient equations, meaning the coefficients of $\large y''$,  $\large y'$, and $\large  y$ are just constants rather than functions of $\large t%.
 
-If the right hand side is nonzero, as in the equation $\large \displaystyle \frac{d^2y}{dx^2}-2\frac{dy}{dx}+3y=4\sin(2t)$, we call the equation </ins>nonhomogeneous<ins>. The corresponding </ins>homogeneous<ins> equation is the same equation with the right hand side set to 0: $\large \displaystyle \frac{d^2y}{dx^2}-2\frac{dy}{dx}+3y=0$.
+If the right hand side is nonzero, as in the equation $\large \displaystyle \frac{d^2y}{dx^2}-2\frac{dy}{dx}+3y=4\sin(2t)$, we call the equation <ins>nonhomogeneous</ins>. The corresponding <ins>homogeneous</ins> equation is the same equation with the right hand side set to 0: $\large \displaystyle \frac{d^2y}{dx^2}-2\frac{dy}{dx}+3y=0$.
 
 This terminology is helpful because our solution techniques will involve first finding the solution of the corresponding homogeneous equation in order to get the full solution to the nonhomogeneous DE.
 
