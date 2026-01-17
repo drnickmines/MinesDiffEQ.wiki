@@ -20,7 +20,7 @@ This terminology is helpful because our solution techniques will involve first f
 
 The general solution of a second order, linear DE will have two constants in it, $\large c_1$ and $\large c_2$. For this reason, a second order IVP will have two ICs *at the same value* of the independent variable, $\large y(1)=3$ and $\large y'(1)=-2$, for example.
 
-There is another type of problem with second order DEs, a boundary value problem or BVP. A BVP also has two conditions, called boundary conditions or BCs, but they are *not* at the same value of the independent variable. A set of BCs may look like $\large y(1)=3$ and $\large y(4)=2$. This class focuses entirely on IVPs, but BVPs have their uses in many fields as well. 
+There is another type of problem with second order DEs, a <ins>boundary value problem</ins> or BVP. A BVP also has two conditions, called boundary conditions or BCs, but they are *not* at the same value of the independent variable. A set of BCs may look like $\large y(1)=3$ and $\large y(4)=2$. This class focuses entirely on IVPs, but BVPs have their uses in many fields as well. 
 
 # Linear Independence, the Wronskian, and General Solutions
 
