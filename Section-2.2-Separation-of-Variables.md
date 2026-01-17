@@ -8,6 +8,15 @@ Our first technique is called separation of variables. It's a really simple idea
 
 Here's an example:
 
+<div align="center">
+      <a href="https://youtu.be/mCZ549Gz0Ec">
+     <img 
+      src="https://img.youtube.com/vi/mCZ549Gz0Ec/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 >[!NOTE]
 >* This can work on any DE, linear or nonlinear, that is separable.
 >* Not every 1st order DE is separable!
