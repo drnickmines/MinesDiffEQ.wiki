@@ -47,6 +47,15 @@ We see from the video that the processes is fairly formulaic, but we do need to 
 
 Here's an example of when and how we use the "extra t":
 
+<div align="center">
+      <a href="https://youtu.be/aGA0DZ87htM">
+     <img 
+      src="https://img.youtube.com/vi/aGA0DZ87htM/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 # Section Outcomes
 
 I can:
