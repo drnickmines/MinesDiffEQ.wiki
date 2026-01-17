@@ -6,7 +6,21 @@ We will focus only on 2nd order DEs, but everything we do in Chapters 4 and 7 ex
 
 # Second Order, Linear, Constant Coefficient DEs
 
+The equations we will focus on have this form:
+
+$$\large ay''+by'+cy=f(t)$$
+
+These are second order and linear. They are also constant coefficient equations, meaning the coefficients of $\large y''$,  $\large y'$, and $\large  y$ are just constants rather than functions of $\large t%.
+
+If the right hand side is nonzero, as in the equation $\large \displaystyle \frac{d^2y}{dx^2}-2\frac{dy}{dx}+3y=4\sin(2t)$, we call the equation </ins>nonhomogeneous<ins>. The corresponding </ins>homogeneous<ins> equation is the same equation with the right hand side set to 0: $\large \displaystyle \frac{d^2y}{dx^2}-2\frac{dy}{dx}+3y=0$.
+
+This terminology is helpful because our solution techniques will involve first finding the solution of the corresponding homogeneous equation in order to get the full solution to the nonhomogeneous DE.
+
 # BVPs vs IVPs
+
+The general solution of a second order, linear DE will have two constants in it, $\large c_1$ and $\large c_2$. For this reason, a second order IVP will have two ICs *at the same value* of the independent variable, $\large y(1)=3$ and $\large y'(1)=-2$, for example.
+
+There is another type of problem with second order DEs, a boundary value problem or BVP. A BVP also has two conditions, called boundary conditions or BCs, but they are *not* at the same value of the independent variable. A set of BCs may look like $\large y(1)=3$ and $\large y(4)=2$. This class focuses entirely on IVPs, but BVPs have their uses in many fields as well. 
 
 # Linear Independence, the Wronskian, and General Solutions
 
