@@ -47,6 +47,8 @@
 
 [Section 3.2 Solutions of Nonlinear Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-3.2-Solutions-of-Nonlinear-Models)
 
+[Section 3.3 Systems of DEs](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-3.3-Systems-of-Differential-Equations)
+
 # Second Order DEs
 ### Theory
 
