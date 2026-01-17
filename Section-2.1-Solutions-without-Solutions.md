@@ -40,7 +40,17 @@ Notice, there are no explicit $\large t$'s in these DEs, just $\large y$'s! A DE
 3. Classify the equilibriums solutions
 4. Sketch the family of solutions
 
-Steps 1 and 2 are illustrated in this video:
+Steps 1, 2, and 3 are illustrated in this video:
+
+<div align="center">
+      <a href="https://youtu.be/aINrfMuSN7E">
+     <img 
+      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 
 Steps 3 and 4 are shown in this video:
 
