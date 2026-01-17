@@ -69,4 +69,10 @@ Step 3: Plug the solution of the first DE into the second DE, and solve the seco
 
 
 
+# Section Outcomes
+
+I can:
+* Set up a system of DEs for a double tank mixing problem.
+* Solve a double tank mixing problem if the DEs are not fully coupled.
+
 
