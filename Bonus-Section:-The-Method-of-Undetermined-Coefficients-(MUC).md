@@ -19,6 +19,15 @@ The method breaks the general solution up into two parts: $\large y(t) = y_h(t)+
 
 In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$:
 
+<div align="center">
+      <a href="https://youtu.be/Og050CS3aGg">
+     <img 
+      src="https://img.youtube.com/vi/Og050CS3aGg/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table includes examples to cover the possibilities we may encounter:
 
 |$\large f(t)$|$\large y_p(t)$ form|
