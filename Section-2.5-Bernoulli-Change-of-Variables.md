@@ -35,7 +35,16 @@ The result is the following linear DE in $\large u(t)$:
 
 Since this is a linear DE, we can now use the method of integrating factors (or possibly the method of undetermined coefficients if we have constant coefficients in our DE) to solve for $\large u(t)$. As a final step, we write the solution in terms of $\large y(t)$, the original dependent variable.
 
-In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$:
+In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$ (these are long problems, and this video is the longest of the semester so far at 7 minutes):
+
+<div align="center">
+      <a href="https://youtu.be/25UYXSmIvOE">
+     <img 
+      src="https://img.youtube.com/vi/25UYXSmIvOE/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 > This works even if $\large n$ is a fraction!
