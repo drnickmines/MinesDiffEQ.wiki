@@ -15,6 +15,15 @@ $$\large \displaystyle \left( y(t)e^{\int p(t)dt}\right)'=y'(t)e^{\int p(t)dt}+y
 
 The best way to learn this method is to see it! Here's a video example:
 
+<div align="center">
+      <a href="https://youtu.be/mN8Y-4mUGDs">
+     <img 
+      src="https://img.youtube.com/vi/mN8Y-4mUGDs/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 The steps are:
 
 1. Make sure the DE is in the right form!
