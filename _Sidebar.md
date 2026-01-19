@@ -52,6 +52,8 @@
 # Second Order DEs
 ### Theory
 
+[Section 4.1 Second Order DEs](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-4.1-Second-Order-DEs)
+
 ### Solutions
 
 ### Applications
