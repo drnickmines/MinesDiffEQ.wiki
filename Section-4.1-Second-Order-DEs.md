@@ -31,5 +31,10 @@ The following is true for any homogeneous, linear, 2nd order DE:
 >* If $\large y(t)$ is a solution, so is $\large Cy(t)$ for any constant $\large C$.
 >* If $\large y_1(t)$ and $\large y_2(t)$ are solutions, so is $\large y(t)=c_1y_1(t)+c_2y_2(t)$. This is the defining characteristic of linear DEs and is called the <ins>Principle of Superposition</ins>.
 
-# Linear Independence, the Wronskian, and General Solutions
+# Linear Independence and General Solutions
+
+Two functions are called <ins>linearly independent</ins> if one is not a constant multiple of the other. For a second order, linear, homogeneous DE, any two linearly independent solutions $\large y_1(t)$ and $\large y_2(t)$ make up what we call a <ins>fundamental set of solutions</ins>. 
+
+>[!IMPORTANT]
+>If $\large y_1(t)$ and $\large y_2(t)$ are a fundamental set of solutions to a DE, then the general solution of the DE is $\large y(t)=c_1y_1(t)+c_2y_2(t)$.
 
