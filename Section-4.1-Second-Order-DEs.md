@@ -38,3 +38,12 @@ Two functions are called <ins>linearly independent</ins> if one is not a constan
 >[!IMPORTANT]
 >If $\large y_1(t)$ and $\large y_2(t)$ are a fundamental set of solutions to a DE, then the general solution of the DE is $\large y(t)=c_1y_1(t)+c_2y_2(t)$.
 
+In the next section, we will see how to solve 2nd order, linear, constant coefficient, homogeneous DEs, and we will need to remember that the general solution always involves two linearly independent solutions. 
+
+# Section Outcomes
+
+I can:
+* Identify a second order, linear, constant coefficient, homogeneous DE.
+* Recall the definitions of homogeneous, nonhomogeneous, linearly independent, and fundamental set of solutions.
+* Recall that two linearly independent solutions are necessary to form the general solution of a second order, linear, constant coefficient, homogeneous DE.
+* Use ICs to find $\large c_1$ and $\large c_2$ in a second order IVP. 
