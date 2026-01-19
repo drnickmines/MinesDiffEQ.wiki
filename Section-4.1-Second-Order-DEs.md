@@ -27,7 +27,7 @@ There is another type of problem with second order DEs, a <ins>boundary value pr
 The following is true for any homogeneous, linear, 2nd order DE:
 
 >[!NOTE]
->* The constant function $ \large y(t)=0$ is always a solution (check it!), called the <ins>trivial solution</ins>.
+>* The constant function $\large y(t)=0$ is always a solution (check it!), called the <ins>trivial solution</ins>.
 >* If $\large y(t)$ is a solution, so is $\large Cy(t)$ for any constant $\large C$.
 >* If $\large y_1(t)$ and $\large y_2(t)$ are solutions, so is $\large y(t)=c_1y_1(t)+c_2y_2(t)$. This is the defining characteristic of linear DEs and is called the <ins>Principle of Superposition</ins>.
 
