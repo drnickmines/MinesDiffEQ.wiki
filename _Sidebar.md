@@ -2,23 +2,6 @@
  
 [Home Page](https://github.com/drnickmines/MinesDiffEQ/wiki)
 
-# Review Material
-
-### Algebra
-
-[Log/Exponent Rules](https://github.com/drnickmines/MinesDiffEQ/wiki/Log-and-Exponent-Rules)
-
-[Complex Numbers](https://github.com/drnickmines/MinesDiffEQ/wiki/Complex-Numbers)
-
-[Real and Complex Roots](https://github.com/drnickmines/MinesDiffEQ/wiki/Real-and-Complex-Roots)
-
-### Integration
-
-[Change of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Review:-change-of-variables-(u%E2%80%90sub))
-
-[Integration by Parts](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-by-Parts)
-
-[Partial Fraction Decomposition](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-using-partial-fraction-decomposition)
 
 # First Order DEs
 ### Theory
@@ -65,3 +48,21 @@
 ### Solutions
 
 ### Applications
+
+# Review Material
+
+### Algebra
+
+[Log/Exponent Rules](https://github.com/drnickmines/MinesDiffEQ/wiki/Log-and-Exponent-Rules)
+
+[Complex Numbers](https://github.com/drnickmines/MinesDiffEQ/wiki/Complex-Numbers)
+
+[Real and Complex Roots](https://github.com/drnickmines/MinesDiffEQ/wiki/Real-and-Complex-Roots)
+
+### Integration
+
+[Change of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Review:-change-of-variables-(u%E2%80%90sub))
+
+[Integration by Parts](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-by-Parts)
+
+[Partial Fraction Decomposition](https://github.com/drnickmines/MinesDiffEQ/wiki/Integration-using-partial-fraction-decomposition)
