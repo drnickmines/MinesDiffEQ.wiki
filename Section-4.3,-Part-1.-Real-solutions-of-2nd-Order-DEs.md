@@ -81,13 +81,13 @@ $$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$$
 
 Here's a video showing this case:
 
-And here are some plots of what these solutions can look like:
+And here are some plots showing what these solutions can look like:
 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/02e942a2-47ed-4ec5-b353-c9a067eee157" alt="realDistinctSols" width="400">
-<img src="https://github.com/user-attachments/assets/a41d1081-301a-49b5-8b22-2352f4886ab0" alt="realDistinctSols2" width="400">
+<img src="https://github.com/user-attachments/assets/02e942a2-47ed-4ec5-b353-c9a067eee157" alt="realDistinctSols" width="450">
+<img src="https://github.com/user-attachments/assets/a41d1081-301a-49b5-8b22-2352f4886ab0" alt="realDistinctSols2" width="450">
 </div>
 
 We see that these solutions are exponentially growing (if either $\large r_1>0$ or $\large r_2>0$) or decaying (if $\large r < 0$).
@@ -100,12 +100,12 @@ $$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 
 Here's a video showing this case:
 
-And here are some plots of what these solutions can look like:
+And here are some plots showing what these solutions can look like:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/8f5e595f-965d-4a77-9d3a-4717d0db08a2" alt="realRepeatedSols" width="400">
-<img src="https://github.com/user-attachments/assets/ff7cbae4-f23b-486a-b0c6-ba242cfa0e17" alt="realRepeatedSols2" width="400">
+<img src="https://github.com/user-attachments/assets/8f5e595f-965d-4a77-9d3a-4717d0db08a2" alt="realRepeatedSols" width="450">
+<img src="https://github.com/user-attachments/assets/ff7cbae4-f23b-486a-b0c6-ba242cfa0e17" alt="realRepeatedSols2" width="450">
 </div>
 
 We see that these solutions are exponentially growing (if $\large r>0$) or decaying (if $\large r < 0$).
