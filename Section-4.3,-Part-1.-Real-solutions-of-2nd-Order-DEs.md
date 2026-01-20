@@ -47,10 +47,19 @@ An exponential function remains the same (up to a constant) when we take derivat
 
 # Use an exponential to find the solution
 
-Now, that we have our best candidate $\large y(t)=e^(rt)$, we can try it out. Let's plug this function into the DE above to see if it really can work:
+Now, that we have our best candidate $\large y(t)=e^(rt)$, we can try it out. Let's plug this function into the DE above to see if it really can work. Start by computing the derivatives:
 
-$$\begin{align}
+$$\large \begin{align}
 y(t) = e^{rt}\\
 y'(t) = re^{rt}\\
 y''(t) = r^2e^{rt}\\
+\end{align}$$
+
+Let's plug these into the DE:
+
+$$\large \begin{align}
+ay''(t)+by'(t)+cy(t)=0\\
+\rightarrow ar^2e^{rt}+bre^{rt}+ce{rt}=0\\
+\rightarrow e^{rt}\left(ar^2+br+c\right}=0\\
+\rightarrow ar^2+br+c=0\\
 \end{align}$$
