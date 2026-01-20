@@ -30,7 +30,7 @@ And here are some plots of what these solutions can look like:
 <img src="https://github.com/user-attachments/assets/d27db31e-69be-42d1-8da9-80ef734b6ddd" alt="decayingOscillation" width="275">
 </div>
 
-These are oscillating solutions. They can be purely oscillatory (if the real part $\large \alpha=0$), they can be growing oscillations (if $\large \alpha>0$), or decaying oscillations (if $\large \alpha <0$).
+These are oscillating solutions. They can be purely oscillatory (if the real part $\large \alpha=0$), they can be exponentially growing oscillations (if $\large \alpha>0$), or exponentially decaying oscillations (if $\large \alpha <0$).
 
 
 # Section Outcomes
