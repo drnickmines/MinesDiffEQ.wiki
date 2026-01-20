@@ -60,6 +60,6 @@ Let's plug these into the DE:
 $$\large \begin{align}
 ay''(t)+by'(t)+cy(t)=0\\
 \rightarrow ar^2e^{rt}+bre^{rt}+ce{rt}=0\\
-\rightarrow e^{rt}\left(ar^2+br+c\right}=0\\
+\rightarrow e^{rt}\left(ar^2+br+c\right)=0\\
 \rightarrow ar^2+br+c=0\\
 \end{align}$$
