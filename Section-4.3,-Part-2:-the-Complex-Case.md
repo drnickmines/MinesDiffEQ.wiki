@@ -17,7 +17,7 @@ If $\large b^2-4ac<0$, we will have complex conjugate roots of the form $\large 
 
 Fortunately, Euler's formula $\large e^{it}=\cos(t)+i\sin(t)$ can help us. Through this formula along with the principle of superposition, we are able to arrive at a real general solution:
 
-$$y(t) = c_1e^{\alpha t}\cos(\beta t)+c_2e^{\alpha t}\sin(\beta t)$$
+$$\large y(t) = c_1e^{\alpha t}\cos(\beta t)+c_2e^{\alpha t}\sin(\beta t)$$
 
 Here's a video showing an example of this complex root case:
 
