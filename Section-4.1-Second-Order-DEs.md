@@ -64,3 +64,4 @@ I can:
 * Recall the definitions of homogeneous, nonhomogeneous, linearly independent, and fundamental set of solutions.
 * Recall that two linearly independent solutions are necessary to form the general solution of a second order, linear, constant coefficient, homogeneous DE.
 * Use ICs to find $\large c_1$ and $\large c_2$ in a second order IVP. 
+* Show that two functions are linearly independent using the Wronskian.
