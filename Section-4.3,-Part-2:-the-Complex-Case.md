@@ -15,7 +15,7 @@ $$\large \displaystyle r_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
 
 If $\large b^2-4ac<0$, we will have complex conjugate roots of the form $\large \alpha\pm \beta i$. Following our pattern, we get a general solution $\large y(t) = c_1e^{(\alpha+\beta i)t}+c_2e^{(\alpha-\beta i)t}$. This works mathematically, but it's not a great solution for us. We started with real numbers, and we will be modeling real scenarios, we do not want complex numbers in our solutions!
 
-Fortunately, Euler's formula $\large e^{it}=\cos(t)+i\sin(t)$ can help us. Through this formula along with the principle of superposition, we are able to arrive at a *real* general solution:
+Fortunately, Euler's formula $\large e^{it}=\cos(t)+i\sin(t)$ can help us. Through this formula along with the principle of superposition, we are able to take the complex solution above arrive at a *real* general solution:
 
 $$\large y(t) = c_1e^{\alpha t}\cos(\beta t)+c_2e^{\alpha t}\sin(\beta t)$$
 
