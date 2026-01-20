@@ -89,6 +89,9 @@ $$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 
 Here's a video showing this case:
 
+>[!NOTE]
+>This technique requires finding the roots of quadratic polynomials, which is reviewed here: [Real and Complex Roots](https://github.com/drnickmines/MinesDiffEQ/wiki/Real-and-Complex-Roots)
+
 # Section Outcomes
 
 I can:
