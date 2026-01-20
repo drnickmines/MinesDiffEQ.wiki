@@ -83,7 +83,7 @@ Here's a video showing this case:
 
 And here are some plots of what these solutions can look like:
 
-We see that these solutions are exponentially growing (if $\large r>0$) or decaying (if $\large r < 0$).
+We see that these solutions are exponentially growing (if either $\large r_1>0$ or $\large r_2>0$) or decaying (if $\large r < 0$).
 
 # Real, Repeated Roots
 
