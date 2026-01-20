@@ -46,7 +46,14 @@ It's usually pretty easy to verify that two functions are linearly independent (
 
 To show that functions are linearly independent, we use something called the <ins>Wronskian</ins>. The Wronskian of two functions $\large f(x)$ and $\large g(x)$ is a determinant of a matrix:
 
-$$\large W=\det\begin{bmatrix} f(x) & g(x) \\ f'(x) & g'(x) \end{bmatrix}$$
+$$
+\large
+W=
+\begin{vmatrix}
+f(x) & g(x) \\
+f'(x) & g'(x)
+\end{vmatrix}
+$$
 
 If the Wronskian of $\large f(x)$ and $\large g(x)$ is not zero for any value of $\large x$, then $\large f(x)$ and $\large g(x)$ are linearly independent at that value of $\large x$. The following video gives an example of the type of problem you will see in homework:
 
