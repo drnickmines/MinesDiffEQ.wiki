@@ -4,7 +4,7 @@ $$\large ay''+by'+cy=0$$
 
 depend on the roots of the quadratic $\large ar^2+br+c=0$. We look at the two cases where the roots are real. Let's get that third case - the complex numbers case - taken care of!
 
->[!NOTES]
+>[!NOTE]
 >There is a brief review of complex numbers here: [Complex Numbers](https://github.com/drnickmines/MinesDiffEQ/wiki/Complex-Numbers).
 
 # Complex Conjugate Roots
