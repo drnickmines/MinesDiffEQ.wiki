@@ -83,6 +83,13 @@ Here's a video showing this case:
 
 And here are some plots of what these solutions can look like:
 
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/02e942a2-47ed-4ec5-b353-c9a067eee157" alt="realDistinctSols" width="400">
+<img src="https://github.com/user-attachments/assets/a41d1081-301a-49b5-8b22-2352f4886ab0" alt="realDistinctSols2" width="400">
+</div>
+
 We see that these solutions are exponentially growing (if either $\large r_1>0$ or $\large r_2>0$) or decaying (if $\large r < 0$).
 
 # Real, Repeated Roots
@@ -94,6 +101,11 @@ $$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 Here's a video showing this case:
 
 And here are some plots of what these solutions can look like:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/801e150a-26f8-487f-a5e4-4546e328a244" alt="genSol" width="400">
+</div>
 
 We see that these solutions are exponentially growing (if $\large r>0$) or decaying (if $\large r < 0$).
 
