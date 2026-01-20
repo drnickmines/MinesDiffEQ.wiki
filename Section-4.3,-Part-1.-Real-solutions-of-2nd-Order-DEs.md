@@ -19,7 +19,7 @@ Think it through for a moment. Why can't we have a power or polynomial $\large y
 <p>&nbsp;</p>
 </details>
 
-Think again. Why won't a sine function $\large y(t)=\sin(nt)$ work?
+Think again. Why won't a sine function $\large y(t)=\sin(t)$ work?
 
 <details>
   <summary>Click to see the answers</summary>
