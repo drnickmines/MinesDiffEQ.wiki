@@ -21,7 +21,13 @@ $$y(t) = c_1e^{\alpha t}\cos(\beta t)+c_2e^{\alpha t}\sin(\beta t)$$
 
 Here's a video showing an example of this complex root case:
 
-# Solution Plots
+And here are some plots of what these solutions can look like:
+
+These are oscillating solutions. They can be purely oscillatory (if the real part $\large \alpha=0$), they can be growing oscillations (if $\large \alpha>0$), or decaying oscillations (if $\large \alpha <0$).
 
 
+# Section Outcomes
 
+I can:
+* Solve 2nd order, linear, homogeneous, constant coefficient DEs or IVPs.
+* Visaulize plots of the solutions.
