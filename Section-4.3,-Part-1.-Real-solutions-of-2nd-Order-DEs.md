@@ -27,7 +27,7 @@ Think again. Why won't a sine function $\large y(t)=\sin(nt)$ work?
 
 <p>&nbsp;</p>
 
->The derivatives $\large y''$, $\large y'$, and $\large y$ will contain two cosines and one sine. We can't add those together to get 0!
+>With derivatives $\large y''$, $\large y'$, and $\large y$, we'll have two cosines and one sine. We can't add those together to get 0!
 
 <p>&nbsp;</p>
 </details>
