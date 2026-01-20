@@ -23,6 +23,13 @@ Here's a video showing an example of this complex root case:
 
 And here are some plots of what these solutions can look like:
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7d4ac0e9-8a5a-432e-af16-23a37111631a" alt="Oscillation" width="300">
+<img src="https://github.com/user-attachments/assets/6a49e3fd-9cac-422e-8217-35fa384acd82" alt="growingOscillation" width="300">
+<img src="https://github.com/user-attachments/assets/d27db31e-69be-42d1-8da9-80ef734b6ddd" alt="decayingOscillation" width="300">
+</div>
+
 These are oscillating solutions. They can be purely oscillatory (if the real part $\large \alpha=0$), they can be growing oscillations (if $\large \alpha>0$), or decaying oscillations (if $\large \alpha <0$).
 
 
