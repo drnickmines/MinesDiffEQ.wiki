@@ -39,6 +39,8 @@
 
 ### Solutions
 
+[Section 4.3A Real Solutions of 2nd Order DEs](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-4.3,-Part-1.-Real-solutions-of-2nd-Order-DEs)
+
 ### Applications
 
 
