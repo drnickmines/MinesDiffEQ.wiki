@@ -40,6 +40,16 @@ Two functions are called <ins>linearly independent</ins> if one is not a constan
 
 In the next section, we will see how to solve 2nd order, linear, constant coefficient, homogeneous DEs, and we will need to remember that the general solution always involves two linearly independent solutions. 
 
+# The Wronksian
+
+It's usually pretty easy to verify that two functions are linearly independent (they are not constant multiples of each other). But with more functions, things get trickier - both the definition of linear independence and the analysis of it. 
+
+To show that functions are linearly independent, we use something called the <ins>Wronskian</ins>. The Wronskian of two functions $\large f(x)$ and $\large g(x)$ is a determinant of a matrix:
+
+$$\large W=\det\begin{bmatrix} f(x) & g(x) \\ f'(x) & g'(x) \end{bmatrix}$$
+
+If the Wronskian of $\large f(x)$ and $\large g(x)$ is not zero for any value of $\large x$, then $\large f(x)$ and $\large g(x)$ are linearly independent at that value of $\large x$. The following video gives an example of the type of problem you will see in homework:
+
 # Section Outcomes
 
 I can:
