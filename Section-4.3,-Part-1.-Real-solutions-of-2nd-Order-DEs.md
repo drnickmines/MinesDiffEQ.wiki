@@ -83,6 +83,8 @@ Here's a video showing this case:
 
 And here are some plots of what these solutions can look like:
 
+We see that these solutions are exponentially growing (if $\large r>0$) or decaying (if $\large r < 0$).
+
 # Real, Repeated Roots
 
 If the quadratic $\large ar^2+br+c=0$ has two real, repeated roots $\large r_1=r_2=r$, we have only one solution. We still need a second, linearly independent solution. Turns out, a simple extra $\large t$ always does the trick (you can see this from a technique called *reduction of order* which we are not studying this semester, but it is Section 4.2 in the textbook). The general solution of $\large ay''+by'+cy=0$ is
@@ -93,10 +95,13 @@ Here's a video showing this case:
 
 And here are some plots of what these solutions can look like:
 
+We see that these solutions are exponentially growing (if $\large r>0$) or decaying (if $\large r < 0$).
+
 >[!NOTE]
 >This technique requires finding the roots of quadratic polynomials, which is reviewed here: [Real and Complex Roots](https://github.com/drnickmines/MinesDiffEQ/wiki/Real-and-Complex-Roots)
 
 # Section Outcomes
 
 I can:
-* Solve 2nd order, linear, homogeneous, constant coefficient DEs.
+* Solve 2nd order, linear, homogeneous, constant coefficient DEs or IVPs.
+* Visaulize plots of the solutions.
