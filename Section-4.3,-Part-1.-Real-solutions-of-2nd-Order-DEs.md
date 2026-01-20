@@ -63,3 +63,18 @@ $$\large \begin{align}
 &\Rightarrow e^{rt}\left(ar^2+br+c\right)=0\\
 &\Rightarrow ar^2+br+c=0\\
 \end{align}$$
+
+We see that if $\large e^{rt}$ is to be a solution of our DE, $\large r$ must satisfy a quadratic equation $\large ar^2+br+c=0$. We have our solution!
+
+>[!IMPORTANT]
+>Solutions of the second order, linear, homogeneous, constant coefficient DE $\large ay''+by'+cy=0$ are the exponential functions $\large y(t)=e^{rt}$ where $\large r$ is a root of $\large ar^2+br+c=0$. 
+
+# General Solution
+
+Now, we know a general solution requires two linearly independent solutions. Fortunately, a quadratic equation has two roots! The two roots will give us our two linearly independent solutions. There are three cases of roots we can get from a quadratic equation: (1) real, distinct roots, (2) real, repeated roots, and (3) complex conjugate roots. We'll learn how to handle the first two cases today, and we'll do the complex case next time.
+
+# Real, Distinct Roots
+
+# Real, Repeated Roots
+
+
