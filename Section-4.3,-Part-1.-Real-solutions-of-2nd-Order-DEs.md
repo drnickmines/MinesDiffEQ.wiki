@@ -47,7 +47,7 @@ An exponential function remains the same (up to a constant) when we take derivat
 
 # Use an exponential to find the solution
 
-Now, that we have our best candidate $\large y(t)=e^(rt)$, we can try it out. Let's plug this function into the DE above to see if it really can work. Start by computing the derivatives:
+Now, that we have our best candidate $\large y(t)=e^{rt}$, we can try it out. Let's plug this function into the DE above to see if it really can work. Start by computing the derivatives:
 
 $$\large \begin{align}
 y(t) &= e^{rt}\\
