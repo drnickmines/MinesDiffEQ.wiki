@@ -41,6 +41,8 @@
 
 [Section 4.3A Real Solutions of 2nd Order DEs](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-4.3,-Part-1.-Real-solutions-of-2nd-Order-DEs)
 
+[Section 4.3B The Complex Roots Case](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-4.3,-Part-2:-the-Complex-Case)
+
 ### Applications
 
 
