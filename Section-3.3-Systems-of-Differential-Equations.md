@@ -61,12 +61,36 @@ There are three steps to solve this problem, and we've made a video for each ste
 
 Step 1: Set up the system of DEs:
 
+<div align="center">
+      <a href="https://youtu.be/i-jNogNTtsc">
+     <img 
+      src="https://img.youtube.com/vi/i-jNogNTtsc/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Step 2: Solve first first DE (the uncoupled DE):
 
+<div align="center">
+      <a href="https://youtu.be/NbuMZTI84Aw">
+     <img 
+      src="https://img.youtube.com/vi/NbuMZTI84Aw/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Step 3: Plug the solution of the first DE into the second DE, and solve the second DE:
 
+<div align="center">
+      <a href="https://youtu.be/xRRbXHAeLxc">
+     <img 
+      src="https://img.youtube.com/vi/xRRbXHAeLxc/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 
 # Section Outcomes
