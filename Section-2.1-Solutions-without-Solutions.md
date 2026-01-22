@@ -43,6 +43,18 @@ Notice, there are no explicit $\large t$'s in these DEs, just $\large y$'s! A DE
 Steps 1, 2, and 3 are illustrated in this video:
 
 <div align="center">
+      <a href="https://youtu.be/MSiHFQb21NA">
+     <img 
+      src="https://img.youtube.com/vi/MSiHFQb21NA/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
+Step 4 is shown in this video:
+
+
+<div align="center">
       <a href="https://youtu.be/aINrfMuSN7E">
      <img 
       src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
@@ -51,17 +63,6 @@ Steps 1, 2, and 3 are illustrated in this video:
       </a>
     </div>
 
-
-Step 4 is shown in this video:
-
-<div align="center">
-      <a href="https://youtu.be/MSiHFQb21NA">
-     <img 
-      src="https://img.youtube.com/vi/MSiHFQb21NA/0.jpg" 
-      alt="Directional Derivative" 
-      style="width:100%;">
-      </a>
-    </div>
 
 Do we get a perfect representation of the solutions in this way? No! But we get a good idea of the qualitative behaviors of the solutions, which is often all we need. 
 
