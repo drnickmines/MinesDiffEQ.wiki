@@ -2,6 +2,15 @@ Back in Section 1.3, we developed DE models for population growth, radiactive de
 
 There could be many questions of interest for a modeling situation: Can we land this rover on Mars? Will a vaccination campaign prevent an epidemic? In our homework and on tests, we will primarily do problems like the following heating/cooling question:
 
+<div align="center">
+      <a href="https://youtu.be/nMH-pQQHh6o">
+     <img 
+      src="https://img.youtube.com/vi/nMH-pQQHh6o/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 >[!NOTE]
 >We see in the video a multistep process:
 >1. Formulate the model (write down the DE)
