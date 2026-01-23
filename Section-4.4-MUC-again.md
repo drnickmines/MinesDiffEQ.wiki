@@ -30,7 +30,7 @@ Here's an example with a 2nd order DE:
 
 # Extra t
 
-Recall that if the $\large y_p(t)$ form is alreay a part of $\large y_h(t)$, we need to add an extra $\large t$ to our $\y_p(t)$. Here's an example of that:
+Recall that if the $\large y_p(t)$ form is alreay a part of $\large y_h(t)$, we need to add an extra $\large t$ to our $\large y_p(t)$. Here's an example of that:
 
 Here are a few scenarios that outline where the extra $\large t$ will go:
 
