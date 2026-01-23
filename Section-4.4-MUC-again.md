@@ -32,8 +32,49 @@ Here's an example with a 2nd order DE:
 
 Recall that if the $\large y_p(t)$ form is alreay a part of $\large y_h(t)$, we need to add an extra $\large t$ to our $\y_p(t)$. Here's an example of that:
 
-Here are a few scenarios that outline where the extra $\large t$ might go:
+Here are a few scenarios that outline where the extra $\large t$ will go:
+
+* For $\large y''$, we have $\large y_h(t)=$. What should we use for $\large y_p(t)$?
+
+<details>
+  <summary>Click to see the answers</summary>
 
 
+<p>&nbsp;</p>
+
+> The table suggests 
+
+<p>&nbsp;</p>
+</details>
+
+* For $\large y''$, we have $\large y_h(t)=$. What should we use for $\large y_p(t)$?
+
+<details>
+  <summary>Click to see the answers</summary>
 
 
+<p>&nbsp;</p>
+
+> The table suggests 
+
+<p>&nbsp;</p>
+</details>
+
+* For $\large y''$, we have $\large y_h(t)=$. What should we use for $\large y_p(t)$?
+
+<details>
+  <summary>Click to see the answers</summary>
+
+
+<p>&nbsp;</p>
+
+> The table suggests 
+
+<p>&nbsp;</p>
+</details>
+
+
+# Section Outcomes
+
+I can:
+* Solve 2nd order, linear, nonhomogeneous, constant coefficient DEs or IVPs using MUC.
