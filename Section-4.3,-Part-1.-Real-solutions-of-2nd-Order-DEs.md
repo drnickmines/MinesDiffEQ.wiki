@@ -64,7 +64,7 @@ $$\large \begin{align}
 &\Rightarrow ar^2+br+c=0\\
 \end{align}$$
 
-We see that if $\large e^{rt}$ is to be a solution of our DE, $\large r$ must satisfy a quadratic equation $\large ar^2+br+c=0$. We have our solution!
+We see that if $\large e^{rt}$ is to be a solution of our DE, $\large r$ must satisfy a quadratic equation (which is called the <ins>characteristic polynomial</ins>) $\large ar^2+br+c=0$. We have our solution!
 
 >[!IMPORTANT]
 >Solutions of the second order, linear, homogeneous, constant coefficient DE $\large ay''+by'+cy=0$ are the exponential functions $\large y(t)=e^{rt}$ where $\large r$ is a root of $\large ar^2+br+c=0$. 
