@@ -43,6 +43,8 @@
 
 [Section 4.3B The Complex Roots Case](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-4.3,-Part-2:-the-Complex-Case)
 
+[Section 4.4 MUC again](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-4.4-MUC-again)
+
 ### Applications
 
 
