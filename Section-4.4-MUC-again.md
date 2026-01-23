@@ -34,20 +34,20 @@ Recall that if the $\large y_p(t)$ form is alreay a part of $\large y_h(t)$, we 
 
 Here are a few scenarios that outline where the extra $\large t$ will go:
 
-* For $\large y''$, we have $\large y_h(t)=$. What should we use for $\large y_p(t)$?
+* For $\large y''+3y'+2y=3e^{-2t}$, we have $\large y_h(t)=c_1e^{-t}+c_2e^{-2t}$. What should we use for $\large y_p(t)$?
 
 <details>
-  <summary>Click to see the answers</summary>
+  <summary>Click to see the answer</summary>
 
 
 <p>&nbsp;</p>
 
-> The table suggests 
+> The table suggests we use $\large y_p(t)=Ae^{-2t}$, but this is already a part of the homogeneous solution! So we use $\large y_p(t)=Ate^{-2t}$ instead.
 
 <p>&nbsp;</p>
 </details>
 
-* For $\large y''$, we have $\large y_h(t)=$. What should we use for $\large y_p(t)$?
+* For $\large y''+4y=2\cos(2t)$, we have $\large y_h(t)=c_1\cos(2t)+c_2\sin(2t)$. What should we use for $\large y_p(t)$?
 
 <details>
   <summary>Click to see the answers</summary>
@@ -55,12 +55,12 @@ Here are a few scenarios that outline where the extra $\large t$ will go:
 
 <p>&nbsp;</p>
 
-> The table suggests 
+> The table suggests we use $\large y_p(t) = A\cos(2t)+B\sin(2t)$, but this is already a part of the homogeneous solution! So we use $\large y_p(t) = At\cos(2t)+Bt\sin(2t)$. This problem stinks because the derivatives all require product rules, so you end up with a ton of terms to keep track of.
 
 <p>&nbsp;</p>
 </details>
 
-* For $\large y''$, we have $\large y_h(t)=$. What should we use for $\large y_p(t)$?
+* For $\large y''-6y'+9y=e^{3t}$, we have $\large y_h(t)=c_1e^{3t}+c_2te^{3t}$. What should we use for $\large y_p(t)$?
 
 <details>
   <summary>Click to see the answers</summary>
@@ -68,7 +68,7 @@ Here are a few scenarios that outline where the extra $\large t$ will go:
 
 <p>&nbsp;</p>
 
-> The table suggests 
+> The table suggests $\large y_p(t)=Ae^{3t}$, but that is already part of the homogeneous solution. So we want to use an extra t: $\large y_p(t)=Ate^{3t}$. But wait! This is also already part of the homogeneous solution! So we use $\large y_p(t) = At^2e^{3t}$. Crazy.
 
 <p>&nbsp;</p>
 </details>
