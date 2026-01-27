@@ -29,7 +29,7 @@ Even in the absence of an actual physical damper, simple friction in the system 
 
 In class, we will derive the differential equation to model the mass-spring system. It is a 2nd order, linear, constant coefficient, homogeneous equation:
 
-$$my''(t)+\beta y'(t)+ky(t)=0$$
+$$\large my''(t)+\beta y'(t)+ky(t)=0$$
 
 We've already learned how to solve equations like this one! 
 
