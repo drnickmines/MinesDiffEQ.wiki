@@ -53,7 +53,7 @@ IMAGE
 
 When we add damping, our solution (according to Section 4.3) will depend on the roots of the characteristic polynomial:
 
-$$r_{1,2} = \frac{-\beta\pm \sqrt{\beta^2-4km}}{2m}$$
+$$\large r_{1,2} = \frac{-\beta\pm \sqrt{\beta^2-4km}}{2m}$$
 
 There are three cases that correspond to the three types of solutions we've seen for these types of problems. 
 
