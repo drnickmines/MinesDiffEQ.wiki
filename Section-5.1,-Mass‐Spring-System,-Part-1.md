@@ -61,7 +61,7 @@ There are three cases that correspond to the three types of solutions we've seen
 
 In this case, the damping $\large \beta$ is large relative to the other constants. The quadratic equation will return two negative, real roots, and our general solution will be:
 
-$$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$
+$$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$$
 
 This solution decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>overdamping</ins>. Here are some plots illustrating overdamped systems:
 
@@ -71,7 +71,7 @@ IMAGES
 
 In this case, the quadratic equation will return a real, negative, repeated root. Our general solution will be:
 
-$$\large y(t)=c_1e^{rt}+c_2te^{rt}$
+$$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 
 This solution also decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>critical damping</ins>. It is a boundary case between the other two cases. Here are some plots illustrating overdamped systems:
 
@@ -79,7 +79,7 @@ This solution also decays quickly to zero. Physically, the mass returns quickly 
 
 In this case, the damping is small relative to $\large m$ and $\large k$. The roots we get are complex conjugates with a negative real part. The general solution is:
 
-$$\large y(t)=c_1e^{at}\cos(bt)+c_2e^{at}\sin(bt)$
+$$\large y(t)=c_1e^{at}\cos(bt)+c_2e^{at}\sin(bt)$$
 
 These solutions also approach zero (the mass must eventually come to rest!), but they oscillate as they approach zero. This case is called <ins>underdamping</ins>. 
 
