@@ -9,12 +9,77 @@ This is a simple mechanical system, but the mathematics is rich. We will look at
 
 # Mass Spring Physics
 
+An object of mass $\large m$ is attached to the spring. The object is pushed or pulled away from the resting position and released. We are interested in the resulting motion. When does the system oscillate? When does the mass quickly and directly return to equilibrium? 
+
+The free body diagram for the situation is here:
+
+There are ultimately three constants involved in this problem: the mass $\large m$, the <ins>spring constant</ins> $\large k$, and the <damping constant> $\large \beta$. 
+
+The spring constant is a measure of how stiff the spring is or how much force is necessary to extend or compress the spring. 
+
+IMAGE OF LOOSE AND TIGHT SPRINGS
+
+Damping in a mass-spring system is something added to the system to reduce oscillations. A shock absorber is an example of a damper:
+
+IMAGE OF SHOCK ABSORBER
+
+Even in the absence of an actual physical damper, simple friction in the system will act as a damper. 
+
 # Mass Spring Differential Equation
 
+In class, we will derive the differential equation to model the mass-spring system. It is a 2nd order, linear, constant coefficient, homogeneous equation:
+
+$$my''(t)+\beta y'(t)+ky(t)=0$$
+
+We've already learned how to solve equations like this one! 
+
+In class, we will see that, since $\large m$, $\large \beta$, and $\large k$ are all positive, all solutions to this DE will decay to zero as $\time t\to \infty$. This is consistent with our phsyical intuition...the mass must stop oscillating after a while. 
 
 
 # No Damping Ideal Case
 
+It can be useful to consider an idealized case of no damping (no friction): $\large my''+ky=0$. This is not physically possible, but it is a nice, simple model that we can use with good results in situations where the damping is low. In this case, the solution (from the techniques of Section 4.3) is:
+
+$$\large y(t) = c_1\cos(\omega t)+c_2(\omega t)$$
+
+where $\large \displaystyle \omega = \sqrt{\frac{k}{m}}$ is called the <ins>natural frequency</ins> of the system. This is the frequency the system would like to oscillate at in the absence of any friction or external forces.
+
+This solution is sometimes called *simple harmonic motion*. It is just pure oscillation for all time, as shown here:
+
+IMAGE
+
+
 # Damping Cases
 
-An object of mass $\large m$ is attached to the end of a spring with spring constant $\large k$ and damping constant $\beta$. 
+When we add damping, our solution (according to Section 4.3) will depend on the roots of the characteristic polynomial:
+
+$$r_{1,2} = \frac{-\beta\pm \sqrt{\beta^2-4km}}{2m}$$
+
+There are three cases that correspond to the three types of solutions we've seen for these types of problems. 
+
+## Case 1: $\large \beta^2-4km>0$
+
+In this case, the damping $\large \beta$ is large relative to the other constants. The quadratic equation will return two negative, real roots, and our general solution will be:
+
+$$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$
+
+This solution decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>overdamping</ins>. Here are some plots illustrating overdamped systems:
+
+IMAGES
+
+## Case 2: $\large \beta^2-4km=0$
+
+In this case, the quadratic equation will return a real, negative, repeated root. Our general solution will be:
+
+$$\large y(t)=c_1e^{rt}+c_2te^{rt}$
+
+This solution also decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>critical damping</ins>. It is a boundary case between the other two cases. Here are some plots illustrating overdamped systems:
+
+## Case 3: $\large \beta^2-4km<0$
+
+In this case, the damping is small relative to $\large m$ and $\large k$. The roots we get are complex conjugates with a negative real part. The general solution is:
+
+$$\large y(t)=c_1e^{at}\cos(bt)+c_2e^{at}\sin(bt)$
+
+These solutions also approach zero (the mass must eventually come to rest!), but they oscillate as they approach zero. This case is called <ins>underdamping</ins>. 
+
