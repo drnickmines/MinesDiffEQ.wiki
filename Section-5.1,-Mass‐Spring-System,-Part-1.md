@@ -59,7 +59,7 @@ There are three cases that correspond to the three types of solutions we've seen
 
 ## Case 1: $\large \beta^2-4km>0$
 
-In this case, the damping $\large \beta$ is large relative to the other constants. The quadratic equation will return two negative, real roots, and our general solution will be:
+In this case, the damping $\large \beta$ is large relative to the other constants. The quadratic equation will return two negative, real roots $\large r_1$ and $\large r_2$, and our general solution will be:
 
 $$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$$
 
@@ -69,7 +69,7 @@ IMAGES
 
 ## Case 2: $\large \beta^2-4km=0$
 
-In this case, the quadratic equation will return a real, negative, repeated root. Our general solution will be:
+In this case, the quadratic equation will return a real, negative, repeated root $\large r$. Our general solution will be:
 
 $$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 
@@ -77,7 +77,7 @@ This solution also decays quickly to zero. Physically, the mass returns quickly 
 
 ## Case 3: $\large \beta^2-4km<0$
 
-In this case, the damping is small relative to $\large m$ and $\large k$. The roots we get are complex conjugates with a negative real part. The general solution is:
+In this case, the damping is small relative to $\large m$ and $\large k$. The roots we get are complex conjugates with a negative real part $\large a\pm bi$. The general solution is:
 
 $$\large y(t)=c_1e^{at}\cos(bt)+c_2e^{at}\sin(bt)$$
 
