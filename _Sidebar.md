@@ -47,6 +47,7 @@
 
 ### Applications
 
+[Section 5.1 Mass Spring Systems, Part 1](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-5.1,-Mass%E2%80%90Spring-System,-Part-1)
 
 # Systems of DEs
 ### Theory
