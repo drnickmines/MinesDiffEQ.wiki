@@ -109,6 +109,15 @@ $$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 
 Here's a video showing this case:
 
+<div align="center">
+      <a href="https://youtu.be/1_iNNKFLm4Y">
+     <img 
+      src="https://img.youtube.com/vi/1_iNNKFLm4Y/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 And here are some plots showing what these solutions can look like:
 
 <p align="center"
