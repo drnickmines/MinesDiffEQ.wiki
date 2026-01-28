@@ -8,9 +8,9 @@ $$\large my''+\beta y' + ky =F(t)$$
 
 The nonhomogeneous term in this context is called a <ins>forcing term</ins>. It represents any external forcing we add to the system - such as a motor attached to force the mass to move in a certain way, a collisions with potholes in the case of a shock absorber on a car, or wind causing a skyscraper to oscillate.
 
-We will take $\large F(t) = A\cos(\omega_0 t)$, so our equation is:
+We will take $\large F(t) = F_0\cos(\omega_0 t)$, so our equation is:
 
-$$\large my''+\beta y' + ky =A\cos(\omega_0 t)$$
+$$\large my''+\beta y' + ky =F_0\cos(\omega_0 t)$$
 
 We call $\large \omega_0$ the <ins>forcing frequency</ins>. It is the frequency at which we are pushing the mass. 
 
