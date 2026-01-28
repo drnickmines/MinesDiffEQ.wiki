@@ -87,8 +87,8 @@ This solution decays quickly to zero. Physically, the mass returns quickly to eq
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/151cb4b2-7de3-40f7-b4ec-f81797cace5f" alt="overdamped1" width="400">
-<img src="https://github.com/user-attachments/assets/4ba33884-43c4-4e04-b782-56d4cb9820c4" alt="overdamped2" width="400">
+<img src="https://github.com/user-attachments/assets/151cb4b2-7de3-40f7-b4ec-f81797cace5f" alt="overdamped1" width="300">
+<img src="https://github.com/user-attachments/assets/4ba33884-43c4-4e04-b782-56d4cb9820c4" alt="overdamped2" width="300">
 </div>
 
 ## Case 2: $\large \beta^2-4km=0$
@@ -97,7 +97,13 @@ In this case, the quadratic equation will return a real, negative, repeated root
 
 $$\large y(t)=c_1e^{rt}+c_2te^{rt}$$
 
-This solution also decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>critical damping</ins>. It is a boundary case between the other two cases. Here are some plots illustrating overdamped systems:
+This solution also decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>critical damping</ins>. It is a boundary case between the other two cases. Here are some plots illustrating critically damped systems:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/e488f530-cab5-42b6-8c97-72c8cad94fc8" alt="CritDamped1" width="300">
+<img src="https://github.com/user-attachments/assets/bd712f06-618f-4e8b-a2f1-955b3780b1ac" alt="CritDamped2" width="300">
+</div>
 
 ## Case 3: $\large \beta^2-4km<0$
 
@@ -105,5 +111,11 @@ In this case, the damping is small relative to $\large m$ and $\large k$. The ro
 
 $$\large y(t)=c_1e^{at}\cos(bt)+c_2e^{at}\sin(bt)$$
 
-These solutions also approach zero (the mass must eventually come to rest!), but they oscillate as they approach zero. This case is called <ins>underdamping</ins>. 
+These solutions also approach zero (the mass must eventually come to rest!), but they oscillate as they approach zero. This case is called <ins>underdamping</ins>. Here are some plots illustrating underdamped systems:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/3b66613e-163c-4ab5-8a2d-055b0b0b2e11" alt="underdamped1" width="300">
+<img src="https://github.com/user-attachments/assets/3446e276-e5b7-4bf2-a161-7bd76b6f38f3" alt="underdamped2" width="300">
+</div>
 
