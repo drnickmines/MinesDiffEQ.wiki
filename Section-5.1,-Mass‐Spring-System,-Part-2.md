@@ -26,7 +26,7 @@ Something we learned last time is that, since $\large m$, $\large \beta$, and $\
 
 The other part of the solution, the $\large y_p(t) = A\cos(\omega_0 t)+B\sin(\omega_0 t)$, on the other hand, oscillates forever (or, for as long as we continue to force the motion of the system). We call this solution the <ins>steady state solution</ins>. The steady state represents what the mass-pring system does once the energy from initial conditions is damped out.
 
-Here we see the solution of a mass-spring system $\large \displaystyle 3y''+4y'+9y=\cos(t)$. We've plotted the full solution on the left. On the right, we've split the full solution into the transient and steady state solutions. 
+Here we see the solution of a mass-spring system $\large \displaystyle 3y''+4y'+9y=\cos(t)$. We've have the full solution on the left. On the right, we've split the full solution into the transient and steady state solutions. 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
