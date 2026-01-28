@@ -22,4 +22,8 @@ $$\large y(t) = y_h(t)+y_p(t) = y_h(t) + A\cos(\omega_0 t)+B\sin(\omega_0 t)$$
 
 # Transient and Steady State solutions
 
+Something we learned last time is that, since $\large m$, $\large \beta$, and $\large k$ are all positive, the $\large y_h(t)$ solution approaches 0 as $\large t\to \infty$. Because this behavior/motion dies out in time, we call it the <ins>transient</ins> solution. The transient solution represents what the mass-spring system would do without any forcing based only on the initial position and velocity of the mass. 
+
+The other part of the solution, the $\large y_p(t) = A\cos(\omega_0 t)+B\sin(\omega_0 t)$, on the other hand, oscillates forever (or, for as long as we continue to force the motion of the system). We call this solution the <ins>steady state solution</ins>. The steady state represents what the mass-pring system does once the energy from initial conditions is damped out.
+
 
