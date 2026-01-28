@@ -105,6 +105,8 @@ This solution also decays quickly to zero. Physically, the mass returns quickly 
 <img src="https://github.com/user-attachments/assets/bd712f06-618f-4e8b-a2f1-955b3780b1ac" alt="CritDamped2" width="300">
 </div>
 
+It's not often easy (or even possible) to recognize the difference between overdamped and critically damped systems just from plots. We will not ask you to do this in HW or on tests!
+
 ## Case 3: $\large \beta^2-4km<0$
 
 In this case, the damping is small relative to $\large m$ and $\large k$. The roots we get are complex conjugates with a negative real part $\large a\pm bi$. The general solution is:
@@ -119,3 +121,12 @@ These solutions also approach zero (the mass must eventually come to rest!), but
 <img src="https://github.com/user-attachments/assets/3446e276-e5b7-4bf2-a161-7bd76b6f38f3" alt="underdamped2" width="300">
 </div>
 
+
+# Section Outcomes
+
+I can:
+* Correctly identify, from the DE, mass spring systems as simple harmonic motion, overdamped, critically damped, or underdamped.
+* Correctly identify, from plots or descriptions of motion, mass spring systems as simple harmonic motion, over/critically damped, or underdamped.
+* Describe the motion of a mass spring system.
+* Anticpate changes in motion caused by changes in the constants $\large m$, $\large \beta$, and $\large k$, i.e. "What would happen if this mass were replaced by a larger mass?".
+* Compute the natural frequency of motion for a mass spring system. 
