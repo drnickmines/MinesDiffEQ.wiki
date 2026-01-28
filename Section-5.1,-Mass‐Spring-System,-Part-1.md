@@ -85,7 +85,11 @@ $$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$$
 
 This solution decays quickly to zero. Physically, the mass returns quickly to equilibrium. This case is called <ins>overdamping</ins>. Here are some plots illustrating overdamped systems:
 
-IMAGES
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/151cb4b2-7de3-40f7-b4ec-f81797cace5f" alt="overdamped1" width="400">
+<img src="https://github.com/user-attachments/assets/4ba33884-43c4-4e04-b782-56d4cb9820c4" alt="overdamped2" width="400">
+</div>
 
 ## Case 2: $\large \beta^2-4km=0$
 
