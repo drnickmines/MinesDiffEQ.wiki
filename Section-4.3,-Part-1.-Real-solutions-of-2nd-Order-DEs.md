@@ -81,6 +81,15 @@ $$\large y(t)=c_1e^{r_1t}+c_2e^{r_2t}$$
 
 Here's a video showing this case:
 
+<div align="center">
+      <a href="https://youtu.be/7K5375NDgG4">
+     <img 
+      src="https://img.youtube.com/vi/7K5375NDgG4/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 And here are some plots showing what these solutions can look like:
 
 
