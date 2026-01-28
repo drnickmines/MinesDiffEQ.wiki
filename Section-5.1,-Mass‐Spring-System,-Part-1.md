@@ -2,7 +2,7 @@ This section introduces us to a classic application of 2nd order DEs, the mass-s
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/6b39b28a-7d1b-4d36-93fc-4bb529cd54f3" alt="springGIF" width="400">
+<img src="https://github.com/user-attachments/assets/6b39b28a-7d1b-4d36-93fc-4bb529cd54f3" alt="springGIF" width="100">
 
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Animated-mass-spring-faster.gif</sub></sub>
 </div>
