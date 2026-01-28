@@ -16,7 +16,7 @@ We call $\large \omega_0$ the <ins>forcing frequency</ins>. It is the frequency 
 
 # Mathematics of the forcing term
 
-The forcing term causes our DE to be nonhomogeneous. We learned in Section 4.4 how to deal with this mathematically; we use the method of undetermined coefficients (MUC). From that method, we know the solutions to our forced mass-spring model will look like:
+The forcing term causes our DE to be nonhomogeneous. We learned in Section 4.4 how to deal with this mathematically; we use the method of undetermined coefficients (MUC). From that method, we know the solutions to our forced mass-spring model will be:
 
 $$\large y(t) = y_h(t)+y_p(t) = y_h(t) + A\cos(\omega_0 t)+B\sin(\omega_0 t)$$
 
