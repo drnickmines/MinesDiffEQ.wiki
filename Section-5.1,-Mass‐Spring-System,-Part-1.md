@@ -24,8 +24,9 @@ The spring constant is a measure of how stiff the spring is or how much force is
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/69840607-6ae1-4955-bcdf-8d5d97157b35" alt="slinky" width="100">
-<img src="https://github.com/user-attachments/assets/bcd9326c-6ea3-41b9-bd4f-c0a80cbdb9e6" alt="slinky" width="100">
+<img src="https://github.com/user-attachments/assets/69840607-6ae1-4955-bcdf-8d5d97157b35" alt="slinky" width="150">
+<img src="https://github.com/user-attachments/assets/bcd9326c-6ea3-41b9-bd4f-c0a80cbdb9e6" alt="slinky" width="150">
+
 <sup><sup>Images from: https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg and https://commons.wikimedia.org/wiki/File:Shock_absorber.png</sub></sub>
 </div>
 
