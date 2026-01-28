@@ -49,7 +49,7 @@ $$\large my''(t)+\beta y'(t)+ky(t)=0$$
 
 We've already learned how to solve equations like this one! 
 
-In class, we will see that, since $\large m$, $\large \beta$, and $\large k$ are all positive, all solutions to this DE will decay to zero as $\time t\to \infty$. This is consistent with our phsyical intuition...the mass must stop oscillating after a while. 
+In class, we will see that, since $\large m$, $\large \beta$, and $\large k$ are all positive, all solutions to this DE will decay to zero as $\large t\to \infty$. This is consistent with our phsyical intuition...the mass must stop oscillating after a while. 
 
 
 # No Damping Ideal Case
