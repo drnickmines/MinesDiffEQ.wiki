@@ -62,7 +62,11 @@ The new constant $\large \omega$ is called the <ins>natural frequency</ins> of t
 
 This solution is sometimes called *simple harmonic motion*. It is just pure oscillation for all time, as shown here:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/cedf5bc6-f590-47ea-bb7e-f86fbde7b949" alt="SHM" width="300">
+
+</div>
 
 
 # Damping Cases
