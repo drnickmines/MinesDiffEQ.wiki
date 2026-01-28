@@ -57,6 +57,15 @@ $$
 
 If the Wronskian of $\large f(x)$ and $\large g(x)$ is not zero for any value of $\large x$, then $\large f(x)$ and $\large g(x)$ are linearly independent at that value of $\large x$. The following video gives an example of the type of problem you will see in homework:
 
+<div align="center">
+      <a href="https://youtu.be/fBcyToWR9EA">
+     <img 
+      src="https://img.youtube.com/vi/fBcyToWR9EA/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 # Section Outcomes
 
 I can:
