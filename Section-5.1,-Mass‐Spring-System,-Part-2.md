@@ -12,6 +12,7 @@ We will take $\large F(t) = A\cos(\omega_0 t)$, so our equation is:
 
 $$\large my''+\beta y' + ky =A\cos(\omega_0 t)$$
 
+We call $\large \omega_0$ the <ins>forcing frequency</ins>. It is the frequency at which we are pushing the mass. 
 
 # Mathematics of the forcing term
 
