@@ -28,6 +28,15 @@ To get $y_p(t)$, we use the correct form from the table, we plug it into the DE,
 
 Here's an example with a 2nd order DE: 
 
+<div align="center">
+      <a href="https://youtu.be/AnAlaMnzBro">
+     <img 
+      src="https://img.youtube.com/vi/AnAlaMnzBro/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 # Extra t
 
 Recall that if the $\large y_p(t)$ form is alreay a part of $\large y_h(t)$, we need to add an extra $\large t$ to our $\large y_p(t)$. Here's an example of that:
