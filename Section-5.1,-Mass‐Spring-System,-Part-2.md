@@ -33,3 +33,8 @@ Here we see the solution of a mass-spring system $\large \displaystyle 3y''+4y'+
 <img src="https://github.com/user-attachments/assets/9e80dbf2-4b7b-4e55-af6b-12cb18c1af03" alt="transientSteady" width="800">
 </div>
 
+# Section Outcomes
+
+I can:
+* Correctly identify the transient and steady state solutions for a forced mass-spring system.
+* Describe the effect of forcing on a mass-spring system.
