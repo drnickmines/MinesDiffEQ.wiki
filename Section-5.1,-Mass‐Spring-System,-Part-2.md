@@ -30,6 +30,6 @@ Here we see the solution of a mass-spring system $\large \displaystyle 3y''+4y'+
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/9e80dbf2-4b7b-4e55-af6b-12cb18c1af03" alt="transientSteady" width="500">
+<img src="https://github.com/user-attachments/assets/9e80dbf2-4b7b-4e55-af6b-12cb18c1af03" alt="transientSteady" width="800">
 </div>
 
