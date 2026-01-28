@@ -21,6 +21,15 @@ $$\large y(t) = c_1e^{\alpha t}\cos(\beta t)+c_2e^{\alpha t}\sin(\beta t)$$
 
 Here's a video showing an example of this complex root case:
 
+<div align="center">
+      <a href="https://youtu.be/ek8fTTshptg">
+     <img 
+      src="https://img.youtube.com/vi/ek8fTTshptg/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
 And here are some plots of what these solutions can look like:
 
 <p align="center"
