@@ -1,6 +1,11 @@
 This section introduces us to a classic application of 2nd order DEs, the mass-spring system:
 
-IMAGE HERE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/6b39b28a-7d1b-4d36-93fc-4bb529cd54f3" alt="springGIF" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Animated-mass-spring-faster.gif</sub></sub>
+</div>
 
 This is a simple mechanical system, but the mathematics is rich. We will look at different aspects of this system over the next three class days. Many mechanical systems in engineering are modeled as a series of connected mass-spring systems, from the walls of the heart in biomechanical engineering problems to the swaying motion of a skyscraper in construction engineering!
 
