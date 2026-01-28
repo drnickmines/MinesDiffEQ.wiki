@@ -20,19 +20,24 @@ The free body diagram for the situation is here:
 
 There are ultimately three constants involved in this problem: the mass $\large m$, the <ins>spring constant</ins> $\large k$, and the <damping constant> $\large \beta$. 
 
-The spring constant is a measure of how stiff the spring is or how much force is necessary to extend or compress the spring. 
+The spring constant is a measure of how stiff the spring is or how much force is necessary to extend or compress the spring. The spring on the left has a small spring constant relative to the spring on the right:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/69840607-6ae1-4955-bcdf-8d5d97157b35" alt="slinky" width="150">
-<img src="https://github.com/user-attachments/assets/bcd9326c-6ea3-41b9-bd4f-c0a80cbdb9e6" alt="slinky" width="150">
+<img src="https://github.com/user-attachments/assets/69840607-6ae1-4955-bcdf-8d5d97157b35" alt="slinky" width="200">
+<img src="https://github.com/user-attachments/assets/bcd9326c-6ea3-41b9-bd4f-c0a80cbdb9e6" alt="slinky" width="200">
 
 <sup><sup>Images from: https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg and https://commons.wikimedia.org/wiki/File:Shock_absorber.png</sub></sub>
 </div>
 
-Damping in a mass-spring system is something added to the system to reduce oscillations. A shock absorber is an example of a damper:
+Damping in a mass-spring system is something added to the system to reduce oscillations. This buggy is using shock absorbers to dampen oscillations (so the ride is smooth):
 
-IMAGE OF SHOCK ABSORBER
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b04395d5-87a5-433b-83fb-170bbf5e31d4" alt="buggyShock" width="300">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Buggy_shock_tower.jpg</sub></sub>
+</div>
 
 Even in the absence of an actual physical damper, simple friction in the system will act as a damper. 
 
