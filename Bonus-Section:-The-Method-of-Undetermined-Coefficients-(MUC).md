@@ -56,9 +56,19 @@ Here's an example of when and how we use the "extra t":
       </a>
     </div>
 
+# Method Selection
+
+We have seen all four of the methods we will learn:
+
+* Separation of variables for separable equations.
+* Integrating factor method for linear equations.
+* MUC for *constant coefficient*, linear equations.
+* Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either approach.
+* Some equations can be done with both integrating factors and MUC. For these, we can pick either approach. We recommend MUC because there's no integration involved. Remember: **MUC only works if we have a constant coefficient equation.**
+
 # Section Outcomes
 
 I can:
 * Solve appropriate linear equations with MUC.
 * Know the proper form for $\large y_p(t)$, including cases where we need the extra t.
-
+* Select an appropriate solution technique for a given DE.
