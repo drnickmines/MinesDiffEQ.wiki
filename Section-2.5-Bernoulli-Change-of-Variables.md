@@ -53,9 +53,9 @@ In the following video, we solve the Bearnoulli equation $\large xy'+4y=x^4y^2$ 
 
 We have seen all four of the methods we will learn:
 
-* Separation of variables for separable equations
-* Integrating factor method for linear equations
-* MUC for constant coefficient, linear equations
+* Separation of variables for separable equations.
+* Integrating factor method for linear equations.
+* MUC for constant coefficient, linear equations.
 * Bernoulli for any nonlinear equation of the form $\large y''+p(t)y'=q(t)y^n$ where $\large n$ is not 0 or 1.
 * Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either approach.
 * Some equations can be done with both integrating factors and MUC. For these, we can pick either approach. We recommend MUC because there's no integration involved. Remember: **MUC only works if we have a constant coefficient equation.**
