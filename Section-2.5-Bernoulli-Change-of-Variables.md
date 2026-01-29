@@ -60,7 +60,7 @@ We have seen all four of the methods we will learn:
 * Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either approach.
 * Some equations can be done with both integrating factors and MUC. For these, we can pick either approach. We recommend MUC because there's no integration involved. Remember: **MUC only works if we have a constant coefficient equation.**
 * Some equations can be done with both separation of variables and Bernoulli. For these, we can pick either approach. We recommend Bernoulli because we think it's usually a bit easier on these problems. 
-* 
+
 
 # Section Outcomes
 
