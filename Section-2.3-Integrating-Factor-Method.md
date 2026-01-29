@@ -11,7 +11,7 @@ $$\large \displaystyle \mu(t) = e^{\int p(t)dt}$$
 
 The method involves various integrals and relies on the following product rule from calculus:
 
-$$\large \displaystyle \left( y(t)e^{\int p(t)dt}\right)'=y'(t)e^{\int p(t)dt}+y(t)p(t)e^{\int p(t)dt}$$
+$$\large \displaystyle \left( y(t)\mu(t)\right)'=y'(t)\mu(t)+y(t)\mu'(t)$$
 
 The best way to learn this method is to see it! Here's a video example:
 
