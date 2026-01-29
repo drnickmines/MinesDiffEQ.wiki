@@ -68,3 +68,4 @@ I can:
 * Recognize when a DE is in the Bernoulli form.
 * Perform a change of variables to transform a Bernoulli DE to a linear DE. 
 * Solve a Bernoulli DE (or IVP).
+* Choose a correct solution technique for a given DE.
