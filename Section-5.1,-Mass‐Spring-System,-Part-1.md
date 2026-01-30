@@ -62,7 +62,7 @@ The new constant $\large \omega$ is called the <ins>natural frequency</ins> of t
 
 It may be preferred to write the solution with a single trig function. The general solution above is equivalent (via various trig identities) to this:
 
-$$\large y(t) = A\sin(\omega t+\phi) \text{,  with } A = \sqrt{c_1^2+c_2^2} \text{,  and }  \phi = \arctan(c1/c2)$$
+$$\large y(t) = A\sin(\omega t+\phi) \text{,  with } A = \sqrt{c_1^2+c_2^2} \text{  and }  \phi = \arctan(c1/c2)$$
 
 This solution is sometimes called *simple harmonic motion*. It is just pure oscillation for all time, as shown here:
 
