@@ -27,6 +27,38 @@ y_p(t) &= \left[\frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{
 &=\left[\text{Slowly Varying Amplitude}\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)\\
 \end{align}$$
 
+We have slowly varying sine oscillations modulated by a slowly varying amplitude. This has a very distinctive form:
+
+IMAGE
+
+We call this phenomenon <ins>beats</ins>. Beats are found in whenever the forcing frequency and natural frequency are close. We will see some examples in class. 
+
+# Case 2 ($\large \omega=\gamma$): Resonance
+
+What if we force the system to move at its own natural frequency? In this case, the solution from MUC must have an extra $\large t$. We end up with: 
+
+$$\large y_p(t) = \frac{F_0t}{2\omega}\cos(\omega t)$$
+
+Here, we have an increasing amplitude on our cosine oscillations! Here's a plot of this type of solution:
+
+IMAGE
+
+The oscillations get larger and larger; we call this <ins>resonance</ins>. Eventually, the spring will break! This phenomenon occurs in various systems. We will see some examples in class. 
+
+# LRC Circuits
+
+A simple LRC circuit consists of a battery, a resistor, a capacitor, and an inductor:
+
+IMAGE
+
+Kirchoff Laws tell us the potential drop around the circuit must be 0. If we write the drop across each element (using Ohm's Law,...) we get a 2nd order, linear, constant coefficient differential equation for the charge $\large q(t)$ in the circuit:
+
+$$q''(t)$$
+
+This means the LRC circuit has the same dynamics as the mass-spring system! We can talk of overdamped and underdamped circuits, we can create beats or resonance by forcing the circuit at frequencies close to the natural frequency. 
+
+
+
 
 
 
