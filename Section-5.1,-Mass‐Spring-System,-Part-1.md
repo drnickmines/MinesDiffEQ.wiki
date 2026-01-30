@@ -60,6 +60,10 @@ $$\large y(t) = c_1\cos(\omega t)+c_2(\omega t), \text{ with } \omega = \sqrt{\f
 
 The new constant $\large \omega$ is called the <ins>natural frequency</ins> of the system. This is the frequency the system would like to oscillate at in the absence of any friction or external forces, and, as we see, it depends on the relative sizes of both the mass and spring constant.
 
+It may be preferred to write the solution with a single trig function. The general solution above is equivalent (via various trig identities) to this:
+
+$$\large y(t) = A\sin(\omega t+\phi) \text{,  with } A = \sqrt{c_1^2+c_2^2} \text{,  and }  \phi = \arctan{c1/c2}$$
+
 This solution is sometimes called *simple harmonic motion*. It is just pure oscillation for all time, as shown here:
 
 <p align="center"
@@ -67,7 +71,6 @@ This solution is sometimes called *simple harmonic motion*. It is just pure osci
 <img src="https://github.com/user-attachments/assets/cedf5bc6-f590-47ea-bb7e-f86fbde7b949" alt="SHM" width="300">
 
 </div>
-
 
 # Damping Cases
 
