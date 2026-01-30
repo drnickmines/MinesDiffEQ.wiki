@@ -17,11 +17,11 @@ $$\large y_p(t) = \frac{F_0\cos(\gamma t)}{\omega^2-\gamma^2}$$
 
 With some tricky trig identities, we can rewrite this as:
 
-%%\large y_p(t) = \frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\sin\left(\frac{(\omega+\gamma)t}{2}\right)$$
+$$\large y_p(t) = \frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\sin\left(\frac{(\omega+\gamma)t}{2}\right)$$
 
 There is nothing noteworthy about this solution...unless the natural frequency $\large \omega$ is close to the forcing frequency $\large \gamma$. If $\large \omega \approx \gamma$, then $\large \omega-\gamma$ is much smaller than $\large \omega+\gamma$. We can look at our solution differently:
 
-%%\large y_p(t) = \left[\frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)$$
+$$\large y_p(t) = \left[\frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)$$
 
 
 
