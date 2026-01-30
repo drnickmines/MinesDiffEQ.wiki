@@ -56,13 +56,13 @@ In class, we will see that, since $\large m$, $\large \beta$, and $\large k$ are
 
 It can be useful to consider an idealized case of no damping (no friction): $\large my''+ky=0$. This is not physically possible, but it is a nice, simple model that we can use with good results in situations where the damping is low. In this case, the solution (from the techniques of Section 4.3) is:
 
-$$\large y(t) = c_1\cos(\omega t)+c_2(\omega t), \text{ with } \omega = \sqrt{\frac{k}{m}}$$
+$$\large y(t) = c_1\cos(\omega t)+c_2\sin(\omega t), \text{ with } \omega = \sqrt{\frac{k}{m}}$$
 
 The new constant $\large \omega$ is called the <ins>natural frequency</ins> of the system. This is the frequency the system would like to oscillate at in the absence of any friction or external forces, and, as we see, it depends on the relative sizes of both the mass and spring constant.
 
 It may be preferred to write the solution with a single trig function. The general solution above is equivalent (via various trig identities) to this:
 
-$$\large y(t) = A\sin(\omega t+\phi) \text{,  with } A = \sqrt{c_1^2+c_2^2} \text{,  and }  \phi = \arctan{c1/c2}$$
+$$\large y(t) = A\sin(\omega t+\phi) \text{,  with } A = \sqrt{c_1^2+c_2^2} \text{,  and }  \phi = \arctan(c1/c2)$$
 
 This solution is sometimes called *simple harmonic motion*. It is just pure oscillation for all time, as shown here:
 
