@@ -16,8 +16,6 @@ This is a simple mechanical system, but the mathematics is rich. We will look at
 
 An object of mass $\large m$ is attached to the spring. The object is pushed or pulled away from the resting position and released. We are interested in the resulting motion. When does the system oscillate? When does the mass quickly and directly return to equilibrium? 
 
-The free body diagram for the situation is here:
-
 There are ultimately three constants involved in this problem: the mass $\large m$, the <ins>spring constant</ins> $\large k$, and the <damping constant> $\large \beta$. 
 
 The spring constant is a measure of how stiff the spring is or how much force is necessary to extend or compress the spring. The spring on the left has a small spring constant relative to the spring on the right:
