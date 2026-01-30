@@ -1,21 +1,20 @@
-We saw in part two that the solution for a forced system:
+To wrap up this section, we want to look at two  two interesting physical phenomena that can occur in these systems and one similar physical system that is not mass-spring.
 
-$$\large my''(t)+\beta y'(t)+ky(t)=F_0\cos(\gamma t)$$
+To simplify things, we will look at forced, *undamped* motion. Our equation is:
 
-has the form:
+$$\large y''(t) + \omega^2 y(t) = F_0\cos(\gamma t)$$
 
-$$\large y(t) = y_h(t)+A\cos(\gamma t)+B\sin(\gamma t)$$
-
-This solution comes from MUC. The $\large y_h(t)$ is overdamped, critically damped, or underdamped; it is the transient solution, and it decays to 0 as $\large t\to \infty$. The other part of the solution is the steady state solution, and it will cause the system to oscillate for as long as we continue to force the system. 
-
-Today, we will look at two interesting physical phenomena that can occur in these systems and one physical system that is not a mass-spring that also shares these behaviors. 
+Remember, $\large \omega$ is the *natural frequency* of motion for the system, and $\large \gamma$ is the *forcing frequency* with which we are driving the system. 
 
 >[!NOTE]
-> For the rest of this section, we will look at forced, *undamped* motion. That is, we will set $\large \beta =0$. Our equation is:
+>Everything we see in this section can also occur with damping, but the mathematics is far more complicated!
 
->$$\large y''(t) + \omega^2 y(t) = F_0\cos(\gamma t)$$
+# Case 1 ($\large \omega\ne \gamma$)
 
->This will simplify the analysis. Everything we see can also occur with damping, but the mathematics is far more complicated!
+We get the following general solution of our equation from MUC:
 
-# Beats
+$$\large y(t) = c_1\cos(\omega t)+c_2\sin(\omega t)+\frac{F_0\cos(\gamma t)}{\omega^2-\gamma^2}$$
+
+
+
 
