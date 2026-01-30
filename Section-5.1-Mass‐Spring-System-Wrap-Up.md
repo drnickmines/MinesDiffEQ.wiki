@@ -25,9 +25,7 @@ $$\large
 \begin{align}
 y_p(t) &= \left[\frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)\\
 &=\left[\text{Slowly Varying Amplitude}\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)\\
-\end{align}
-
-$$
+\end{align}$$
 
 
 
