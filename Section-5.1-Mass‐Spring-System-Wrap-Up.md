@@ -9,7 +9,7 @@ Remember, $\large \omega$ is the *natural frequency* of motion for the system, a
 >[!NOTE]
 >Everything we see in this section can also occur with damping, but the mathematics is far more complicated!
 
-# Case 1 ($\large \omega\ne \gamma$)
+# Case 1 ($\large \omega\ne \gamma$): Beats
 
 We get the following $\large y_p(t)$ solution of our equation from MUC:
 
@@ -21,7 +21,13 @@ $$\large y_p(t) = \frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t
 
 There is nothing noteworthy about this solution...unless the natural frequency $\large \omega$ is close to the forcing frequency $\large \gamma$. If $\large \omega \approx \gamma$, then $\large \omega-\gamma$ is much smaller than $\large \omega+\gamma$. We can look at our solution differently:
 
-$$\large y_p(t) = \left[\frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)$$
+$$\large 
+\begin{align}
+y_p(t) &= \left[\frac{2F_0}{\omega^2-\gamma^2}\sin\left(\frac{(\omega-\gamma)t}{2}\right)\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)\\
+&=\left[\text{Slowly Varying Amplitude}\right]\sin\left(\frac{(\omega+\gamma)t}{2}\right)\\
+\end{align}
+
+$$
 
 
 
