@@ -61,8 +61,7 @@ We have seen all four of the methods we will learn:
 * Integrating factor method for linear equations.
 * MUC for constant coefficient, linear equations.
 * Bernoulli for any nonlinear equation of the form $\large y''+p(t)y'=q(t)y^n$ where $\large n$ is not 0 or 1.
-* Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either approach.
-* Some equations can be done with both integrating factors and MUC. For these, we can pick either approach. We recommend MUC because there's no integration involved. Remember: **MUC only works if we have a constant coefficient equation.**
+* Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either separation of variables or integrating factors (and sometimes MUC if we have constant coefficients).
 * Some equations can be done with both separation of variables and Bernoulli. For these, we can pick either approach. We recommend Bernoulli because we think it's usually a bit easier on these problems. 
 
 
