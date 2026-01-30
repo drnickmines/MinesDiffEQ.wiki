@@ -30,7 +30,7 @@ In the video, we see how to use MUC to solve: $\large 2y'+6y=e^{-t}$:
 
 We see from the video that the processes is fairly formulaic, but we do need to know the form to use for $\large y_p(t)$. This table includes examples to cover the possibilities we may encounter:
 
-|$\large f(t)$|$\large y_p(t)$ form|
+|$`\large f(t)`$|$\large y_p(t)$ form|
 |---|---|
 |$\large e^{4t}$|$\large Ae^{4t}$|
 |$\large \sin(2t)$ or $\large \cos(2t)$|$\large A\sin(2t)+B\cos(2t)$|
