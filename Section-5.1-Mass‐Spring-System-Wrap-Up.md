@@ -51,7 +51,7 @@ A simple LRC circuit consists of a battery, a resistor, a capacitor, and an indu
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/403814e9-61c7-4dbf-a70e-9e650577f91c" alt="RLC" width="400">
+<img src="https://github.com/user-attachments/assets/403814e9-61c7-4dbf-a70e-9e650577f91c" alt="RLC" width="200">
 
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:RLC_series_circuit_v1.svg</sub></sub>
 </div>
