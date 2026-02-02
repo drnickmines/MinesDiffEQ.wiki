@@ -45,7 +45,7 @@ IMAGE
 
 The oscillations get larger and larger; we call this <ins>resonance</ins>. Eventually, the spring will break! This phenomenon occurs in various systems. We will see some examples in class. 
 
-# LRC Circuits
+# RLC Circuits
 
 A simple LRC circuit consists of a battery, a resistor, a capacitor, and an inductor:
 
