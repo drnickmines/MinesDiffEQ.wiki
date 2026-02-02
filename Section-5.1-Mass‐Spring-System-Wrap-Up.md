@@ -31,7 +31,7 @@ We have slowly varying sine oscillations modulated by a slowly varying amplitude
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/c7befed8-3a44-465a-8c28-6e98a702f052" alt="beats" width="200">
+<img src="https://github.com/user-attachments/assets/c7befed8-3a44-465a-8c28-6e98a702f052" alt="beats" width="400">
 </div>
 
 We call this phenomenon <ins>beats</ins>. Beats are found in whenever the forcing frequency and natural frequency are close. We will see some examples in class. 
@@ -46,7 +46,7 @@ Here, we have an increasing amplitude on our cosine oscillations! Here's a plot 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/09781db8-6b22-4b00-97ac-10aaf5f587a7" alt="resonance" width="200">
+<img src="https://github.com/user-attachments/assets/09781db8-6b22-4b00-97ac-10aaf5f587a7" alt="resonance" width="400">
 </div>
 
 The oscillations get larger and larger; we call this <ins>resonance</ins>. Eventually, the spring will break! This phenomenon occurs in various systems. We will see some examples in class. 
