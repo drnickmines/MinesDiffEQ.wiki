@@ -58,7 +58,7 @@ A simple LRC circuit consists of a battery, a resistor, a capacitor, and an indu
 
 Kirchoff Laws tell us the potential drop around the circuit must be 0. If we write the drop across each element (using Ohm's Law,...) we get a 2nd order, linear, constant coefficient differential equation for the charge $\large q(t)$ in the circuit:
 
-$$q''(t)$$
+$$\large Lq''(t)+Rq'(t)+\frac{1}{C}q(t)=V(t)$$
 
 This means the LRC circuit has the same dynamics as the mass-spring system! We can talk of overdamped and underdamped circuits, we can create beats or resonance by forcing the circuit at frequencies close to the natural frequency. 
 
