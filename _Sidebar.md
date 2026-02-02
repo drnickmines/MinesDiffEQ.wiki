@@ -51,6 +51,8 @@
 
 [Section 5.1 Forced Mass Spring Systems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-5.1,-Forced-(nonhomogeneous)-Mass%E2%80%90Spring-System,-Part-2)
 
+[Section 5.1 Mass Spring Systems Wrap Up](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-5.1-Mass%E2%80%90Spring-System-Wrap-Up)
+
 # Systems of DEs
 ### Theory
 
