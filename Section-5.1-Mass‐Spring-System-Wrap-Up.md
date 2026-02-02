@@ -68,7 +68,11 @@ $$\large Lq''(t)+Rq'(t)+\frac{1}{C}q(t)=V(t)$$
 
 This means the LRC circuit has the same dynamics as the mass-spring system! We can talk of overdamped and underdamped circuits, we can create beats or resonance by forcing the circuit at frequencies close to the natural frequency. 
 
+# Section Outcomes
 
+I can:
+* Correctly identify when a mass-spring system will experience beats or resonance.
+* Determine whether an RLC circuit is overdamped, critically damped, or underdamped.
 
 
 
