@@ -49,7 +49,12 @@ The oscillations get larger and larger; we call this <ins>resonance</ins>. Event
 
 A simple LRC circuit consists of a battery, a resistor, a capacitor, and an inductor:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/403814e9-61c7-4dbf-a70e-9e650577f91c" alt="RLC" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:RLC_series_circuit_v1.svg</sub></sub>
+</div>
 
 Kirchoff Laws tell us the potential drop around the circuit must be 0. If we write the drop across each element (using Ohm's Law,...) we get a 2nd order, linear, constant coefficient differential equation for the charge $\large q(t)$ in the circuit:
 
