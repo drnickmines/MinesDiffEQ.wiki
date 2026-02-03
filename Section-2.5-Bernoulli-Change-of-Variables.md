@@ -18,7 +18,9 @@ Jacob Bernoulli, one of many famous Bernoulli's in science and mathematics,
 
 found that the change of variables $\displaystyle\large u(t) = y(t)^{1-n}$ will allow us to solve any DE of the above form. Our aim is to replace all the $\large y(t)$ and $\large y'(t)$ teams with $\large  u(t)$ and $\large u'(t)$ terms. The chain rule is our key to make this work; we take the derivative of $\large u(t)=y(t)^{1-n}$ using the power rule for the outside function (the $\large y(t)$ is our "inside function" for the chain rule). 
 
-$$\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)$$
+```math 
+\large \displaystyle u'(t) = (1-n)y(t)^{-n}y'(t)
+```
 
 We can rearrange this to solve for $\large y'(t)$:
 
@@ -60,7 +62,7 @@ We have seen all four of the methods we will learn:
 * Separation of variables for separable equations.
 * Integrating factor method for linear equations.
 * MUC for constant coefficient, linear equations.
-* Bernoulli for any nonlinear equation of the form $\large y''+p(t)y'=q(t)y^n$ where $\large n$ is not 0 or 1.
+* Bernoulli for any nonlinear equation of the form $\large y'+p(t)y=q(t)y^n$ where $\large n$ is not 0 or 1.
 * Some equations are both separable and linear (for example, $\large y'=3-4y$). For these, we can pick either separation of variables or integrating factors (and sometimes MUC if we have constant coefficients).
 * Some equations can be done with both separation of variables and Bernoulli. For these, we can pick either approach. We recommend Bernoulli because we think it's usually a bit easier on these problems. 
 
