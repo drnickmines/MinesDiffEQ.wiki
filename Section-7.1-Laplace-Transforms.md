@@ -21,13 +21,7 @@ In Chapter 7, we will learn how to solve second order, linear, constant coeffici
 
 The <ins>Laplace Transform</ins> of a function is an *integral transform*. That means it takes a function and spits out a different function with a different independent variable. The Laplace transform of a function $\large y(t)$ is defined as:
 
-$$\large \displaystyle \mathcal{L}\{y(t)\}$ = Y(s)= \int_0^{\infty} y(t)e^{-st}dt$$
-
-$$
-\mathcal L\lbrace y(t)\rbrace = Y(s) = \int_0^{\infty} y(t)e^{-st}dt
-$$
-
-
+$$\large \displaystyle \mathcal{L}\lbrace y(t)\rbrace = Y(s)= \int_0^{\infty} y(t)e^{-st}dt$$
 
 
 
