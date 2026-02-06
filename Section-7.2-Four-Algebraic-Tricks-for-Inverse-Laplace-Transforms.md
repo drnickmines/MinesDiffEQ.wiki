@@ -1,23 +1,21 @@
-Now that we've been introduced to Laplace transforms, we will see how they can help us solve DEs.
+We have one more thing to work on prior to actually solving DEs with Laplace transforms. We need to learn four tricks that come in handy with inverse Laplace transforms. 
 
-The process is simple enough to write (but problems tend to get messy and long):
+As a reminder, for an inverse Laplace transform, we are going from the right to the left in the table. So we can use line #17:
 
-> 1. Use the table to take the Laplace transform of the DE (both sides). This transforms our differential equation in $\large y(t)$ into an algebraic equation in $\large Y(s)$.
-> 2. Solve for $\large Y$.
-> 3. Take the inverse Laplace transform of both sides to get the solution $\large y(t)$.
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|17.|$\large e^{at}\cos(kt)$|$\large\displaystyle \frac{(s-a)}{(s-a)^2+k^2}$|
 
-Here's the process in action on a simple example:
+to compute the following inverse Laplace transform:
 
-VIDEO
+$$\large \mathcal{L}^{-1}\left[ \frac{s+3}{(s+3)^2+10}\right]=e^{-3t}\cos(\sqrt{10}t)$$
 
-This simple example illustrates the process. Actual problems tend to be messier. 
-
->[!NOTE]
->Note that we got the entire solution to the IVP at once (no general solution and then plugging in ICs). Note also that we get the whole solution without breaking it up into a homogeneous solution and a particular solution.
+>[!WARNING]
+>Most inverse Laplace transforms will not work out this cleanly. For most, we need to manipulate the expression to fit the table.
 
 # Algebraic Tricks in Laplace Problems
 
-As mentioned, the problems we'll do will get messier than the example in the video above. There are four algebraic "tricks" that come up repeatedly in these problems.
+As mentioned, the problems we'll do will get messier than the example in the video above. There are four algebraic "tricks" that come up repeatedly in these problems. These are all ways to take $\large Y(s)$ and rewrite it into a form that is on the table. This will be the pivotal step (and the most difficult step) in solving DEs with Laplace transforms.
 
 ## Trick #1: Multiply/Divide by the same number
 
