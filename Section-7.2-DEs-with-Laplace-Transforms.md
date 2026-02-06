@@ -81,14 +81,18 @@ Now, we can use #17 and #18 to get our inverse Laplace transform:
 
 $$\large y(t) = 4e^{-2t}\cos(3t)-\frac{13}{3}e^{-2t}\sin(3t)$$
 
-## Trick #2: Complete the square
+## Trick #3: Partial Fractions
 
 Consider this example:
 
-$$\large Y = \frac{3}{s^2+16}$$
+$$\large Y(s) = \frac{s}{(s-1)(s^2+3)}$$
 
-This looks like it should fit line #14 on the Laplace table:
+This really isn't close to fitting anything in the table. We need to split it up with a partial fraction decomposition.
 
-|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
-|---|---|---|
-|14.|$\large \sin(kt)$|$\large\displaystyle \frac{k}{s^2+k^2}$|
+$$\large Y(s) = \frac{A}{s-1}+\frac{Bs+C}{s^2+3}=\frac{1}{4}\frac{1}{s-1}-\frac{1}{4}\frac{s}{s^2+3}+\frac{1}{4}\frac{3}{x^2+3}$$
+
+Here, we just reported the result of the partial fraction decomposition. You can see the actual work for the partial fraction decomposition in the second video here: ADD LINK HERE
+
+We now have three terms that look ready or for the table (lines #12, #13, and #14). Our inverse is:
+
+$$\large y(t) = \frac{1}{4}e^t-\frac{1}{4}\cos(\sqrt{3}t)+\frac{1}{4}\sin(\sqrt{3}t)$$
