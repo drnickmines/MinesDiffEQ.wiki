@@ -9,7 +9,10 @@ Wait a minute...didn't we already do these in Chapter 4? Yes, we did. Why would 
 
 We can do a lot with MUC, but we can't do a circuit driven with these voltages:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/0f74b722-fc78-4462-bbfa-b07e36ef0f5a" alt="waveforms" width="400">
+</div>
 
 In Chapter 7, we will learn how to solve second order, linear, constant coefficient DEs with discontinuous forcing terms. Our plan of attack is:
 
