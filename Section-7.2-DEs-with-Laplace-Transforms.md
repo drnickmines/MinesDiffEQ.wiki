@@ -101,15 +101,15 @@ $$\large y(t) = \frac{1}{4}e^t-\frac{1}{4}\cos(\sqrt{3}t)+\frac{3}{4\sqrt{3}}\si
 
 Consider this example:
 
-$$\large Y(s) = \frac{3s+2}{s^2-4s+9)}$$
+$$\large Y(s) = \frac{3s+2}{s^2-4s+9}$$
 
-The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead:
+The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead (divide the coefficient of the $s$ term by 2, square it, and add/subtract that amount in the denominator in order to make a perfect square $\large (s-a)^2$):
 
-$$\large Y(s) = \frac{3s+2}{s^2-4s+4+9-4)}=\frac{3s+2}{(s-2)^2+5)}$$
+$$\large Y(s) = \frac{3s+2}{s^2-4s+4+9-4}=\frac{3s+2}{(s-2)^2+5}$$
 
 This is now ready for our add/subtract trick and our multiply/divide trick:
 
-$$\large Y(s) =\frac{3(s-2)+8}{(s-2)^2+5)}=3\frac{(s-2)}{(s-2)^2+5}+\frac{8}{\sqrt{5}}\frac{\sqrt{5}}{(s-2)^2+5}$$
+$$\large Y(s) =\frac{3(s-2)+8}{(s-2)^2+5}=3\frac{(s-2)}{(s-2)^2+5}+\frac{8}{\sqrt{5}}\frac{\sqrt{5}}{(s-2)^2+5}$$
 
 We can now invert using the table:
 
