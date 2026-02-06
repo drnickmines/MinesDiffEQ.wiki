@@ -75,7 +75,7 @@ Step 2: Solve first first DE (the uncoupled DE):
 <div align="center">
       <a href="https://youtu.be/ehYY-xUHq8U?si=yjLOwwMMjSZP154f">
      <img 
-      src="https://img.youtube.com/vi/ehYY-xUHq8U?si/0.jpg" 
+      src="https://img.youtube.com/vi/ehYY-xUHq8U?si=yjLOwwMMjSZP154f/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
