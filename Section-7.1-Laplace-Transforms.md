@@ -54,6 +54,11 @@ Now, imagine doing the example above for a bunch of different functions and stor
 <img src="https://github.com/user-attachments/assets/46914a95-3575-4288-8120-521140949d85" alt="Laplace" width="700">
 </div>
 
+This table will be used in nearly every problem we see in Chapter 7. Look at line #12 in the table; that is the Laplace transform we computed above!
+
+# Laplace Transform of Derivatives
+
+
 
 
 
