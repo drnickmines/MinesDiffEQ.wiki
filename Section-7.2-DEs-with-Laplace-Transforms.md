@@ -93,6 +93,25 @@ $$\large Y(s) = \frac{A}{s-1}+\frac{Bs+C}{s^2+3}=\frac{1}{4}\frac{1}{s-1}-\frac{
 
 Here, we just reported the result of the partial fraction decomposition. You can see the actual work for the partial fraction decomposition in the second video here: ADD LINK HERE
 
-We now have three terms that look ready or nearly ready for the table (lines #12, #13, and #14). The last term needs a #\large sqrt{3}$ in the numerator, so we do the multiply/divide trick. Our inverse is:
+We now have three terms that look ready or nearly ready for the table (lines #12, #13, and #14). The last term needs a $\large sqrt{3}$ in the numerator, so we do the multiply/divide trick. Our inverse is:
 
 $$\large y(t) = \frac{1}{4}e^t-\frac{1}{4}\cos(\sqrt{3}t)+\frac{3}{4\sqrt{3}}\sin(\sqrt{3}t)$$
+
+## Trick #4: Complete the square
+
+Consider this example:
+
+$$\large Y(s) = \frac{3s+2}{s^2-4s+9)}$$
+
+The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead:
+
+$$\large Y(s) = \frac{3s+2}{s^2-4s+4+9-4)}=\frac{3s+2}{(s-2)^2+5)}$$
+
+This is now ready for our add/subtract trick and our multiply/divide trick:
+
+$$\large Y(s) =\frac{3(s-2)+8}{(s-2)^2+5)}=3\frac{(s-2)}{(s-2)^2+5}+\frac{8}{\sqrt{5}}\frac{\sqrt{5}}{(s-2)^2+5}$$
+
+We can now invert using the table:
+
+$$\large y(t) = 3e^{2t}\cos(\sqrt{5}t)+\frac{8}{\sqrt{5}}e^{2t}\sin(\sqrt{5}t)$$
+
