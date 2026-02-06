@@ -51,17 +51,8 @@ Now, imagine doing the example above for a bunch of different functions and stor
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/files/25132773/LAPLACEtable.pdf" alt="Laplace" width="700">
+<img src="https://github.com/user-attachments/assets/46914a95-3575-4288-8120-521140949d85" alt="Laplace" width="700">
 </div>
-
-
-<div align="center">
-  <embed src="https://github.com/user-attachments/files/25132773/LAPLACEtable.pdf"
-         type="application/pdf"
-         width="700"
-         height="900">
-</div>
-We will use this table on nearly every problem we do in this chapter. It will be provided on Test 2 and on the Final Exam. 
 
 
 
