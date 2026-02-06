@@ -5,8 +5,6 @@ $$\large ay''+by'+cy=f(t)$$
 Wait a minute...didn't we already do these in Chapter 4? Yes, we did. Why would we do it again? 
 
 >[!IMPORTANT]
-
-
 >The Laplace Transform technique allows us to solve DEs with discontinuous forcing terms
 
 We can do a lot with MUC, but we can't do a circuit driven with these voltages:
