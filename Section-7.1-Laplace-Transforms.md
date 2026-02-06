@@ -26,7 +26,7 @@ $$\large \displaystyle \mathcal{L}\lbrace y(t)\rbrace = Y(s)= \int_0^{\infty} y(
 
 
 >[!NOTE]
->* We have two notations for the Laplace transform of $\large y(t)$. We use a capital L $\large $\mathcal{L}\{y(t)\}$$ or just a capital Y $\large Y(s)$
+>* We have two notations for the Laplace transform of $\large y(t)$. We use a capital L $\large \mathcal{L}\lbrace y(t)\rbrace$ or just a capital Y $\large Y(s)$
 >* Notice that $\large y$ is a function of $\large t$, but $\large Y$ is a function of $\large s$. In the definition, we integrate in $\large t$ and plug in the endpoints of integration, so all we are left with is $\large s$.
 
 
