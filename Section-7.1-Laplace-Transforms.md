@@ -24,9 +24,9 @@ The <ins>Laplace Transform</ins> of a function is an *integral transform*. That 
 $$\large \displaystyle \mathcal{L}\{y(t)\}$ = Y(s)= \int_0^{\infty} y(t)e^{-st}dt$$
 
 $$
-\large \mathcal{L}\{y(t)\} = Y(s)
-= \int_0^{\infty} y(t)e^{-st}\,dt
+ℒ\{y(t)\} = Y(s) = \int_0^{\infty} y(t)e^{-st}dt
 $$
+
 
 
 
