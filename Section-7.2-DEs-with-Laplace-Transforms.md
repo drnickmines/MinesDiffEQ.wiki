@@ -65,11 +65,11 @@ For #17, we'd need an $\large (s+2)$ in the numerator to go with the $\large (s+
 <p>&nbsp;</p>
 </details>
 
-Here's what we do: we'll force the $\large (s+2)$ into the numerator:
+Here's what we do, we'll force the $\large (s+2)$ into the numerator:
 
 $$\large Y(s) = \frac{4(s+2)-13}{(s+2)^2+9}$$
 
-We replaced the $\large s$ with our desired $\large (s+2)$. When we did that, we were really added 8 to the numerator because of the 4 times the $\large (s+2)$. So we subtracted 8 to even it out, giving us a -13 in the numerator. Now, we break up the fraction:
+We replaced the $\large s$ with our desired $\large (s+2)$. When we did that, we *actually added 8* to the numerator because of the 4 times the $\large (s+2)$. So we subtracted 8 to even it out, giving us a -13 in the numerator. Now, we break up the fraction:
 
 $$\large Y(s) = \frac{4(s+2)-13}{(s+2)^2+9}=4\frac{(s+2)}{(s+2)^2+9}-13\frac{1}{(s+2)^2+9}$$
 
