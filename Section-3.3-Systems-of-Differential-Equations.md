@@ -65,7 +65,7 @@ Step 1: Set up the system of DEs:
       <a href="https://youtu.be/i-jNogNTtsc">
      <img 
       src="https://img.youtube.com/vi/i-jNogNTtsc/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Double Tank 1" 
       style="width:100%;">
       </a>
     </div>
@@ -73,10 +73,10 @@ Step 1: Set up the system of DEs:
 Step 2: Solve first first DE (the uncoupled DE):
 
 <div align="center">
-      <a href="https://youtu.be/ehYY-xUHq8U?si=yjLOwwMMjSZP154f">
+      <a href="https://youtu.be/ehYY-xUHq8U">
      <img 
-      src="https://img.youtube.com/vi/ehYY-xUHq8U?si=yjLOwwMMjSZP154f/0.jpg" 
-      alt="Directional Derivative" 
+      src="https://img.youtube.com/vi/ehYY-xUHq8U/0.jpg" 
+      alt="Double Tank 2" 
       style="width:100%;">
       </a>
     </div>
@@ -87,7 +87,7 @@ Step 3: Plug the solution of the first DE into the second DE, and solve the seco
       <a href="https://youtu.be/xRRbXHAeLxc">
      <img 
       src="https://img.youtube.com/vi/xRRbXHAeLxc/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Double Tank 3" 
       style="width:100%;">
       </a>
     </div>
