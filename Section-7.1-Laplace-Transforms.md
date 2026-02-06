@@ -5,13 +5,15 @@ $$\large ay''+by'+cy=f(t)$$
 Wait a minute...didn't we already do these in Chapter 4? Yes, we did. Why would we do it again? 
 
 >[!IMPORTANT]
+
+
 >The Laplace Transform technique allows us to solve DEs with discontinuous forcing terms
 
 We can do a lot with MUC, but we can't do a circuit driven with these voltages:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/0f74b722-fc78-4462-bbfa-b07e36ef0f5a" alt="waveforms" width="700">
+<img src="https://github.com/user-attachments/assets/7b1778e8-7440-4629-8e12-6f0ece186ed8" alt="waveforms" width="700">
 </div>
 
 In Chapter 7, we will learn how to solve second order, linear, constant coefficient DEs with discontinuous forcing terms. Our plan of attack is:
