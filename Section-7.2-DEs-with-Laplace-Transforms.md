@@ -22,7 +22,9 @@ $$\large Y = \frac{3}{s^2+16}$$
 
 This looks like it should fit line #14 on the Laplace table:
 
-IMAGE (OR table?)
+|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|
+|$\large \sin(kt)$|$\large\displaystyle \frac{k}{s^2+k^2}|
 
 But it doesn't quite fit because it has a 3 in the numerator instead of a 4 (the $\large k$ in the numerator must match the $\large k^2$ in the denominator). 
 
