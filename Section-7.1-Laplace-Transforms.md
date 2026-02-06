@@ -13,9 +13,9 @@ IMAGE
 
 In Chapter 7, we will learn how to solve second order, linear, constant coefficient DEs with discontinuous forcing terms. Our plan of attack is:
 
-1. Learn about Laplace transforms.
-2. Learn how to solve the same kind of DEs that we solved in Chapter 4 using Laplace transforms.
-3. Ramp up to solve DEs with discontinuous forcing terms.
+1. Learn about Laplace transforms (today).
+2. Learn how to solve the same kind of DEs that we solved in Chapter 4 using Laplace transforms (next few days).
+3. Ramp up to solve DEs with discontinuous forcing terms (in a while).
 
 # Laplace Transforms
 
