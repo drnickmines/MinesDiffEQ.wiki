@@ -10,15 +10,20 @@ Here's the process in action on a simple example:
 
 VIDEO
 
-That simple example shows the process, but it does not show the complications. As mentioned, the problems tend to get messy. There are four algebraic "tricks" that come up repeatedly in these problems.
+This simple example illustrates the process. Actual problems tend to be messier. 
+
+>[!NOTE]
+>Note that we got the entire solution to the IVP at once (no general solution and then plugging in ICs). Note also that we get the whole solution without breaking it up into a homogeneous solution and a particular solution.
 
 # Algebraic Tricks in Laplace Problems
 
-## Multiply/Divide by the same number
+As mentioned, the problems we'll do will get messier than the example in the video above. There are four algebraic "tricks" that come up repeatedly in these problems.
+
+## Trick #1: Multiply/Divide by the same number
 
 It is common to be close to something on the table but not quite there. As an example, consider
 
-$$\large Y = \frac{3}{s^2+16}$$
+$$\large Y(s) = \frac{3}{s^2+16}$$
 
 This looks like it should fit line #14 on the Laplace table:
 
@@ -34,3 +39,56 @@ Now we can get the inverse Laplace transform:
 
 $$\large y(t) = \frac{3}{4}\sin(4t)$$
 
+## Trick #2: Add and subtract the same quantity
+
+Consider this example:
+
+$$\large Y(s) = \frac{4s-5}{(s+2)^2+9}$$
+
+Look at the table...what lines does this look closest to? It what ways does it *not* fit those lines in the table?
+
+<details>
+  <summary>Click to see the answer</summary>
+
+
+<p>&nbsp;</p>
+
+It looks like it's close to lines #17 and $18 in the table. 
+
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|17.|$\large e^{at}\cos(kt)$|$\large\displaystyle \frac{(s-a)}{(s-a)^2+k^2}$|
+|18.|$\large e^{at}\sin(kt)$|$\large\displaystyle \frac{k}{(s-a)^2+k^2}$|
+
+For #17, we'd need an $\large (s+2)$ in the numerator to go with the $\large (s+2)$ in the numerator. For #18, we'd need a 3 in the numerator to go with the 9 in the denominator. 
+
+<p>&nbsp;</p>
+</details>
+
+Here's what we do: we'll force the $\large (s+2)$ into the numerator:
+
+$$\large Y(s) = \frac{4(s+2)-13}{(s+2)^2+9}$$
+
+We replaced the $\large s$ with our desired $\large (s+2)$. When we did that, we were really added 8 to the numerator because of the 4 times the $\large (s+2)$. So we subtracted 8 to even it out, giving us a -13 in the numerator. Now, we break up the fraction:
+
+$$\large Y(s) = \frac{4(s+2)-13}{(s+2)^2+9}=4\frac{(s+2)}{(s+2)^2+9}-13\frac{1}{(s+2)^2+9}$$
+
+Now the first term fits #17 in the table. The next term still needs a 3 in the numerator, and we use our multiply/divide trick for this:
+
+$$\large Y(s) = 4\frac{(s+2)}{(s+2)^2+9}-13\frac{1}{(s+2)^2+9}\frac{3}{3}=4\frac{(s+2)}{(s+2)^2+9}-\frac{13}{3}\frac{3}{(s+2)^2+9}$$
+
+Now, we can use #17 and #18 to get our inverse Laplace transform:
+
+$$\large y(t) = 4e^{-2t}\cos(3t)-\frac{13}{3}e^{-2t}\sin(3t)$$
+
+## Trick #2: Complete the square
+
+Consider this example:
+
+$$\large Y = \frac{3}{s^2+16}$$
+
+This looks like it should fit line #14 on the Laplace table:
+
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|14.|$\large \sin(kt)$|$\large\displaystyle \frac{k}{s^2+k^2}$|
