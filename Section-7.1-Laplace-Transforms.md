@@ -7,7 +7,7 @@ Wait a minute...didn't we already do these in Chapter 4? Yes, we did. Why would 
 >[!IMPORTANT]
 >The Laplace Transform technique allows us to solve DEs with discontinuous forcing terms.
 
-We can do a lot with MUC, but we can't do a circuit driven with these voltages:
+We can do a lot with MUC, but we can't do a circuit driven with these common voltages:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
