@@ -29,6 +29,17 @@ $$\large \displaystyle \mathcal{L}\lbrace y(t)\rbrace = Y(s)= \int_0^{\infty} y(
 >* We have two notations for the Laplace transform of $\large y(t)$. We use $\large \mathcal{L}\lbrace y(t)\rbrace$ or $\large Y(s)$
 >* Notice that $\large y$ is a function of $\large t$, but $\large Y$ is a function of $\large s$. In the definition, we integrate in $\large t$ and plug in the endpoints of integration, so all we are left with is stuff involving $\large s$.
 
+## A quick example
+
+Let's use the definition to find the Laplace transform of $\large y(t)=e^{2t}$.
+
+$$ \displaystyle
+\begin{align}
+\mathcal{L}\lbrace e^{2t}\rbrace &= \int_0^{\infty}e^{2t}e^{-st}dt\\
+&= \int_0^{\infty}e^{(2-s)t}dt\\
+&= \frac{1}{2-s}\left. e^{(2-s)t}\right|_0^{\infty}\\
+\end{align}
+$$
 
 
 
