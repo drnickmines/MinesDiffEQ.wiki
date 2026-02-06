@@ -10,4 +10,7 @@ Here's the process in action on a simple example:
 
 VIDEO
 
-This simple example illustrates the process. Actual problems tend to be messier. 
+This simple example illustrates the process. Most problems will be messier, as we'll see. 
+
+>[!NOTE]
+>Note that we got the entire solution to the IVP at once (no general solution and then plugging in ICs). Note also that we get the whole solution without breaking it up into a homogeneous solution and a particular solution.
