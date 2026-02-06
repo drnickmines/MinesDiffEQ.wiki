@@ -70,7 +70,7 @@ Step 1: Set up the system of DEs:
       </a>
     </div>
 
-Step 2: Solve first first DE (the uncoupled DE):
+Step 2: Solve first first DE (the uncoupled DE)...apologies, the Lightboard video was lost, so here's an iPad replacement for now:
 
 <div align="center">
       <a href="https://youtu.be/ehYY-xUHq8U">
