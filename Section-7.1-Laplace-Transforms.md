@@ -33,13 +33,30 @@ $$\large \displaystyle \mathcal{L}\lbrace y(t)\rbrace = Y(s)= \int_0^{\infty} y(
 
 Let's use the definition to find the Laplace transform of $\large y(t)=e^{2t}$.
 
-$$ \displaystyle
+$$ \displaystyle \large
 \begin{align}
 \mathcal{L}\lbrace e^{2t}\rbrace &= \int_0^{\infty}e^{2t}e^{-st}dt\\
 &= \int_0^{\infty}e^{(2-s)t}dt\\
 &= \frac{1}{2-s}\left. e^{(2-s)t}\right|_0^{\infty}\\
+& = \frac{e^{-\infty}}{2-s}-\frac{e^{0}}{2-s}\\
+& = \frac{1}{s-2}
 \end{align}
 $$
+
+We do assume here that $\large 2<s$, as assumption that doesn't effect what we need to do with these transforms.
+
+## The Table
+
+Now, imagine doing the example above for a bunch of different functions and storing all the results. Fortunately, others have already done this for us. Our *best friend* for Chapter 7 is this table of Laplace transforms:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/files/25132773/LAPLACEtable.pdf" alt="Laplace" width="700">
+</div>
+
+We will use this table on nearly every problem we do in this chapter. It will be provided on Test 2 and on the Final Exam. 
+
+
 
 
 
