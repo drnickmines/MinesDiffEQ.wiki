@@ -64,6 +64,16 @@ VIDEO
 
 # Linearity and the Inverse
 
+The Laplace transform is linear. That is, it distributes like this:
+
+$$\large \mathcal{L}\lbrace c_1y_1(t)+c_2y_2(t) \rbrace= c_1\mathcal{L}\lbrace y_1(t)\rbrace+c_2\lbrace y_2(t)\rbrace$$
+
+Finally, the table works both ways. We can take the Laplace transform of $\large y(t)$ by going from left to right in the table. We can also find the <ins>inverse Laplace transform</ins> of $\large Y(s)$ by going from right to left in the table. Look at line 14 in the table above. We can write that in terms of an inverse transform in the following way:
+
+$$\large \displaystyle \mathcal{L}^{-1}\lbrace \frac{3}{s^2+9}\rbrace=\sin(3t)$$
+
+The inverse Laplace transform is also linear, so we can invert a longer function one piece at a time.
+
 With this intro to Laplace transforms, we can move on tomorrow to actually solving DEs with these things.
 
 # Section Outcomes
