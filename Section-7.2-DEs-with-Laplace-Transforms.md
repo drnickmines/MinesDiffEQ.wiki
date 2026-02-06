@@ -26,6 +26,11 @@ This looks like it should fit line #14 on the Laplace table:
 |---|---|---|
 |14.|$\large \sin(kt)$|$\large\displaystyle \frac{k}{s^2+k^2}$|
 
-But it doesn't quite fit because it has a 3 in the numerator instead of a 4 (the $\large k$ in the numerator must match the $\large k^2$ in the denominator). 
+But it doesn't quite fit because it has a 3 in the numerator instead of a 4 (the $\large k$ in the numerator must match the $\large k^2$ in the denominator). The solution is to multiply and divide by 4 to force this into the right form for the table:
 
+$$\large Y(s) = \frac{3}{s^2+16}=\frac{3}{s^2+16}\frac{4}{4}=\frac{3}{4}\frac{4}{s^2+16}$$
+
+Now we can get the inverse Laplace transform:
+
+$$\large y(t) = \frac{3}{4}\sin(4t)$$
 
