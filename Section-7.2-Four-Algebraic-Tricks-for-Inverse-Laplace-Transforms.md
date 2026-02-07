@@ -87,7 +87,7 @@ $$\large Y(s) = \frac{s}{(s-1)(s^2+3)}$$
 
 This really isn't close to fitting anything in the table. We need to split it up with a partial fraction decomposition.
 
-$$\large Y(s) = \frac{A}{s-1}+\frac{Bs+C}{s^2+3}=\frac{1}{4}\frac{1}{s-1}-\frac{1}{4}\frac{s}{s^2+3}+\frac{3}{4}\frac{1}{x^2+3}$$
+$$\large Y(s) = \frac{A}{s-1}+\frac{Bs+C}{s^2+3}=\frac{1}{4}\frac{1}{s-1}-\frac{1}{4}\frac{s}{s^2+3}+\frac{3}{4}\frac{1}{s^2+3}$$
 
 Here, we just reported the result of the partial fraction decomposition. You can see the actual work for the partial fraction decomposition in the second video here: ADD LINK HERE
 
