@@ -51,6 +51,8 @@
 
 [Section 7.1 Laplace Transforms](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.1-Laplace-Transforms)
 
+[Laplace Transform Table](https://github.com/drnickmines/MinesDiffEQ/wiki/Laplace-Transform-Table)
+
 ### Applications
 
 [Section 5.1 Free (unforced) Mass Spring Systems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-5.1,-Free-(unforced)-Mass%E2%80%90Spring-System)
