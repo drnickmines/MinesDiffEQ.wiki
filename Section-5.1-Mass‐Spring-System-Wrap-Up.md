@@ -2,9 +2,13 @@ To wrap up this section, we want to look at two  two interesting physical phenom
 
 To simplify things, we will look at forced, *undamped* motion. Our equation is:
 
+$$\large my''(t) + k y(t) = F_0\cos(\gamma t)$$
+
+which we write as
+
 $$\large y''(t) + \omega^2 y(t) = F_0\cos(\gamma t)$$
 
-Remember, $\large \omega$ is the *natural frequency* of motion for the system, and $\large \gamma$ is the *forcing frequency* with which we are driving the system. 
+where $\large \displaystyle \omega = \sqrt{\frac{k}{m}}$. Remember, $\large \omega$ is the *natural frequency* of motion for the system, and $\large \gamma$ is the *forcing frequency* with which we are driving the system. 
 
 >[!NOTE]
 >Everything we see in this section can also occur with damping, but the mathematics is far more complicated!
