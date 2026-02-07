@@ -1,4 +1,4 @@
-We have one more thing to work on prior to actually solving DEs with Laplace transforms. We need to learn four tricks that come in handy with inverse Laplace transforms. 
+We have one more thing to work on prior to actually solving DEs with Laplace transforms. We need to learn four tricks that come in handy with inverse Laplace transforms. Remember, you can access the table here: [Laplace Transform Table](https://github.com/drnickmines/MinesDiffEQ/wiki/Laplace-Transform-Table).
 
 As a reminder, for an inverse Laplace transform, we are going from the right to the left in the table. So we can use line #17:
 
