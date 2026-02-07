@@ -57,7 +57,7 @@ Now, imagine doing the example above for a bunch of different functions and stor
 <img src="https://github.com/user-attachments/assets/af0ee63d-80a1-4b4c-82d2-8e951cf0c3cb" alt="Laplace" width="1000">
 </div>
 
-This table will be used in nearly every problem we see in Chapter 7. Look at line #12 in the table; that is the Laplace transform we computed above!
+This table will be used in nearly every problem we see in Chapter 7 (it is linked here [Laplace Transform Table](https://github.com/drnickmines/MinesDiffEQ/wiki/Laplace-Transform-Table)). Look at line #12 in the table; that is the Laplace transform we computed above!
 
 # Laplace Transform of Derivatives
 
