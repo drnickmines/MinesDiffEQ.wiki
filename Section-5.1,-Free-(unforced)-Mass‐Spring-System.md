@@ -50,7 +50,7 @@ We've already learned how to solve equations like this one!
 In class, we will see that, since $\large m$, $\large \beta$, and $\large k$ are all positive, all solutions to this DE will decay to zero as $\large t\to \infty$. This is consistent with our phsyical intuition...the mass must stop oscillating after a while. 
 
 
-# No Damping Ideal Case
+# Undamped Ideal Case
 
 It can be useful to consider an idealized case of no damping (no friction): $\large my''+ky=0$. This is not physically possible, but it is a nice, simple model that we can use with good results in situations where the damping is low. In this case, the solution (from the techniques of Section 4.3) is:
 
@@ -70,7 +70,7 @@ This solution is sometimes called *simple harmonic motion*. It is just pure osci
 
 </div>
 
-# Damping Cases
+# Damped Cases
 
 When we add damping, our solution (according to Section 4.3) will depend on the roots of the characteristic polynomial:
 
@@ -78,7 +78,7 @@ $$\large r_{1,2} = \frac{-\beta\pm \sqrt{\beta^2-4km}}{2m}$$
 
 There are three cases that correspond to the three types of solutions we've seen for these types of problems. 
 
-## Case 1: $\large \beta^2-4km>0$
+## Case 1: Overdampled $\large \beta^2-4km>0$
 
 In this case, the damping $\large \beta$ is large relative to the other constants. The quadratic equation will return two negative, real roots $\large r_1$ and $\large r_2$, and our general solution will be:
 
@@ -92,7 +92,7 @@ This solution decays quickly to zero. Physically, the mass returns quickly to eq
 <img src="https://github.com/user-attachments/assets/4ba33884-43c4-4e04-b782-56d4cb9820c4" alt="overdamped2" width="300">
 </div>
 
-## Case 2: $\large \beta^2-4km=0$
+## Case 2: Critically Damped $\large \beta^2-4km=0$
 
 In this case, the quadratic equation will return a real, negative, repeated root $\large r$. Our general solution will be:
 
@@ -108,7 +108,7 @@ This solution also decays quickly to zero. Physically, the mass returns quickly 
 
 It's not often easy (or even possible) to recognize the difference between overdamped and critically damped systems just from plots. We will not ask you to do this in HW or on tests!
 
-## Case 3: $\large \beta^2-4km<0$
+## Case 3: Underdamped $\large \beta^2-4km<0$
 
 In this case, the damping is small relative to $\large m$ and $\large k$. The roots we get are complex conjugates with a negative real part $\large a\pm bi$. The general solution is:
 
