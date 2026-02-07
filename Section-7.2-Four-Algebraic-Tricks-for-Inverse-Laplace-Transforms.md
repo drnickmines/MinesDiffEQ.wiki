@@ -101,7 +101,7 @@ Consider this example:
 
 $$\large Y(s) = \frac{3s+2}{s^2-4s+9}$$
 
-The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead (divide the coefficient of the $s$ term by 2, square it, and add/subtract that amount in the denominator in order to make a perfect square $\large (s-a)^2$):
+The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead (divide the coefficient of the $s$ term by 2, square it, and add/subtract that amount in the denominator in order to make a perfect square):
 
 $$\large Y(s) = \frac{3s+2}{s^2-4s+4+9-4}=\frac{3s+2}{(s-2)^2+5}$$
 
