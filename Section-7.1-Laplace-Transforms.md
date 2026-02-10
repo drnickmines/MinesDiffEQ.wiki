@@ -69,7 +69,7 @@ VIDEO
 
 The Laplace transform is linear. That is, it distributes like this:
 
-$$\large \mathcal{L}\lbrace c_1y_1(t)+c_2y_2(t) \rbrace= c_1\mathcal{L}\lbrace y_1(t)\rbrace+c_2\lbrace y_2(t)\rbrace$$
+$$\large \mathcal{L}\lbrace c_1y_1(t)+c_2y_2(t) \rbrace= c_1\mathcal{L}\lbrace y_1(t)\rbrace+c_2\mathcal{L}\lbrace y_2(t)\rbrace$$
 
 Finally, the table works both ways. We can take the Laplace transform of $\large y(t)$ by going from left to right in the table. We can also find the <ins>inverse Laplace transform</ins> of $\large Y(s)$ by going from right to left in the table. Look at line 14 in the table above. We can write that in terms of an inverse transform in the following way:
 
