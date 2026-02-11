@@ -18,9 +18,9 @@ The flow chart may look intimidating...in reality, with enough practice (the pra
 >[!NOTE]
 > We could create a flow chart with many more branches if we add "Is it separable?" all over the place. As you can see, separation of variables is something of a wildcard; it can be used on any separable DE.
 
-# Multiple Options and Advice
+# Multiple Options
 
-There are various boxes in the flow chart that suggest multiple possible approaches. This is true. In general, we suggest the following:
+There are various boxes in the flow chart that suggest multiple possible approaches. This is true, and it's generally just a matter of preference in these cases. In general, we suggest the following:
 
 * Separation of variables on linear problems is usually not too bad (usually involves natural logs).
 * MUC vs Integrating Factors is really just a matter of preference for most problems. But on this problem (which is not separable) we strongly recommend MUC: $$\large y'+2y=\cos(3t)$$. If we use integrating factors, we'll end up needing to compute $\large \int e^{-2t}\cos(3t)dt$, which requires integration by parts twice and a trickly bit of logic. If we use MUC, it's pretty straightforward.
