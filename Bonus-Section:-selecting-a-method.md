@@ -36,7 +36,7 @@ $$\large A'(t) = 6-\frac{2A}{75}$$
 
 * If the fluid flow rate into the rank is not equal to the flow rate out (the volume in the tank is either increasing or decreasing), our tank DE will have a form like this:
 
-$$\large A'(t) = 6-\frac{4A}{150-2t}$$
+$$\large A'(t) = 6-\frac{3A}{150-2t}$$
 
 Since the second scenario should only be done with integrating factors, we recommend just using integrating factors on all tank mixing problems.
 
