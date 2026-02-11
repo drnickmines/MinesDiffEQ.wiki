@@ -8,15 +8,15 @@ We have learned four methods for solving first order DEs:
 This page is dedicated to helping us decide which technique to use. Here is our decision flowchart:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2ffc2c27-40cf-43e9-a34e-5800211fdb69" 
+  <img src="https://github.com/user-attachments/assets/7ebed004-926a-430f-96ae-006194eb85f3" 
        alt="Flow Chart" 
        width="1000">
 </p>
 
-The flow chart may look intimidating...in reality, with enough practice (the practice from in class problems and HW should be sufficient, but you can get a bit more using old exams) this will be internalized and automatic.
+The flow chart may look intimidating...in reality, with enough practice (the practice from in class problems, HW, and some test prep should be sufficient) this will be internalized and automatic.
 
 >[!NOTE]
-> Technically, there could be another branch in the flowchart, as we can have DEs of the form $\large y'+p(t)y=q(t)y^n$ that are separable (the logistic equation is one of these), but we recommend Bernoulli for all these, so we left it out of the chart to keep things simple.
+> We could create a flow chart with many more branches if we add "Is it separable" all over the place. As you can see, separation of variables is something of a wildcard. It can be used on both linear and nonlinear problems as long as they are separable.
 
 # Multiple Options and Advice
 
