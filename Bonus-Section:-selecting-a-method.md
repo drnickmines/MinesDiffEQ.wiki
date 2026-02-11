@@ -10,6 +10,6 @@ This page is dedicated to helping us decide which technique to use. Here is our 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2ffc2c27-40cf-43e9-a34e-5800211fdb69" 
        alt="Flow Chart" 
-       width="500">
+       width="1000">
 </p>
 
