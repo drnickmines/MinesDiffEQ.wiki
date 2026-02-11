@@ -8,7 +8,7 @@ We have learned four methods for solving first order DEs:
 This page is dedicated to helping us decide which technique to use. Here is our decision flowchart:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7ebed004-926a-430f-96ae-006194eb85f3" 
+  <img src="https://github.com/user-attachments/assets/fffdc04d-346b-4814-9c3e-463993809fc4" 
        alt="Flow Chart" 
        width="1000">
 </p>
