@@ -16,14 +16,14 @@ This page is dedicated to helping us decide which technique to use. Here is our 
 The flow chart may look intimidating...in reality, with enough practice (the practice from in class problems, HW, and some test prep should be sufficient) this will be internalized and automatic.
 
 >[!NOTE]
-> We could create a flow chart with many more branches if we add "Is it separable" all over the place. As you can see, separation of variables is something of a wildcard. It can be used on both linear and nonlinear problems as long as they are separable.
+> We could create a flow chart with many more branches if we add "Is it separable?" all over the place. As you can see, separation of variables is something of a wildcard; it can be used on any separable DE.
 
 # Multiple Options and Advice
 
 There are various boxes in the flow chart that suggest multiple possible approaches. This is true. In general, we suggest the following:
 
-* Separation of variables on linear problems is usually not too bad (usually involves natural logs)
-* MUC vs Integrating Factors is really just a matter of preference for most problems. But on this problem we strongly recommend MUC:
+* Separation of variables on linear problems is usually not too bad (usually involves natural logs).
+* MUC vs Integrating Factors is really just a matter of preference for most problems. But on this problem (which is not separable) we strongly recommend MUC:
 
 $$\large y'+2y=\cos(3t)$$
 
@@ -132,3 +132,8 @@ For each DE, list the techniques we could use:
 
 <p>&nbsp;</p>
 </details>
+
+# Section Outcomes
+
+I can:
+* Choose an appropriate solution technique for first order DEs.
