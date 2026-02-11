@@ -63,6 +63,9 @@ For each DE, list the techniques we could use:
 
 * $\large  y'+t^2y-3y=0$
 
+<details>
+  <summary>Click to see the answer</summary>
+
 <p>&nbsp;</p>
 
 >Here, we have a linear DE. If we factor the $\large y$ out of the second two terms, we see that we can separate the variables. So we can use separation of variables or integrating factors (but not MUC since it's not constant coefficient on the $\large y$). 
@@ -71,6 +74,9 @@ For each DE, list the techniques we could use:
 </details>
 
 * $\large y'=y(t+y)$
+
+<details>
+  <summary>Click to see the answer</summary>
 
 <p>&nbsp;</p>
 
@@ -81,6 +87,9 @@ For each DE, list the techniques we could use:
 
 * $\large y' = \frac{3x^2}{y^2+x^3y^2}$
 
+<details>
+  <summary>Click to see the answer</summary>
+
 <p>&nbsp;</p>
 
 >This looks like separation of variables all the way. Factor the $\large y^2$ out in the denominator, and it works.
@@ -89,6 +98,9 @@ For each DE, list the techniques we could use:
 </details>
 
 * $\large ty'+y^3=y$
+
+<details>
+  <summary>Click to see the answer</summary>
 
 <p>&nbsp;</p>
 
@@ -99,6 +111,9 @@ For each DE, list the techniques we could use:
 
 * $\large 4y'+t^2y=\sqrt{y}$
 
+<details>
+  <summary>Click to see the answer</summary>
+
 <p>&nbsp;</p>
 
 >Nonlinear (the $\large \sqrt{y}$). Just divide through by 4, and it's ready for Bernoulli. 
@@ -107,6 +122,9 @@ For each DE, list the techniques we could use:
 </details>
 
 * $\large (x^2+1)y'+3xy=6x$
+
+<details>
+  <summary>Click to see the answer</summary>
 
 <p>&nbsp;</p>
 
