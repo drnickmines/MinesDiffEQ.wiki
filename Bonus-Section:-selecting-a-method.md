@@ -10,7 +10,7 @@ This page is dedicated to helping us decide which technique to use. Here is our 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fffdc04d-346b-4814-9c3e-463993809fc4" 
        alt="Flow Chart" 
-       width="1000">
+       width="2000">
 </p>
 
 The flow chart may look intimidating...in reality, with enough practice (the practice from in class problems, HW, and some test prep should be sufficient) this will be internalized and automatic.
