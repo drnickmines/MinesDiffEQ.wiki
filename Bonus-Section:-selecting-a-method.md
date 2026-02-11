@@ -27,7 +27,7 @@ There are various boxes in the flow chart that suggest multiple possible approac
 
 $$\large y'+2y=\cos(3t)$$
 
-If we use integrating factors, we'll end up needing to compute $\large int e^{-2t}\cos(3t)dt$, which requires integration by parts twice and a trickly bit of logic. If we use MUC, it's pretty straightforward.
+If we use integrating factors, we'll end up needing to compute $\large \int e^{-2t}\cos(3t)dt$, which requires integration by parts twice and a trickly bit of logic. If we use MUC, it's pretty straightforward.
 * If a DE just doesn't fit the $\large y'+p(t)y=q(t)y^n$ or $\large y'+p(t)y=q(t)$ forms, it is probably separable, and we should work towards separating the variables.
 
 # Tank Mixing
