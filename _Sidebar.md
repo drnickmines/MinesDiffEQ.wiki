@@ -22,6 +22,8 @@
 
 [Section 2.5 Bernoulli Change of Variables](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-2.5-Bernoulli-Change-of-Variables)
 
+[Bonus Section: Selecting a Method](https://github.com/drnickmines/MinesDiffEQ/wiki/Bonus-Section:-selecting-a-method)
+
 ### Applications
 
 [Section 1.3 First Order Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-1.3-Applications-(Models))
