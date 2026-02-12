@@ -113,3 +113,7 @@ We can now invert using the table:
 
 $$\large y(t) = 3e^{2t}\cos(\sqrt{5}t)+\frac{8}{\sqrt{5}}e^{2t}\sin(\sqrt{5}t)$$
 
+# Section Outcomes
+
+I can:
+* Find inverse Laplace transforms using any of the four algebraic tricks necessary.
