@@ -27,7 +27,7 @@ This simple example illustrates the process. Most problems will be messier, as w
 The simple example above shows the steps, but the actual problems will almost always involve the algebraic tricks from [Section 7.2](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.2-Tricks-for-Inverse-Laplace-Transforms). We'll do one example here that requires a partial fraction decomposition, and we'll do one in class that requires completing the square. 
 
 >[!WARNING]
->Full Laplace transform problems are the longest problems of the semester. This video is the first we've made over 10 minutes long!
+>Full Laplace transform problems are the longest problems of the semester. This video is the first that is over 10 minutes long!
 
 <div align="center">
       <a href="https://youtu.be/c-oWYHJGdcI">
