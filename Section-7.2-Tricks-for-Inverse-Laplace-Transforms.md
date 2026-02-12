@@ -63,21 +63,9 @@ For #17, we'd need an $\large (s+2)$ in the numerator to go with the $\large (s+
 <p>&nbsp;</p>
 </details>
 
-Here's what we do, we'll force the $\large (s+2)$ into the numerator:
+We need to force an $\large (s+2)$ into the numerator, and this video will show us how to do it:
 
-$$\large Y(s) = \frac{4(s+2)-13}{(s+2)^2+9}$$
-
-We replaced the $\large s$ with our desired $\large (s+2)$. When we did that, we *actually added 8* to the numerator because of the 4 times the $\large (s+2)$. So we subtracted 8 to even it out, giving us a -13 in the numerator. Now, we break up the fraction:
-
-$$\large Y(s) = \frac{4(s+2)-13}{(s+2)^2+9}=4\frac{(s+2)}{(s+2)^2+9}-13\frac{1}{(s+2)^2+9}$$
-
-Now the first term fits #17 in the table. The next term still needs a 3 in the numerator, and we use our multiply/divide trick for this:
-
-$$\large Y(s) = 4\frac{(s+2)}{(s+2)^2+9}-13\frac{1}{(s+2)^2+9}\frac{3}{3}=4\frac{(s+2)}{(s+2)^2+9}-\frac{13}{3}\frac{3}{(s+2)^2+9}$$
-
-Now, we can use #17 and #18 to get our inverse Laplace transform:
-
-$$\large y(t) = 4e^{-2t}\cos(3t)-\frac{13}{3}e^{-2t}\sin(3t)$$
+VIDEO
 
 ## Trick #3: Partial Fractions
 
@@ -85,15 +73,10 @@ Consider this example:
 
 $$\large Y(s) = \frac{s}{(s-1)(s^2+3)}$$
 
-This really isn't close to fitting anything in the table. We need to split it up with a partial fraction decomposition.
+This really isn't close to fitting anything in the table. We need to split it up with a partial fraction decomposition. The video will show us how this is done:
 
-$$\large Y(s) = \frac{A}{s-1}+\frac{Bs+C}{s^2+3}=\frac{1}{4}\frac{1}{s-1}-\frac{1}{4}\frac{s}{s^2+3}+\frac{3}{4}\frac{1}{s^2+3}$$
+VIDEO
 
-Here, we just reported the result of the partial fraction decomposition. You can see the actual work for the partial fraction decomposition in the second video here: ADD LINK HERE
-
-We now have three terms that look ready or nearly ready for the table (lines #12, #13, and #14). The last term needs a $\large sqrt{3}$ in the numerator, so we do the multiply/divide trick. Our inverse is:
-
-$$\large y(t) = \frac{1}{4}e^t-\frac{1}{4}\cos(\sqrt{3}t)+\frac{3}{4\sqrt{3}}\sin(\sqrt{3}t)$$
 
 ## Trick #4: Complete the square
 
@@ -101,17 +84,10 @@ Consider this example:
 
 $$\large Y(s) = \frac{3s+2}{s^2-4s+9}$$
 
-The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead (divide the coefficient of the $s$ term by 2, square it, and add/subtract that amount in the denominator in order to make a perfect square):
+The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead, as seen in the video:
 
-$$\large Y(s) = \frac{3s+2}{s^2-4s+4+9-4}=\frac{3s+2}{(s-2)^2+5}$$
+VIDEO
 
-This is now ready for our add/subtract trick and our multiply/divide trick:
-
-$$\large Y(s) =\frac{3(s-2)+8}{(s-2)^2+5}=3\frac{(s-2)}{(s-2)^2+5}+\frac{8}{\sqrt{5}}\frac{\sqrt{5}}{(s-2)^2+5}$$
-
-We can now invert using the table:
-
-$$\large y(t) = 3e^{2t}\cos(\sqrt{5}t)+\frac{8}{\sqrt{5}}e^{2t}\sin(\sqrt{5}t)$$
 
 # Section Outcomes
 
