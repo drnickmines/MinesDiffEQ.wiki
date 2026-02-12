@@ -30,7 +30,7 @@ There are various boxes in the flow chart that suggest multiple possible approac
 
 Our tank mixing problems all take one of two forms:
 
-* If the fluid flow rate into the tank equals the fluid flow rate out, our tank DE will have a form like this:
+* If the fluid flow rate into the tank equals the fluid flow rate out, our tank DE will have a form like this, which is very approachable with MUC:
 
 $$\large A'(t) = 6-\frac{2A}{75}$$
 
@@ -38,7 +38,7 @@ $$\large A'(t) = 6-\frac{2A}{75}$$
 
 $$\large A'(t) = 6-\frac{3A}{150-2t}$$
 
-Since the second scenario should only be done with integrating factors, we recommend just using integrating factors on all tank mixing problems.
+The second scenario can only be done with integrating factors!
 
 # Quiz
 
