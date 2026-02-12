@@ -53,6 +53,8 @@
 
 [Section 7.1 Laplace Transforms](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.1-Laplace-Transforms)
 
+[Section 7.2 Inverse Laplace Transforms](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.2-Tricks-for-Inverse-Laplace-Transforms)
+
 [Section 7.3 Solving DEs with Laplace Transforms](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.3-DEs-with-Laplace-Transforms)
 
 [Laplace Transform Table](https://github.com/drnickmines/MinesDiffEQ/wiki/Laplace-Transform-Table)
