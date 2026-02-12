@@ -22,6 +22,10 @@ This simple example illustrates the process. Most problems will be messier, as w
 >[!NOTE]
 >Note that we got the entire solution to the IVP at once (no general solution and then plugging in ICs). Note also that we get the whole solution without breaking it up into a homogeneous solution and a particular solution.
 
+# Example with Partial Fractions
+
+The simple example above shows the steps, but the actual problems will almost always involve the algebraic tricks from [Section 7.2](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.2-Tricks-for-Inverse-Laplace-Transforms). We'll do one example here that requires a partial fraction decomposition, and we'll do one in class that requires completing the square. 
+
 >[!WARNING]
 >Full Laplace transform problems are the longest problems of the semester. This video is the first we've made over 10 minutes long!
 
@@ -33,3 +37,13 @@ This simple example illustrates the process. Most problems will be messier, as w
       style="width:100%;">
       </a>
     </div>
+
+Again, these are long problems. We need to get comfortable with each step. 
+
+>[!NOTE]
+>We still haven't' seen any *new* DEs in Chapter 7 (anything we couldn't do using Chapter 4 techniques). That will change tomorrow when we learn to solve DEs that have discontinuous forcing terms.
+
+# Section Outcomes
+
+I can:
+* Solve IVPs using Laplace transform methods, including problems involving partial fractions or completing the square.
