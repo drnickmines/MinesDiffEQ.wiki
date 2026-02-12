@@ -63,7 +63,14 @@ This table will be used in nearly every problem we see in Chapter 7 (it is linke
 
 In order for this new, strange thing to be useful with differential equations, we need to be able to find the Laplace transform of a derivative. These are in lines #1 and #2 in the table, and we will derive those results in this video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/s-VoksXYn3Q">
+     <img 
+      src="https://img.youtube.com/vi/s-VoksXYn3Q/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Linearity and the Inverse
 
