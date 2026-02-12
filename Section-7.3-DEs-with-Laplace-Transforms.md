@@ -9,9 +9,9 @@ The process is simple enough to write (but problems tend to get messy and long):
 Here's the process in action on a simple example:
 
 <div align="center">
-      <a href="https://youtu.be/MSiHFQb21NA">
+      <a href="https://youtu.be/cL6VFvjz2io">
      <img 
-      src="https://img.youtube.com/vi/MSiHFQb21NA/0.jpg" 
+      src="https://img.youtube.com/vi/cL6VFvjz2io/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
