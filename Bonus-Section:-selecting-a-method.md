@@ -38,7 +38,7 @@ $$\large A'(t) = 6-\frac{2A}{75}$$
 
 $$\large A'(t) = 6-\frac{3A}{150-2t}$$
 
-The second scenario can only be done with integrating factors!
+The second scenario can only be done with integrating factors since we don't have a constant coefficient on the $\large A(t)$!
 
 # Quiz
 
