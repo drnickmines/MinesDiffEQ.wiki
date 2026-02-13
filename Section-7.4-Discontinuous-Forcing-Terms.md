@@ -39,11 +39,8 @@ $$
 \large
 f(t) = t - tU(t-2) + e^{-2t}U(t-2) -e^{-2t}U(t-3) + 2U(t-3) $$
 
-We can think of it in this way: initially, $\large f(t)=t$. Then, at time $\large t=2$, we "turn off" the $\large t$ and "turn on" an $\large e^{-2t}$. Then, at time $\large t=3$, we "turn off" the $\large e^{-2t}$ and "turn on" a $\large 2$.
-
-
-Introduce steps
-Write piecewise function in terms of steps
+>[!TIP]
+>We can think of it in this way: initially, $\large f(t)=t$. Then, at time $\large t=2$, we "turn off" the $\large t$ and "turn on" an $\large e^{-2t}$. Then, at time $\large t=3$, we "turn off" the $\large e^{-2t}$ and "turn on" a $\large 2$.
 
 # Laplace Transforms of Step Functions and Delta Functions
 
