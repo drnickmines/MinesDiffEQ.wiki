@@ -68,14 +68,16 @@ Essentiall, if there is a step function $\large U(t-a)$, we replace $\large t$ w
 
 * $$\large \displaystyle \mathcal{L}\lbrace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2(t+3-3)) \rbrace=e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
 * $$
-\begin{align}
-\mathcal{L}\{U(t-1)(t^2-4t+7)\}
-&= e^{-s}\,\mathcal{L}\{(t+1)^2 - 4(t+1) + 7\} \\
-&= e^{-s}\,\mathcal{L}\{t^2 + 2t + 1 - 4t - 4 + 7\} \\
-&= e^{-s}\,\mathcal{L}\{t^2 - 2t + 4\} \\
-&= e^{-s}\left(\frac{2!}{s^3} - \frac{2}{s^2} + \frac{4}{s}\right)
-\end{align}
+\mathcal{L}\{U(t-2)(t^2-4t+7)\}
+=
+\begin{aligned}
+& e^{-2s}\,\mathcal{L}\{(t+2)^2 - 4(t+2) + 7\} \\
+&= e^{-2s}\,\mathcal{L}\{t^2 + 4t + 4 - 4t - 8 + 7\} \\
+&= e^{-2s}\,\mathcal{L}\{t^2 + 3\} \\
+&= e^{-2s}\left(\frac{2!}{s^3} + \frac{3}{s}\right)
+\end{aligned}
 $$
+
 
 
 >[!TIP]
