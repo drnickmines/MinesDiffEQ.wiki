@@ -8,6 +8,15 @@ We can't deal with this using MUC, but we can do them with Laplace transforms. W
 
 # Step Functions
 
+We want to deal with forcing terms that are piecewise defined functions such as: 
+
+$$\large f(t) = \begin{cases} t & 0 \le t < 2 \\ e^{-2t} & 2 \le t < 3 \\ 1 & 3\le t \end{cases}$$
+
+Piecewise functions of this form are not in our Laplace table! To deal with these terms, we need to write the functions in terms of *step functions*:
+
+$$\large U(t-a) = \begin{cases} 0 & 0 \le t < a \\ 1 & a \le t \end{cases}$$
+
+
 Introduce steps
 Write piecewise function in terms of steps
 
