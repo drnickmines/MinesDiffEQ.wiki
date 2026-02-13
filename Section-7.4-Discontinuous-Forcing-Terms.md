@@ -36,7 +36,7 @@ $\large U(t-a)$ is called a <ins>step function</ins> because it steps up at $\la
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/b0e94649-a493-4820-81a5-d50e9cdfb897" alt="step" width="400">
+<img src="https://github.com/user-attachments/assets/e847b90f-baa5-4d79-af28-f01ce340ec8b" alt="step" width="400">
 </div>
 
 We can write any piecewise defined function in terms of step functions. The $\large f(t)$ above can be written as:
