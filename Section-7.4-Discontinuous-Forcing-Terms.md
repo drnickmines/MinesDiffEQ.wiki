@@ -4,12 +4,14 @@ In various situations, but especially in circuits, we want forcing terms that lo
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/7c217d0b-963c-4e77-8f05-04e14f3f1357" alt="stepDelta" width="900">
+<img src="https://github.com/user-attachments/assets/39b2e4df-43bc-4f41-80a5-191de91b7e9c" alt="stepDelta" width="900">
 </div>
 
 We can't deal with this using MUC, but we can do them with Laplace transforms. We will need a few things first.
 
 # Step Functions
+
+
 
 We want to deal with forcing terms that are piecewise defined functions such as: 
 
