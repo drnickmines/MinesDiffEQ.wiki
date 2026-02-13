@@ -29,7 +29,7 @@ $$\large U(t-a) =
 1 & a \le t 
 \end{cases}$$
 
-$\large U(t-a)$ is called a <ins>step function</ins> because it steps up at $\large t=a$. Here's the plot:
+$\large U(t-a)$ is called a <ins>step function</ins> because it steps up at $\large t=a$ (it "turns on" at $\large t=a$). Here's the plot:
 
 PLOT
 
