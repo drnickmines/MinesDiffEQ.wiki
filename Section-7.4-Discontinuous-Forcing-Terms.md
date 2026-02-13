@@ -58,6 +58,15 @@ $$
 
 # Laplace Transforms of Step Functions and Delta Functions
 
+This is fun and all, but why do we bother with step functions? We have step functions in our table of Laplace transforms! Specifically, line #5 and the alternate to line #5 (down at the bottom of the table) deal with the transforms of step functions:
+
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|5.|$\large U(t-a)y(t-a)$|$\large\displaystyle e^{-as}Y(s)$|
+|Alternate 5.|$\large U(t-a)y(t)$|$\large\displaystyle e^{-as}L\lbrace y(t+a) \rbrace$|
+
+
+
 # Inverse Transforms
 
 # Delta Functions, Transforms, and Inverses
