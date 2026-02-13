@@ -67,7 +67,7 @@ This is fun and all, but why do we bother with step functions? We have step func
 
 This can be a bit tricky, so here are two examples to show the difference between #5 and the alternate #5:
 
-$$\large \displaystyle \mathcal{L}\brace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
+$$\large \displaystyle \mathcal{L}\lbrace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
 
 # Inverse Transforms
 
