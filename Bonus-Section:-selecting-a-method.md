@@ -16,7 +16,7 @@ This page is dedicated to helping us decide which technique to use. Here is our 
 The flow chart may look intimidating...in reality, with enough practice (the practice from in class problems, HW, and some test prep should be sufficient) this will be internalized and automatic.
 
 >[!NOTE]
-> We could create a flow chart with many more branches if we add "Is it separable?" all over the place. As you can see, separation of variables is something of a wildcard; it can be used on any separable DE.
+> We could create a flow chart with many more branches if we add "Is it separable?" all over the place. As you can see, separation of variables is something of a wildcard; it can be used on any separable DE (any DE that can be written $\large F(y)dy=G(t)dt$).
 
 # Multiple Options
 
