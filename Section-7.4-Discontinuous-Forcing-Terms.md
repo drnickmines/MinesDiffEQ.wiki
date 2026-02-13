@@ -16,7 +16,7 @@ f(t) =
 \begin{cases}
 t & 0 \le t < 2 \\
 e^{-2t} & 2 \le t < 3 \\
-1 & 3 \le t
+2 & 3 \le t
 \end{cases}
 $$
 
@@ -28,6 +28,22 @@ $$\large U(t-a) =
 0 & 0 \le t < a \\ 
 1 & a \le t 
 \end{cases}$$
+
+$\large U(t-a)$ is called a <ins>step function</ins> because it steps up at $\large t=a$. Here's the plot:
+
+PLOT
+
+We can write any piecewise defined function in terms of step functions. The $\large f(t)$ above can be written as:
+
+$$
+\large
+f(t) =
+\begin{cases}
+t & 0 \le t < 2 \\
+e^{-2t} & 2 \le t < 3 \\
+2 & 3 \le t
+\end{cases}
+=t - tU(t-2) + e^{-2t}U(t-2) -e^{-2t}U(t-3) + 2U(t-3) $$
 
 
 Introduce steps
