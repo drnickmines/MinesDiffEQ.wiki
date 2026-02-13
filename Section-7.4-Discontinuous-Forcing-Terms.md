@@ -62,10 +62,12 @@ This is fun and all, but why do we bother with step functions? We have step func
 
 |Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
 |---|---|---|
-|5.|$\large U(t-a)y(t-a)$|$\large\displaystyle e^{-as}Y(s)$|
-|Alternate 5.|$\large U(t-a)y(t)$|$\large\displaystyle e^{-as}L\lbrace y(t+a) \rbrace$|
+|5.|$\large U(t-a)y(t-a)$|$\large\displaystyle e^{-as}\mathcal{L}\lbrace y(t) \rbrace$|
+|Alternate 5.|$\large U(t-a)y(t)$|$\large\displaystyle e^{-as}\mathcal{L}\lbrace y(t+a) \rbrace$|
 
+This can be a bit tricky, so here are two examples to show the difference between #5 and the alternate #5:
 
+$$\large \displaystyle \mathcal{L}\brace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
 
 # Inverse Transforms
 
