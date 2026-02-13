@@ -34,13 +34,14 @@ $$\large U(t-a) =
 
 $\large U(t-a)$ is called a <ins>step function</ins> because it steps up at $\large t=a$ (it "turns on" at $\large t=a$). Here's the plot:
 
-PLOT
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b0e94649-a493-4820-81a5-d50e9cdfb897" alt="step" width="400">
+</div>
 
 We can write any piecewise defined function in terms of step functions. The $\large f(t)$ above can be written as:
 
-$$
-\large
-f(t) = t - tU(t-2) + e^{-2t}U(t-2) -e^{-2t}U(t-3) + 2U(t-3) $$
+$$\large f(t) = t - tU(t-2) + e^{-2t}U(t-2) -e^{-2t}U(t-3) + 2U(t-3) $$
 
 >[!TIP]
 >We can think of it in this way: initially, $\large f(t)=t$. Then, at time $\large t=2$, we "turn off" the $\large t$ and "turn on" an $\large e^{-2t}$. Then, at time $\large t=3$, we "turn off" the $\large e^{-2t}$ and "turn on" a $\large 2$.
