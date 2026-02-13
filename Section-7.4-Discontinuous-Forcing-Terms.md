@@ -23,7 +23,11 @@ $$
 
 Piecewise functions of this form are not in our Laplace table! To deal with these terms, we need to write the functions in terms of *step functions*:
 
-$$\large U(t-a) = \begin{cases} 0 & 0 \le t < a \\ 1 & a \le t \end{cases}$$
+$$\large U(t-a) = 
+\begin{cases} 
+0 & 0 \le t < a \\ 
+1 & a \le t 
+\end{cases}$$
 
 
 Introduce steps
