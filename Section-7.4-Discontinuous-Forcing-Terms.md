@@ -11,9 +11,7 @@ We can't deal with this using MUC, but we can do them with Laplace transforms. W
 
 # Step Functions
 
-
-
-We want to deal with forcing terms that are piecewise defined functions such as: 
+Traditionally, we write discontinuous functions in this way: 
 
 $$
 \large
