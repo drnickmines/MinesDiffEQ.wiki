@@ -58,16 +58,18 @@ $$
 
 # Laplace Transforms of Step Functions and Delta Functions
 
-This is fun and all, but why do we bother with step functions? We have step functions in our table of Laplace transforms! Specifically, line #5 and the alternate to line #5 (down at the bottom of the table) deal with the transforms of step functions:
+This is fun and all, but why do we bother with step functions? We have step functions in our table of Laplace transforms! Specifically, line #5 and the alternate to line #5 (down at the bottom of the table) deal with the transforms of step functions. Turns out, the alternate to #5 covers everything, so we don't need line #5:
 
 |Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
 |---|---|---|
-|5.|$\large U(t-a)y(t-a)$|$\large\displaystyle e^{-as}\mathcal{L}\lbrace y(t) \rbrace$|
 |Alternate 5.|$\large U(t-a)y(t)$|$\large\displaystyle e^{-as}\mathcal{L}\lbrace y(t+a) \rbrace$|
 
-This can be a bit tricky, so here are two examples to show the difference between #5 and the alternate #5:
+Essentiall, if there is a step function $\large U(t-a)$, we replace $\large t$ with $\large t+a$ in our function and take the Laplace transform of that result. This can be a bit tricky, so we'll look at a few examples. 
 
-$$\large \displaystyle \mathcal{L}\lbrace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
+$$\large \displaystyle \mathcal{L}\lbrace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2(t+3-3)) \rbrace=e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
+
+>[!TIP]
+>We think of the $\large U(t-3)$ as "becoming" an $\large e^{-3s}$. This isn't strictly how it works - it works through the integral that is the Laplace transform - but it's helpful to think of it this way.
 
 # Inverse Transforms
 
