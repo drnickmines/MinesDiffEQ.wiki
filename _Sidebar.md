@@ -57,6 +57,8 @@
 
 [Section 7.3 Solving DEs with Laplace Transforms](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.3-DEs-with-Laplace-Transforms)
 
+[Section 7.5 Solving DEs with Impulse Forcing Terms](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-7.5-Impulse-Forcing-Terms)
+
 [Laplace Transform Table](https://github.com/drnickmines/MinesDiffEQ/wiki/Laplace-Transform-Table)
 
 ### Applications
