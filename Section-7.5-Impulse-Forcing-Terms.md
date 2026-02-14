@@ -1,0 +1,27 @@
+The final piece of our Laplace transform puzzle is another type of forcing term. We'd like to model the action of giving an instantaneous jolt of energy into our system - an impulse force. In an RLC circuit, maybe this is just a zap of voltage. In a mass-spring system, it could be someone just hitting the mass:
+
+IMAGES
+
+We model impulse forces with something called a <ins>delta function</ins>. The delta function $\large \delta(t)$ is not actually a function! It's a tricky thing to define, and the precise definition requires graduate level mathematics. But we can think of it as a spike like this one:
+
+IMAGE
+
+A key fact of delta functions is that $\large \int_{-\infty}^{\infty} \delta (t-a)f(t)dt=f(a)$. Because we know what deltas do inside integrals, we can compute Laplace transforms of these things.
+
+# Transforms and Inverses
+
+The transform of a delta function is given in line #
+
+In DE problems, the transform of a delta function involves an exponential times another function $\large e^{-as}Y(s)$. That means we use line #5 for the inverse, just like we did for step functions in the previous section.
+
+# Differential Equations with Delta Functions
+
+Our actual DE problems are not very different than the problems in the previous section, but the Laplace transforms are a bit easier. Let's see an example with $\large y''$.
+
+>[!NOTE]
+>Before we see the solution, let's think about it a bit. We are hitting this system at $\large t=$, so we should see a response in the solution at that time. Even though the applied force is instantaneous, we expect the effect to last a while after the force is applied.
+
+VIDEO
+
+
+VIDEO
