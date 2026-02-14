@@ -28,7 +28,7 @@ The transform of a delta function is given in line #20:
 |20.|$\large \delta(t-a)$|$\large\displaystyle e^{-as}$|
 
 
-In DE problems, the transform of a delta function involves an exponential times another function $\large e^{-as}Y(s)$. That means we use line #5 for the inverse, just like we did for step functions in the previous section
+Our transforms in problems including delta functions will involve an exponential times another function $\large e^{-as}Y(s)$. That means we use line #5 for the inverse, just like we did for step functions in the previous section
 
 |Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
 |---|---|---|
