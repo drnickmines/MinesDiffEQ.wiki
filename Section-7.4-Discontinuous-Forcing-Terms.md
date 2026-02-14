@@ -58,7 +58,7 @@ $$
 
 # Laplace Transforms of Step Functions and Delta Functions
 
-This is fun and all, but why do we bother with step functions? We have step functions in our table of Laplace transforms! Specifically, line #5 and the alternate to line #5 (down at the bottom of the table) deal with the transforms of step functions. Turns out, the alternate to #5 covers everything, so we don't need line #5:
+This is fun and all, but why do we bother with step functions? We have step functions in our table of Laplace transforms! Specifically, we use the alternate to line #5 (down at the bottom of the table) to find transforms of step functions. 
 
 |Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
 |---|---|---|
@@ -78,15 +78,35 @@ $$ \large \displaystyle
 \end{align}
 $$
 
-
-
-
 >[!TIP]
 >We can think of the $\large U(t-3)$ as being transformed to an $\large e^{-3s}$. This isn't strictly how it works - it works through the integral that is the Laplace transform - but it's helpful to think of it this way.
 
 # Inverse Transforms
 
-# Delta Functions, Transforms, and Inverses
+The last step of solving a DE problem with Laplace transforms is the inverse. The Laplace transform of things involving step functions involve $\large e^{-as}$. We'll need to compute inverse Laplace transforms of things involving $\large e^{-as}$. We use line #5 in the table for the inverse transforms:
+
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|5.|$\large U(t-a)y(t-a)$|$\large\displaystyle e^{-as}Y(s)$|
+
+In the video, we compute the inverse Laplace transform of $\large \displaystyle Y(s)=\frac{e^{-2s}}{s^2+s-2}$:
+
+VIDEO
+
+>[!TIP]
+>For an inverse involving an $\large e^{-as}$, turn the $\large e^{-as}$ into a $\large U(t-a)$. Then, take the inverse of the remaining function as we normally would, but replace $\large t$ with $\large (t-a)$ at the end.
 
 # Differential Equations
+
+We now have the tools to solve DEs with step functions in the forcing terms. In the video, we solve $\large y''+4y=U(t-\pi)sin(t-\pi)$ with $\large y(0)=0$ and $\large y'(0)=0$.
+
+>Let's think about this problem before we jump in...there is no initial position or initial velocity. If this is a mass-spring problem, the mass will start at equilibrium and stay there. But there is a forcing term to make it move. That force "turns on" at time $\large t=\pi$, so we should expect to see something in our solution turn on at $\large t=\pi$.
+
+VIDEO
+
+# Section Outcomes
+
+I can:
+* Write a piecewise defined function in terms of step functions $\large U(t-a)$.
+* 
 
