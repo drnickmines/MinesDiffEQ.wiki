@@ -21,10 +21,19 @@ A key fact of delta functions is that $\large \int_{-\infty}^{\infty} \delta (t-
 
 # Transforms and Inverses
 
-The transform of a delta function is given in line #
+The transform of a delta function is given in line #20:
+
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|20.|$\large \delta(t-a)$|$\large\displaystyle e^{-as}$|
 
 
-In DE problems, the transform of a delta function involves an exponential times another function $\large e^{-as}Y(s)$. That means we use line #5 for the inverse, just like we did for step functions in the previous section.
+In DE problems, the transform of a delta function involves an exponential times another function $\large e^{-as}Y(s)$. That means we use line #5 for the inverse, just like we did for step functions in the previous section
+
+|Number|function $\large y(t)$|Laplace transform $\large Y(s)$|
+|---|---|---|
+|5.|$\large U(t-a)y(t-a)$|$\large\displaystyle e^{-as}Y(s)$|
+
 
 # Differential Equations with Delta Functions
 
