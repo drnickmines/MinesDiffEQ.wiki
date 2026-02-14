@@ -13,7 +13,7 @@ We model impulse forces with something called a <ins>delta function</ins>. The d
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/c4deb353-aa34-4263-acb7-a62dd9e0f005" alt="impulse" width="400">
+<img src="https://github.com/user-attachments/assets/2d864fa8-25e6-467d-bdad-cba4d3e1f00c" alt="impulse" width="400">
 
 </div>
 
