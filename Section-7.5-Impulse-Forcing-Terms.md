@@ -44,5 +44,8 @@ Our actual DE problems are not very different than the problems in the previous 
 
 VIDEO
 
+# Section Outcomes
 
-VIDEO
+I can:
+* Solve DEs with delta function forcing terms.
+* Interpret a delta function forcing term as an instantaneous jolt of energy into the system.
