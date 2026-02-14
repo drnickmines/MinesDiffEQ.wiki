@@ -11,13 +11,18 @@ The final piece of our Laplace transform puzzle is another type of forcing term.
 
 We model impulse forces with something called a <ins>delta function</ins>. The delta function $\large \delta(t)$ is not actually a function! It's a tricky thing to define, and the precise definition requires graduate level mathematics. But we can think of it as a spike like this one:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src=""https://github.com/user-attachments/assets/c4deb353-aa34-4263-acb7-a62dd9e0f005"" alt="impulse" width="400">
+
+</div>
 
 A key fact of delta functions is that $\large \int_{-\infty}^{\infty} \delta (t-a)f(t)dt=f(a)$. Because we know what deltas do inside integrals, we can compute Laplace transforms of these things.
 
 # Transforms and Inverses
 
 The transform of a delta function is given in line #
+
 
 In DE problems, the transform of a delta function involves an exponential times another function $\large e^{-as}Y(s)$. That means we use line #5 for the inverse, just like we did for step functions in the previous section.
 
