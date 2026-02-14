@@ -2,7 +2,7 @@ The final piece of our Laplace transform puzzle is another type of forcing term.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/7bb7d91e-249f-4370-b729-e9508650a473" alt="lightning" width="365">
+<img src="https://github.com/user-attachments/assets/7bb7d91e-249f-4370-b729-e9508650a473" alt="lightning" width="350">
 
 <img src="https://github.com/user-attachments/assets/d4cfc7c2-11bf-4475-86b6-d8a5cfb7d318" alt="speedBag" width="300">
 
