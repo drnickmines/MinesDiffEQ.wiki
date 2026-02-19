@@ -15,20 +15,48 @@ We typically use capital letters to denote matrices. The matrix $\large A$ in th
 
 This is a list of some basic matrix operations with examples:
 
-* Addition/subtraction: 
+* Addition/subtraction works by corresponding components: 
 
 $$\large \begin{bmatrix}
 2 & 3 \\
 4 & -1 \\
 \end{bmatrix} + 
 \begin{bmatrix}
-2 & 3 \\
-4 & -1 \\
+1 & 0 \\
+-2 & 6 \\
 \end{bmatrix} = 
 \begin{bmatrix} 
-2 & 3\\
-4 & -1 \\
+3 & 3\\
+2 & 5 \\
 \end{bmatrix}$$
+
+* Scalar multiplication also works by component:
+
+$$\large 3\begin{bmatrix}
+6 & -4 \\
+2 & 0 \\
+3 & 1 \\
+\end{bmatrix} = 
+\begin{bmatrix} 
+18 & -12\\
+6 & 0 \\
+9 & 3\\
+\end{bmatrix}$$
+
+* The <ins>transpose</ins> of a matrix, denoted $\large A^T$, is the matrix we get if we turn the rows of $\large A$ into columnns (or, equivalently, the columns into rows):
+
+$$\large 3\begin{bmatrix}
+6 & -4 \\
+2 & 0 \\
+3 & 1 \\
+\end{bmatrix} = 
+\begin{bmatrix} 
+18 & -12\\
+6 & 0 \\
+9 & 3\\
+\end{bmatrix}$$
+
+
 
 # Matrix Multiplication
 
