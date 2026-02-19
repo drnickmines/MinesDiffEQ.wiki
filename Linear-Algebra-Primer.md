@@ -71,12 +71,18 @@ $$
 * Vectors can be considered 1-dimensional matrices. So, 
 
 $$\large x = \begin{bmatrix}
-1 \\
-0 \\
-0 \\
-\end{bmatrix} \text{  is a  } 3\times 1 \text{  matrix  }
+3 \\
+-2 \\
+1\\
+\end{bmatrix} \text{, a column vector is a  } 3\times 1 \text{  matrix  }
 $$
 
+$$\large x = \begin{bmatrix}
+4 & 1 & -1 & 5\\
+\end{bmatrix} \text{, a row vector is a  } 1\times 4 \text{  matrix  }
+$$
+
+# Determinants
 
 # Matrix Multiplication
 
