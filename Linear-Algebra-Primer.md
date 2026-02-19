@@ -45,15 +45,14 @@ $$\large 3\begin{bmatrix}
 
 * The <ins>transpose</ins> of a matrix, denoted $\large A^T$, is the matrix we get if we turn the rows of $\large A$ into columnns (or, equivalently, the columns into rows):
 
-$$\large 3\begin{bmatrix}
+$$\large \begin{bmatrix}
 6 & -4 \\
 2 & 0 \\
 3 & 1 \\
-\end{bmatrix} = 
+\end{bmatrix}^T = 
 \begin{bmatrix} 
-18 & -12\\
-6 & 0 \\
-9 & 3\\
+6 & 2 & 3\\
+-4 & 0 & 1 \\
 \end{bmatrix}$$
 
 
