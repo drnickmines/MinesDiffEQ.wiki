@@ -20,14 +20,13 @@ This is a list of some basic matrix operations with examples:
 $$\large \begin{bmatrix}
 2 & 3 \\
 4 & -1 \\
-\end{bmatrix} 
-+ 
+\end{bmatrix} + 
 \begin{bmatrix}
 2 & 3 \\
 4 & -1 \\
-\end{bmatrix}
-= 
-\begin{bmatrix} 2 & 3\\
+\end{bmatrix} = 
+\begin{bmatrix} 
+2 & 3\\
 4 & -1 \\
 \end{bmatrix}$$
 
