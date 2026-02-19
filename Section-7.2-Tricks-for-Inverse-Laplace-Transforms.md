@@ -65,7 +65,14 @@ For #17, we'd need an $\large (s+2)$ in the numerator to go with the $\large (s+
 
 We need to force an $\large (s+2)$ into the numerator, and this video will show us how to do it:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/2pZpUcKgBxs">
+     <img 
+      src="https://img.youtube.com/vi/2pZpUcKgBxs/0.jpg" 
+      alt="Laplace Add Subtract" 
+      style="width:100%;">
+      </a>
+    </div>
 
 ## Trick #3: Partial Fractions
 
@@ -75,7 +82,14 @@ $$\large Y(s) = \frac{s}{(s-1)(s^2+3)}$$
 
 This really isn't close to fitting anything in the table. We need to split it up with a partial fraction decomposition. The video will show us how this is done:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/8oav9Zs7vVw">
+     <img 
+      src="https://img.youtube.com/vi/8oav9Zs7vVw/0.jpg" 
+      alt="Laplace Partial Fractions" 
+      style="width:100%;">
+      </a>
+    </div>
 
 
 ## Trick #4: Complete the square
@@ -86,8 +100,14 @@ $$\large Y(s) = \frac{3s+2}{s^2-4s+9}$$
 
 The denominator doesn't factor (if it did, this would be a partial fraction decomposition problem!). We will complete the square instead, as seen in the video:
 
-VIDEO
-
+<div align="center">
+      <a href="https://youtu.be/ZwpvGbWACEo">
+     <img 
+      src="https://img.youtube.com/vi/ZwpvGbWACEo/0.jpg" 
+      alt="Laplace Complete the Square" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Section Outcomes
 
