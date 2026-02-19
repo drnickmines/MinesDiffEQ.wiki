@@ -15,10 +15,21 @@ We typically use capital letters to denote matrices. The matrix $\large A$ in th
 
 This is a list of some basic matrix operations with examples:
 
-* Addition/subtraction: $\large \begin{bmatrix} 2 & 3 \\
-4 & -1 \end{bmatrix} + \begin{bmatrix} 2 & 3 \\
-4 & -1 \end{bmatrix} = \begin{bmatrix} 2 & 3 \\
-4 & -1 \end{bmatrix}$
+* Addition/subtraction: 
+
+$$\large \begin{bmatrix}
+2 & 3 \\
+4 & -1 \\
+\end{bmatrix} 
++ 
+\begin{bmatrix}
+2 & 3 \\
+4 & -1 \\
+\end{bmatrix}
+= 
+\begin{bmatrix} 2 & 3\\
+4 & -1 \\
+\end{bmatrix}$$
 
 # Matrix Multiplication
 
