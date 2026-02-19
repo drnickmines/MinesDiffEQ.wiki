@@ -55,6 +55,27 @@ $$\large \begin{bmatrix}
 -4 & 0 & 1 \\
 \end{bmatrix}$$
 
+* A <ins>square matrix</ins> is a matrix that has the same number of rows and columns (a $\large 2\times 2$, a $\large 3\times 3$, etc.)
+
+* The identity matrix $\large I$  is a *square* matrix with this form:
+
+$$\large I = \begin{bmatrix}
+1 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 1 \\
+\end{bmatrix}
+$$
+
+* A zero matrix can be any size and consists only of 0's.
+
+* Vectors can be considered 1-dimensional matrices. So, 
+
+$$\large x = \begin{bmatrix}
+1 \\
+0 \\
+0 \\
+\end{bmatrix} \text{  is a  } 3\times 1 \text{  matrix  }
+$$
 
 
 # Matrix Multiplication
