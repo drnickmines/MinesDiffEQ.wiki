@@ -139,8 +139,25 @@ Any time we see something like $\large A\vec{x}=\vec{b}$, we should recognize th
 
 # Eigenvalues and Eigenvectors
 
-Every *square* matrix has numbers called eigenvalues and vectors called eigenvectors associated with i
+For a *square* matrix $\large A$, we are interested in *nonzero* vectors $\large \vec{v}$ and corresponding scalars $\large \lambda$ such that
+
+$$A\vec{v}=\lambda \vec{v} \text{ or, rearranging } \left(A-\lambda I\right)\vec{v} = \vec{0}$$
+
+Such vectors are called <ins>eigenvectors</ins>, and the corresponding scalars are called <ins>eigenvalues</ins>. All our solution techniques for systems of DEs will depend on finding eigenvalues and eigenvectors for a matrix.  
+
+The eigenvector equation $\large \left(A-\lambda I\right)\vec{v} = \vec{0}$ has a nonzero solution $\large \vec{v}$ if and only if $\large \det(A-\lambda I)=0$. This leads to a two step process for solving the *eigenproblem* for $\large A$:
+
+1. Set $\large \det(A-\lambda I)=0$. This will be a polynomial, known as the *characteristic polynomial*, whose roots are the eigenvalues.
+2. For each eigenvalue, solve the system of equations $\large (A-\lambda I)\vec{v}=\vec{0}$ for the corresponding eigenvector.
+
+>[!NOTE]
+>In step 2, we always get a system of equations that is *underdetermined*, meaning the two equations are redundant. This means there are actually infinitely many eigenvectors, all constant nonzero multiples of each other. This is normal and should not be surprising. We try to choose an eigenvector that is simple (we choose integers if we can). 
+
+Let's see how this is done:
 
 VIDEO 1
 
+This video shows how to handle complex eigenvalues/vectors.
+
 VIDEO 2
+
