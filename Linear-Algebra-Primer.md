@@ -162,3 +162,11 @@ This video shows how to handle complex eigenvalues/vectors.
 
 VIDEO 2
 
+# Section Outcomes
+
+I can:
+* Use linear algebra terminology.
+* Perform basic matrix computations.
+* Multiply matrices together (or recognize when the matrix product does not exist).
+* Compute determinants for $\large 2\times 2$ matrices.
+* Find eigenvalues and eigenvectors for $\large 2 \times 2$  matrices.
