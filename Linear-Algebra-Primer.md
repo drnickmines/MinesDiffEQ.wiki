@@ -141,7 +141,7 @@ Any time we see something like $\large A\vec{x}=\vec{b}$, we should recognize th
 
 For a *square* matrix $\large A$, we are interested in *nonzero* vectors $\large \vec{v}$ and corresponding scalars $\large \lambda$ such that
 
-$$A\vec{v}=\lambda \vec{v} \text{ or, rearranging } \left(A-\lambda I\right)\vec{v} = \vec{0}$$
+$$\large A\vec{v}=\lambda \vec{v} \text{ or, rearranging, } \left(A-\lambda I\right)\vec{v} = \vec{0}$$
 
 Such vectors are called <ins>eigenvectors</ins>, and the corresponding scalars are called <ins>eigenvalues</ins>. All our solution techniques for systems of DEs will depend on finding eigenvalues and eigenvectors for a matrix.  
 
