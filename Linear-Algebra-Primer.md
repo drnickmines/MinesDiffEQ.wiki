@@ -82,14 +82,61 @@ $$\large x = \begin{bmatrix}
 \end{bmatrix} \text{, a row vector is a  } 1\times 4 \text{  matrix  }
 $$
 
+* The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
+
 # Determinants
+
+Every *square* matrix is associated with a number called a <ins>determinant</ins>. For larger matrices, computing a determinant can be difficult. But we will only need to compute determinants for $\large 2\times 2$ matrices, and that computation is straightforward:
+
+$$\large \det\begin{bmatrix}
+3 & 8 \\
+-1 & 6\\
+\end{bmatrix} = (3)(6)-(-1)(8)=26
+$$
+
+The determinant is the difference of the product of the diagonal elements times the off-diagonal elements of the matrix.
 
 # Matrix Multiplication
 
+The product of two matrices has a trickier definition than addition or subtraction. The product $\large C=AB$ is defined as follows:
+
+$$\large C_{i,j}=\text{ the dot product of the ith row of A with the jth column of B}$$
+
+Here's a video example of how this works:
+
 VIDEO
+
+Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. 
 
 # Linear Systems of Equations
 
+One reason matrix multiplication has such a funny definition is because it allows us to take a linear system like this:
+
+$$\large 
+\begin{align}
+3x-4y&=7\\
+-x+2y=4\\
+\end{align}
+$$
+
+and write it as a matrix vector equation like this:
+
+$$\large A\vec{x} = \vec{b} \text{ with } A=\begin{bmatrix}
+3 & -4 \\
+-1 & 2 \\
+\end{bmatrix}, \vec{x} = \begin{bmatrix}
+x \\
+y \\
+\end{bmatrix}, \text{ and } \vec{b}=\begin{bmatrix}
+7 \\
+4 \\
+\end{bmatrix}
+$$
+
+
+
 # Eigenvalues and Eigenvectors
 
+VIDEO 1
 
+VIDEO 2
