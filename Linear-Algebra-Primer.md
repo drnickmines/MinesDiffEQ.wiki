@@ -70,14 +70,14 @@ $$
 
 * Vectors can be considered 1-dimensional matrices. So, 
 
-$$\large x = \begin{bmatrix}
+$$\large \vec{x} = \begin{bmatrix}
 3 \\
 -2 \\
 1\\
 \end{bmatrix} \text{, a column vector is a  } 3\times 1 \text{  matrix  }
 $$
 
-$$\large x = \begin{bmatrix}
+$$\large \vec{y} = \begin{bmatrix}
 4 & 1 & -1 & 5\\
 \end{bmatrix} \text{, a row vector is a  } 1\times 4 \text{  matrix  }
 $$
@@ -115,7 +115,7 @@ One reason matrix multiplication has such a funny definition is because it allow
 $$\large 
 \begin{align}
 3x-4y&=7\\
--x+2y=4\\
+-x+2y&=4\\
 \end{align}
 $$
 
@@ -133,9 +133,13 @@ y \\
 \end{bmatrix}
 $$
 
+If we perform the matrix multiplication in $\large A\vec{x}=\vec{b}$, we see that the matrix vector equation really does represent the linear system of equations. The matrix $\large A$ is called the <ins>coefficient matrix</ins>.
 
+Any time we see something like $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of equations and unknowns. 
 
 # Eigenvalues and Eigenvectors
+
+Every *square* matrix has numbers called eigenvalues and vectors called eigenvectors associated with i
 
 VIDEO 1
 
