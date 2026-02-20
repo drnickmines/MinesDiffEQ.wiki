@@ -165,7 +165,7 @@ VIDEO 2
 # Section Outcomes
 
 I can:
-* Use linear algebra terminology.
+* Use linear algebra terminology and notation.
 * Perform basic matrix computations.
 * Multiply matrices together (or recognize when the matrix product does not exist).
 * Compute determinants for $\large 2\times 2$ matrices.
