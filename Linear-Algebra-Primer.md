@@ -143,7 +143,7 @@ For a *square* matrix $\large A$, we are interested in *nonzero* vectors $\large
 
 $$\large A\vec{v}=\lambda \vec{v} \text{ or, rearranging, } \left(A-\lambda I\right)\vec{v} = \vec{0}$$
 
-Such vectors are called <ins>eigenvectors</ins>, and the corresponding scalars are called <ins>eigenvalues</ins>. **All our solution techniques for systems of DEs will depend on finding eigenvalues and eigenvectors for a matrix.**  
+Such vectors are called <ins>eigenvectors</ins>, and the corresponding scalars are called <ins>eigenvalues</ins>. **All our solution techniques for systems of DEs will depend on finding eigenvalues and eigenvectors for a matrix.** 
 
 The eigenvector equation $\large \left(A-\lambda I\right)\vec{v} = \vec{0}$ has a nonzero solution $\large \vec{v}$ if and only if $\large \det(A-\lambda I)=0$. This leads to a two step process for solving the *eigenproblem* for $\large A$:
 
