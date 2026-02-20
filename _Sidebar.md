@@ -74,6 +74,8 @@
 # Systems of DEs
 ### Theory
 
+[Appendix B: Linear Algebra Primer](https://github.com/drnickmines/MinesDiffEQ/wiki/Linear-Algebra-Primer)
+
 ### Solutions
 
 ### Applications
