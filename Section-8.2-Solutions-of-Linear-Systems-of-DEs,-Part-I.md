@@ -29,6 +29,7 @@ $$
 In class, we will see that solutions to this system have the following form:
 
 >$$\large \vec{x}(t)=\vec{v}e^{\lambda t}$$
+
 >where $\large \lambda$ and $\large \vec{v}$ are the eigenvalues and corresponding eigenvectors of $\large A$. 
 
 
