@@ -35,7 +35,7 @@ There is another reason we care about systems of DEs. *Any higher order DE can b
 
 VIDEO
 
-#Linear vs Nonlinear
+# Linear vs Nonlinear
 
 We want to classify systems as linear or nonlinear. Here is an example of each type of system:
 
