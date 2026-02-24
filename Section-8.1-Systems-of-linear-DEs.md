@@ -93,7 +93,7 @@ $$
 
 <p>&nbsp;</p>
 
->This is
+This is
 
 $$
 \large
