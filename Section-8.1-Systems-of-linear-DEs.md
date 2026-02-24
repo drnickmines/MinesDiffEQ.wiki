@@ -91,11 +91,24 @@ $$
 <details>
 <summary>Click to see the answer</summary>
 
-This is
 
 ```
 x' = 3x + 2y
 y' = -x + y
 ```
+
+</details>
+
+<details>
+<summary>Click to see the answer</summary>
+
+
+$$
+\large
+\begin{aligned}
+x'(t) &= 3x(t) - 4y(t) \\
+y'(t) &= -x(t) + 2y(t)
+\end{aligned}
+$$
 
 </details>
