@@ -110,7 +110,7 @@ $$
 \begin{bmatrix}
 1 \\
 2 \\
-\end{bamtrix}
+\end{bmatrix}
 $$
 
 
