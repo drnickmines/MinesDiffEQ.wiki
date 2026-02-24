@@ -46,6 +46,12 @@ VIDEO
 
 We see that solutions in this case are either exponentially growing or decaying (or possibly constant in the case of $\large \lambda=0$).
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/02e942a2-47ed-4ec5-b353-c9a067eee157" alt="realDistinctSols" width="400">
+<img src="https://github.com/user-attachments/assets/a41d1081-301a-49b5-8b22-2352f4886ab0" alt="realDistinctSols2" width="400">
+</div>
+
 
 # Case: Real, Repeated Eigenvalues
 
@@ -63,6 +69,12 @@ VIDEO
 
 Solutions in this case are also exponentially growing or decaying.
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/333b179b-5887-4ef2-a90c-54a34ec2e37b" alt="realCase1" width="400">
+<img src="https://github.com/user-attachments/assets/98441677-1d11-4e8f-bdbd-86248fe1884e" alt="realCase2" width="400">
+<img src="https://github.com/user-attachments/assets/69e22892-81e0-479c-89b0-91c7972c0468" alt="realCase3" width="400">
+</div>
 
 # Case: Complex Eigenvalues
 
@@ -83,6 +95,12 @@ This is messy. It really just should be memorized, unfortunately. The video show
 VIDEO
 
 Solutions in this case are exponentially growing or decaying oscillations. 
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/02e942a2-47ed-4ec5-b353-c9a067eee157" alt="realDistinctSols" width="400">
+<img src="https://github.com/user-attachments/assets/a41d1081-301a-49b5-8b22-2352f4886ab0" alt="realDistinctSols2" width="400">
+</div>
 
 # Section Outcomes
 
