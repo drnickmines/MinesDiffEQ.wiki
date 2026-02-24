@@ -21,5 +21,16 @@ y'(t) &= 3x(t) + 4y(t)
 \end{aligned}
 $$
 
+# Solutions
+
+>[!NOTE]
+> First, note that $\large \vec{x}(t)=\vec{0}$ is always a solution of $\large \vec{x}'(t)=A\vec{x}(t)$. It is the only equilibrium solution of this system.
+
+In class, we will see that solutions to this system have the following form:
+
+>$$\large \vec{x}(t)=\vec{v}e^{\lambda t}$$
+>where $\large \lambda$ and $\large \vec{v}$ are the eigenvalues and corresponding eigenvectors of $\large A$. 
+
+
 
 
