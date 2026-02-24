@@ -66,7 +66,7 @@ Solutions in this case are also exponentially growing or decaying.
 
 # Case: Complex Eigenvalues
 
-Now, suppose the eigenvalues are complex conjudgates $\large \alpha \pm \beta i$ with complex conjugate eigenvectors $\large \vec{a}\pm \vac{b}i$. The two linearly independent solutions should be $\large \vec{x_1}(t) = (\vec{a}+\vec{b}i)e^((\alpha+\beta i)t)$ and $\large \vec{x_1}(t) = (\vec{a}-\vec{b}i)e^((\alpha-\beta i)t)$.
+Now, suppose the eigenvalues are complex conjudgates $\large \alpha \pm \beta i$ with complex conjugate eigenvectors $\large \vec{a}\pm \vec{b}i$. The two linearly independent solutions should be $\large \vec{x_1}(t) = (\vec{a}+\vec{b}i)e^{(\alpha+\beta i)t}$ and $\large \vec{x_1}(t) = (\vec{a}-\vec{b}i)e^{(\alpha-\beta i)t}$.
 
 These are fine, but we want real solutions! We can get real solutions using Euler's formula and the principle of superposition (much how we did it in Chapter 4), and the general solution is:
 
