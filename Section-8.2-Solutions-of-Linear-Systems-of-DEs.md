@@ -40,11 +40,11 @@ VIDEO
 
 # Case: Real, Repeated Eigenvalues
 
-#VIDEO
+VIDEO
 
 # Case: Complex Eigenvalues
 
-#VIDEO
+VIDEO
 
 # Section Outcomes
 
