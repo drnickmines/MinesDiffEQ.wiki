@@ -89,19 +89,15 @@ $$
 $$
 
 <details>
-  <summary>Click to see the answer</summary>
-
-<p>&nbsp;</p>
+<summary>Click to see the answer</summary>
 
 This is
 
-$$
-\large
+\[
 \begin{aligned}
-x' &= 3x +2y \\
+x' &= 3x + 2y \\
 y' &= -x + y
 \end{aligned}
-$$
+\]
 
-<p>&nbsp;</p>
 </details>
