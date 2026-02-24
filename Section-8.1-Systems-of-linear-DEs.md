@@ -76,9 +76,7 @@ y(t) \\
 \end{bmatrix}
 $$
 
-We need to be comfortable going between the two ways of representing a system. 
-
-As a quick check, what system is represented by this equation?
+We need to be comfortable going between the two ways of representing a system. As a quick check, what system is represented by this equation?
 
 $$
 \large \vec{x}'=
@@ -114,5 +112,12 @@ $$
 $$
 
 
-# Solutions to Systems
+# Solutions to IVPs
+
+For a function $\large \vec{x}(t)=\begin{bmatrix} x(t) \\ y(t) \end{bmatrix}$ to be a solution to a system IVP, we need two things:
+
+1. $\large \vec{x}(t)$ must satisfy the system of DEs.
+2. $\large \vec{x}(t)$ must satisfy the ICs.
+
+In the following video, we will see how we can show that 
 
