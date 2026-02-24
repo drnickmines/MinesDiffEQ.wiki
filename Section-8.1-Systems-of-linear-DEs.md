@@ -35,6 +35,8 @@ There is another reason we care about systems of DEs. *Any higher order DE can b
 
 VIDEO
 
+Because of this, you will notice definite similarities between the types of solutions we encounter for systems in Chapter 8 and those we saw for second order equations in Chapter 4.
+
 # Linear vs Nonlinear
 
 We want to classify systems as linear or nonlinear. Here is an example of each type of system:
