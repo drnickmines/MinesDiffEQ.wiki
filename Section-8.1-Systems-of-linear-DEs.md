@@ -132,8 +132,12 @@ In the following video, we will see how we can show that
 $$
 \large \vec{x}=
 \begin{bmatrix}
-3 \\
--1 \\
+e^{3t} \\
+2e^{3t} \\
+\end{bmatrix}+
+\begin{bmatrix}
+e^{-t} \\
+-2e^{-t} \\
 \end{bmatrix}
 $$
 
@@ -142,12 +146,12 @@ is a solution of the IVP:
 $$
 \large \vec{x}'=
 \begin{bmatrix}
-3 & 2\\
--1 & 1 \\
+1 & 1\\
+4 & 1 \\
 \end{bmatrix} \vec{x} \hspace{.2in}\text{   with   }\hspace{.2in} \vec{x}(0)=
 \begin{bmatrix}
-1 \\
 2 \\
+0 \\
 \end{bmatrix}
 $$
 
