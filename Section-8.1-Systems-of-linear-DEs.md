@@ -121,6 +121,9 @@ $$
 \end{bmatrix}
 $$
 
+>[!WARNING]
+>This kind of linear algebra representation of a system is possible only for linear systems. We cannot use *linear* algebra to represent *nonlinear* systems.
+
 
 # Solutions to IVPs
 
