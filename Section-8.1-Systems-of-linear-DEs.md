@@ -93,11 +93,9 @@ $$
 
 This is
 
-\[
-\begin{aligned}
-x' &= 3x + 2y \\
-y' &= -x + y
-\end{aligned}
-\]
+```
+x' = 3x + 2y
+y' = -x + y
+```
 
 </details>
