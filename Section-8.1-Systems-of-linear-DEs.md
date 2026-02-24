@@ -70,7 +70,7 @@ This is an *autonomous*, *linear*, *constant coefficient*, *homogeneous* system 
 $$\large \vec{x}'(t)=A\vec{x}(t) \hspace{.2in} \text{    with    } \hspace{.2in} A=\begin{bmatrix}
 3 & -4 \\
 -1 & 2 \\
-\end{bmatrix} \text{  and  } \vec{x}(t) = \begin{bmatrix}
+\end{bmatrix} \hspace{.2in}\text{  and  }\hspace{.2in} \vec{x}(t) = \begin{bmatrix}
 x(t) \\
 y(t) \\
 \end{bmatrix}
@@ -106,7 +106,7 @@ $$
 \begin{bmatrix}
 3 & 2\\
 -1 & 1 \\
-\end{bmatrix} \vec{x} \text{   with   } \vec{x}(0)=
+\end{bmatrix} \vec{x} \hspace{.2in}\text{   with   }\hspace{.2in} \vec{x}(0)=
 \begin{bmatrix}
 1 \\
 2 \\
