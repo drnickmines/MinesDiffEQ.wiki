@@ -114,10 +114,53 @@ $$
 
 # Solutions to IVPs
 
-For a function $\large \vec{x}(t)=\begin{bmatrix} x(t) \\ y(t) \end{bmatrix}$ to be a solution to a system IVP, we need two things:
+For a function $\large \vec{x}(t)$ to be a solution to a system IVP, we need two things:
 
 1. $\large \vec{x}(t)$ must satisfy the system of DEs.
 2. $\large \vec{x}(t)$ must satisfy the ICs.
 
 In the following video, we will see how we can show that 
 
+$$
+\large \vec{x}=
+\begin{bmatrix}
+3 \\
+-1 \\
+\end{bmatrix}
+$$
+
+is a solution of the IVP:
+
+$$
+\large \vec{x}'=
+\begin{bmatrix}
+3 & 2\\
+-1 & 1 \\
+\end{bmatrix} \vec{x} \hspace{.2in}\text{   with   }\hspace{.2in} \vec{x}(0)=
+\begin{bmatrix}
+1 \\
+2 \\
+\end{bmatrix}
+$$
+
+VIDEO
+
+# General Solution
+
+For a system of two DEs, our general solution will look like:
+
+$$\large \vec{y}(t)=c_1\vec{y_1}(t)+c_2\vec{y_2}(t)$$
+
+where $\large \vec{y_1}(t)$ and $\large \vec{y_2}(t)$ are two *linearly independent* solutions to the system of differential equations.
+
+We once again use the Wronskian to show that two solutions are linearly independent:
+
+$$\large W(\vec{y_1},\vec{y_2})=
+\begin{bmatrix} 
+\vec{y_1} & \vec{y_2}
+\end{bmatrix}
+$$
+
+If $\large W(\vec{y_1},\vec{y_2})\ne 0$, the two solutions are linearly independent. The following video shows an example of how we can use this to establish linear independence:
+
+VIDEO
