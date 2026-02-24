@@ -67,7 +67,7 @@ $$
 
 This is an *autonomous*, *linear*, *constant coefficient*, *homogeneous* system of 2 DEs. We will only study systems of this type in Chapter 8. Based on our knowledge of matrix multiplication, we can write this system as:
 
-$$\large \vec{x}'(t)=A\vec{x}(t) \text{  with  } A=\begin{bmatrix}
+$$\large \vec{x}'(t)=A\vec{x}(t) \text{    with    } A=\begin{bmatrix}
 3 & -4 \\
 -1 & 2 \\
 \end{bmatrix} \text{  and  } \vec{x}(t) = \begin{bmatrix}
