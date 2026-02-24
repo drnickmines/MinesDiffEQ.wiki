@@ -156,11 +156,19 @@ where $\large \vec{y_1}(t)$ and $\large \vec{y_2}(t)$ are two *linearly independ
 We once again use the Wronskian to show that two solutions are linearly independent:
 
 $$\large W(\vec{y_1},\vec{y_2})=
-\begin{bmatrix} 
+\begin{vmatrix} 
 \vec{y_1} & \vec{y_2}
-\end{bmatrix}
+\end{vmatrix}
 $$
 
-If $\large W(\vec{y_1},\vec{y_2})\ne 0$, the two solutions are linearly independent. The following video shows an example of how we can use this to establish linear independence:
+Here, each solution goes in a column of the matrix. If $\large W(\vec{y_1},\vec{y_2})\ne 0$, the two solutions are linearly independent. The following video shows an example of how we can use this to establish linear independence:
 
 VIDEO
+
+# Section Outcomes
+
+I can:
+
+* Represent a linear system of DEs in matrix-vector form or in scalar form.
+* Verify that a given vector is a solution to a system of DEs.
+* Use the Wronskian to verify that two solutions are linearly independent.
