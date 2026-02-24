@@ -99,16 +99,20 @@ y' = -x + y
 
 </details>
 
-<details>
-<summary>Click to see the answer</summary>
-
+For an IVP, we need initial conditions for both dependent variables. Our notation will be:
 
 $$
-\large
-\begin{aligned}
-x'(t) &= 3x(t) - 4y(t) \\
-y'(t) &= -x(t) + 2y(t)
-\end{aligned}
+\large \vec{x}'=
+\begin{bmatrix}
+3 & 2\\
+-1 & 1 \\
+\end{bmatrix} \vec{x} \text{   with   } \vec{x}(0)=
+\begin{bmatrix}
+1 \\
+2 \\
+\end{bamtrix}
 $$
 
-</details>
+
+# Solutions to Systems
+
