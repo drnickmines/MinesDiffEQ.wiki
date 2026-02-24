@@ -80,6 +80,8 @@
 
 ### Solutions
 
+[Section 8.2 Solutions of Linear Systems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.2-Solutions-of-Linear-Systems-of-DEs)
+
 ### Applications
 
 # Review Material
