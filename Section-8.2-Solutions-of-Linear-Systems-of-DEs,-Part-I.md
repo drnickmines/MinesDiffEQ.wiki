@@ -28,10 +28,28 @@ $$
 
 In class, we will see that solutions to this system have the following form:
 
->$$\large \vec{x}(t)=\vec{v}e^{\lambda t}$$
+$$\large \vec{x}(t)=\vec{v}e^{\lambda t}$$
 
->where $\large \lambda$ and $\large \vec{v}$ are the eigenvalues and corresponding eigenvectors of $\large A$. 
+where $\large \lambda$ and $\large \vec{v}$ are the eigenvalues and corresponding eigenvectors of $\large A$. 
 
+For systems of 2 equations, the eigenvalues are roots of a second degree characteristic polynomial. There are three possibilities for the eigenvlaues, leading to three cases for solutions. 
+
+# Case: Real, Distinct Eigenvalues
+
+VIDEO
+
+# Case: Real, Repeated Eigenvalues
+
+#VIDEO
+
+# Case: Complex Eigenvalues
+
+#VIDEO
+
+# Section Outcomes
+
+I can:
+* Solve linear systems of two DEs.
 
 
 
