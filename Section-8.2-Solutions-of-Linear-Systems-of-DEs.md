@@ -72,9 +72,8 @@ Solutions in this case are also exponentially growing or decaying.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/333b179b-5887-4ef2-a90c-54a34ec2e37b" alt="realCase1" width="400">
-<img src="https://github.com/user-attachments/assets/98441677-1d11-4e8f-bdbd-86248fe1884e" alt="realCase2" width="400">
-<img src="https://github.com/user-attachments/assets/69e22892-81e0-479c-89b0-91c7972c0468" alt="realCase3" width="400">
+<img src="https://github.com/user-attachments/assets/96a5be39-7ca7-489d-8428-262c73fdcb39" alt="repeatCase1" width="250">
+<img src="https://github.com/user-attachments/assets/4e7efc6b-9760-4b83-b246-26f0097bba26" alt="repeatCase2" width="250">
 </div>
 
 # Case: Complex Eigenvalues
@@ -95,12 +94,13 @@ This is messy. It really just should be memorized, unfortunately. The video show
 
 VIDEO
 
-Solutions in this case are exponentially growing or decaying oscillations. 
+Solutions in this case are exponentially growing or decaying oscillations (or steady oscillations if $\large \alpha=0$). 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/02e942a2-47ed-4ec5-b353-c9a067eee157" alt="realDistinctSols" width="400">
-<img src="https://github.com/user-attachments/assets/a41d1081-301a-49b5-8b22-2352f4886ab0" alt="realDistinctSols2" width="400">
+<img src="https://github.com/user-attachments/assets/c4d7b445-d7f3-4378-9b9d-af71095bc8e6" alt="complexCase1" width="250">
+<img src="https://github.com/user-attachments/assets/045fea63-7678-4c49-adfc-3bb817d79315" alt="complexCase2" width="250">
+<img src="https://github.com/user-attachments/assets/971f0649-4ec0-45a1-b601-9ce01cffcbe6" alt="complexCase3" width="250">
 </div>
 
 # Section Outcomes
