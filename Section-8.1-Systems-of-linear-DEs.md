@@ -132,12 +132,8 @@ In the following video, we will see how we can show that
 $$
 \large \vec{x}=
 \begin{bmatrix}
-e^{3t} \\
-2e^{3t} \\
-\end{bmatrix}+
-\begin{bmatrix}
-e^{-t} \\
--2e^{-t} \\
+e^{3t} + e^{-t}\\
+2e^{3t} - 2e^{-t}\\
 \end{bmatrix}
 $$
 
