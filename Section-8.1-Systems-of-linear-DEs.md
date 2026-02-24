@@ -29,6 +29,14 @@ dependnent variables! They all interact with each other through gravity.
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Solar_System_graphic_by_NASA_(wide).png</sub></sub>
 </div>
 
+# Another Type of System
+
+There is another reason we care about systems of DEs. *Any higher order DE can be written as a system of DEs.* The video shows how we can turn a mass-spring 2nd order differential equation $\large y''+2y'+3y=\cos(t)$ into a system of two first order differential equations:
+
+VIDEO
+
+#Linear vs Nonlinear
+
 We want to classify systems as linear or nonlinear. Here is an example of each type of system:
 
 * A linear system:
@@ -169,6 +177,7 @@ VIDEO
 
 I can:
 
+* Convert a higher order DE into a system of DEs.
 * Represent a linear system of DEs in matrix-vector form or in scalar form.
 * Verify that a given vector is a solution to a system of DEs.
 * Use the Wronskian to verify that two solutions are linearly independent.
