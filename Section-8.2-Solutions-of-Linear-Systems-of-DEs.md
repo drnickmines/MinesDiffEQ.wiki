@@ -38,7 +38,7 @@ For systems of 2 equations, the eigenvalues are roots of a second degree charact
 
 This is the most straightforward of the three cases. If we have two distinct, real eigenvalues, the general solution is:
 
-$$\large \vec{x}(t)=c_1\vec{v_1}e^{\lambda_1 t}+c_2\vec{v_2}e^{\lambda_2 t}
+$$\large \vec{x}(t)=c_1\vec{v_1}e^{\lambda_1 t}+c_2\vec{v_2}e^{\lambda_2 t}$$
 
 The following video shows an example of this case:
 
