@@ -73,7 +73,7 @@ These are fine, but we want real solutions! We can get real solutions using Eule
 $$
 \large
 \begin{align}
-\vec{x}(t) & c_1e^{\alpha t}\left(\vec{a}\cos(\beta t)-\vec{b}\sin(\beta t)\right)\\
+\vec{x}(t) &= c_1e^{\alpha t}\left(\vec{a}\cos(\beta t)-\vec{b}\sin(\beta t)\right)\\
 & + c_2e^{\alpha t}\left(\vec{a}\sin(\beta t)+\vec{b}\cos(\beta t)\right)\\
 \end{align}
 $$
