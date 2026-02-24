@@ -67,11 +67,41 @@ $$
 
 This is an *autonomous*, *linear*, *constant coefficient*, *homogeneous* system of 2 DEs. We will only study systems of this type in Chapter 8. Based on our knowledge of matrix multiplication, we can write this system as:
 
-$$\large \vec{x}'(t)=A\vec{x}(t) \text{ with } A=\begin{bmatrix}
+$$\large \vec{x}'(t)=A\vec{x}(t) \text{  with  } A=\begin{bmatrix}
 3 & -4 \\
 -1 & 2 \\
-\end{bmatrix} and \vec{x}(t) = \begin{bmatrix}
+\end{bmatrix} \text{  and  } \vec{x}(t) = \begin{bmatrix}
 x(t) \\
 y(t) \\
 \end{bmatrix}
 $$
+
+We need to be comfortable going between the two ways of representing a system. 
+
+As a quick check, what system is represented by this equation?
+
+$$
+\large \vec{x}'=
+\begin{bmatrix}
+3 & 2\\
+-1 & 1 \\
+\end{bmatrix} \vec{x}
+$$
+
+<details>
+  <summary>Click to see the answer</summary>
+
+<p>&nbsp;</p>
+
+>This is
+
+$$
+\large
+\begin{aligned}
+x' &= 3x +2y \\
+y' &= -x + y
+\end{aligned}
+$$
+
+<p>&nbsp;</p>
+</details>
