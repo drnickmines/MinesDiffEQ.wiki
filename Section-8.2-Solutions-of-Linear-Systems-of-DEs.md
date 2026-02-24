@@ -48,9 +48,9 @@ We see that solutions in this case are either exponentially growing or decaying 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/333b179b-5887-4ef2-a90c-54a34ec2e37b" alt="realCase1" width="400">
-<img src="https://github.com/user-attachments/assets/98441677-1d11-4e8f-bdbd-86248fe1884e" alt="realCase2" width="400">
-<img src="https://github.com/user-attachments/assets/69e22892-81e0-479c-89b0-91c7972c0468" alt="realCase3" width="400">
+<img src="https://github.com/user-attachments/assets/333b179b-5887-4ef2-a90c-54a34ec2e37b" alt="realCase1" width="250">
+<img src="https://github.com/user-attachments/assets/98441677-1d11-4e8f-bdbd-86248fe1884e" alt="realCase2" width="250">
+<img src="https://github.com/user-attachments/assets/69e22892-81e0-479c-89b0-91c7972c0468" alt="realCase3" width="250">
 </div>
 
 
