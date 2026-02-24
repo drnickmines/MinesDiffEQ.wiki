@@ -76,6 +76,8 @@
 
 [Appendix B: Linear Algebra Primer](https://github.com/drnickmines/MinesDiffEQ/wiki/Linear-Algebra-Primer)
 
+[Section 8.1 Linear Sytems of DEs](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.1-Systems-of-linear-DEs)
+
 ### Solutions
 
 ### Applications
