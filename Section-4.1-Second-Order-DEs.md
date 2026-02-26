@@ -66,6 +66,9 @@ If the Wronskian of $\large f(x)$ and $\large g(x)$ is not zero for any value of
       </a>
     </div>
 
+>[!WARNING]
+>There is an arithmetic error in the video above...sorry about that.
+
 # Section Outcomes
 
 I can:
