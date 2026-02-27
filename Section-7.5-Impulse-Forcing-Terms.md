@@ -37,7 +37,7 @@ Our transforms in problems including delta functions will involve an exponential
 
 # Differential Equations with Delta Functions
 
-Our actual DE problems are not very different than the problems in the previous section, but the Laplace transforms are a bit easier. Let's see an example with $\large y''$.
+Our actual DE problems are not very different than the problems in the previous section, but the Laplace transforms are a bit easier. Let's see an example with $\large y''+5y=\delta(t-4\pi)$ with $\large y(0)=1/2$ and $\large y'(0)=0$.
 
 >[!NOTE]
 >Before we see the solution, let's think about it a bit. We are hitting this system at $\large t=$, so we should see a response in the solution at that time. Even though the applied force is instantaneous, we expect the effect to last a while after the force is applied.
