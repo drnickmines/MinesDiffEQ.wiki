@@ -6,7 +6,7 @@ $$\large my''(t) + k y(t) = F_0\cos(\gamma t)$$
 
 which we write as
 
-$$\large y''(t) + \omega^2 y(t) = F_0\cos(\gamma t) \text{  with  }\omega = \sqrt{\frac{k}{m}}$$
+$$\large y''(t) + \omega^2 y(t) = F_0\cos(\gamma t)\hspace{.2in}\text{  with  }\hspace{.2in}\omega = \sqrt{\frac{k}{m}}$$
 
 Remember, $\large \omega$ is the *natural frequency* of motion for the system, and $\large \gamma$ is the *forcing frequency* with which we are driving the system. 
 
