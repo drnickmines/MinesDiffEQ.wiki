@@ -70,6 +70,9 @@ This solution is sometimes called *simple harmonic motion*. It is just pure osci
 
 </div>
 
+>[!NOTE]
+>In HW word problems, if the damping is not explicitly mentioned, we will assume we are in this ideal case. 
+
 # Damped Cases
 
 When we add damping, our solution (according to Section 4.3) will depend on the roots of the characteristic polynomial:
