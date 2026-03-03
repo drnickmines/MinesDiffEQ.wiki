@@ -133,4 +133,5 @@ I can:
 * Correctly identify, from plots or descriptions of motion, mass spring systems as simple harmonic motion, over/critically damped, or underdamped.
 * Describe the motion of a mass spring system.
 * Anticpate changes in motion caused by changes in the constants $\large m$, $\large \beta$, and $\large k$, i.e. "What would happen if this mass were replaced by a larger mass?".
-* Compute the natural frequency of motion for a mass spring system. 
+* Compute the natural frequency of motion for an undamped mass spring system. 
+* Solve an undamped mass spring system, and write it in the form of a single sine function.
