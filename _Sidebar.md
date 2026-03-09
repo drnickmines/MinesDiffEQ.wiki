@@ -82,6 +82,8 @@
 
 [Section 8.2 Solutions of Linear Systems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.2-Solutions-of-Linear-Systems-of-DEs)
 
+[Section 8.2 Part II: Complex Eigenvalues](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.2,-Complex-Eigenvalues)
+
 ### Applications
 
 # Review Material
