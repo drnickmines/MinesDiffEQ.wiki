@@ -14,42 +14,6 @@ $$
 \end{align}
 $$
 
-<div style="background:#f6f8fa; padding:12px 18px; border-radius:6px; display:inline-block;">
-
-$$
-\large
-\begin{align}
-\vec{x}(t) &= c_1e^{\alpha t}\left(\vec{a}\cos(\beta t)-\vec{b}\sin(\beta t)\right)\\
-& + c_2e^{\alpha t}\left(\vec{a}\sin(\beta t)+\vec{b}\cos(\beta t)\right)
-\end{align}
-$$
-
-</div>
-
-<div style="background:#eef6ff; border-left:4px solid #2f81f7; padding:16px; border-radius:6px;">
-
-$$
-\large
-\begin{align}
-\vec{x}(t) &= c_1e^{\alpha t}\left(\vec{a}\cos(\beta t)-\vec{b}\sin(\beta t)\right)\\
-& + c_2e^{\alpha t}\left(\vec{a}\sin(\beta t)+\vec{b}\cos(\beta t)\right)
-\end{align}
-$$
-
-</div>
-
-<div style="background-color:#f6f8fa; padding:16px; border-radius:6px;">
-
-$$
-\large
-\begin{align}
-\vec{x}(t) &= c_1e^{\alpha t}\left(\vec{a}\cos(\beta t)-\vec{b}\sin(\beta t)\right)\\
-& + c_2e^{\alpha t}\left(\vec{a}\sin(\beta t)+\vec{b}\cos(\beta t)\right)
-\end{align}
-$$
-
-</div>
-
 This is messy. It really just should be memorized, unfortunately. The video shows an example:
 
 VIDEO
