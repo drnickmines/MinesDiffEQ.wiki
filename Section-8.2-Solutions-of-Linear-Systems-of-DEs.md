@@ -76,7 +76,8 @@ Solutions in this case are also exponentially growing or decaying.
 <img src="https://github.com/user-attachments/assets/4e7efc6b-9760-4b83-b246-26f0097bba26" alt="repeatCase2" width="250">
 </div>
 
-In our next reading, we will look at the case of complex eigenvalues.
+>[!NOTE]
+>In our next reading, we will look at the case of complex eigenvalues.
 
 # Section Outcomes
 
