@@ -64,6 +64,12 @@ Here, the vector $\large \vec{\eta}$ is called a <ins>generalized eigenvector</i
 
 $$\large \left(A-\lambda I\right)\vec{\eta}=\vec{v}$$
 
+>[!WARNING]
+> With eigenvectors, we know that any nonzero multiple of the eigenvector is also an eigenvector. For *generalized eigenvectors* there are still infinitely many, but they are not multiples of each other. 
+
+>[!TIP]
+> For a generalized eigenvector, unlike the actual eigenvector, we can choose either $\large \eta_1$ or $\large \eta_2$ to be zero, and we will get a nonzero value for the other value.
+
 The video shows an example of how to compute these solutions:
 
 VIDEO
