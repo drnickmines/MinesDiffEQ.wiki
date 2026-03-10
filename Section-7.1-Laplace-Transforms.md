@@ -59,6 +59,9 @@ Now, imagine doing the example above for a bunch of different functions and stor
 
 This table will be used in nearly every problem we see in Chapter 7 (it is linked here [Laplace Transform Table](https://github.com/drnickmines/MinesDiffEQ/wiki/Laplace-Transform-Table)). Look at line #12 in the table; that is the Laplace transform we computed above!
 
+>[!NOTE]
+>The table will be provided on Test 2 and on the Final Exam. 
+
 # Laplace Transform of Derivatives
 
 In order for this new, strange thing to be useful with differential equations, we need to be able to find the Laplace transform of a derivative. These are in lines #1 and #2 in the table, and we will derive those results in this video:
