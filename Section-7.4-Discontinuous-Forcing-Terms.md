@@ -66,7 +66,12 @@ This is fun and all, but why do we bother with step functions? We have step func
 
 Essentially, if there is a step function $\large U(t-a)$, we replace $\large t$ with $\large t+a$ in our function $\large y(t)$ and take the Laplace transform of that result. This can be a bit tricky, so we'll look at a few examples. 
 
-$$\large \displaystyle \mathcal{L}\lbrace U(t-3)\sin(2(t-3))\rbrace = e^{-3s}\mathcal{L}\lbrace \sin(2(t+3-3)) \rbrace=e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace =e^{-3s}\frac{2}{s^2+4}$$
+$$\large \displaystyle
+\begin{align} \mathcal{L}\lbrace U(t-3)\sin(2(t-3))\rbrace &= e^{-3s}\mathcal{L}\lbrace \sin(2(t+3-3)) \rbrace \hspace{.2in}\text{ (U becomes an exponential, replace the t with t+3)}\\
+&=e^{-3s}\mathcal{L}\lbrace \sin(2t) \rbrace \hspace{.2in}\text{ (t+3-3 is just t)}\\
+&=e^{-3s}\frac{2}{s^2+4} \hspace{.2in}\text{ (just get the transform of sin(2t) from the table)}
+\end{align}
+$$
 
 >[!TIP]
 >We can think of the $\large U(t-3)$ as being transformed to an $\large e^{-3s}$. This isn't strictly how it works - it works through the integral that is the Laplace transform - but it's helpful to think of it this way.
