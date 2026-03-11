@@ -42,7 +42,14 @@ Our actual DE problems are not very different than the problems in the previous 
 >[!NOTE]
 >Before we see the solution, let's think about it a bit. We are hitting this system at $\large t=$, so we should see a response in the solution at that time. Even though the applied force is instantaneous, we expect the effect to last a while after the force is applied.
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/EE-0L9p_UGE">
+     <img 
+      src="https://img.youtube.com/vi/EE-0L9p_UGE/0.jpg" 
+      alt="IVP with Step Function" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Here's a plot of the solution. We can see the effect of the instantaneous kick of energy at time $\large t=4\pi$ (notice the slight increase in amplitude at that time):
 
