@@ -101,7 +101,14 @@ The last step of solving a DE problem with Laplace transforms is the inverse. Th
 
 In the video, we compute the inverse Laplace transform of $\large \displaystyle Y(s)=\frac{e^{-2s}}{s^2+s-2}$:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/2WBl-RP7H_c">
+     <img 
+      src="https://img.youtube.com/vi/2WBl-RP7H_c/0.jpg" 
+      alt="Inverse with Step Function" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!TIP]
 >For an inverse involving an $\large e^{-as}$, turn the $\large e^{-as}$ into a $\large U(t-a)$. Then, take the inverse of the remaining function as we normally would, but replace $\large t$ with $\large (t-a)$ at the end.
