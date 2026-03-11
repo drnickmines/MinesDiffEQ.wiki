@@ -44,6 +44,21 @@ Our actual DE problems are not very different than the problems in the previous 
 
 VIDEO
 
+Here's a plot of the solution. We can see the effect of the instantaneous kick of energy at time $\large t=4\pi$:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/27d73780-5d5d-4577-83fb-e71f174d4832" alt="deltaSol" width="400">
+</div>
+
+Here are two more. On the left, an overdamped system that we hit with a delta force. On the right, an underdamped system, initially at rest, that gets a delta kick:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/55d9a75b-9aab-4c71-90bb-81c637871dc0" alt="deltaSol2" width="400">
+<img src="https://github.com/user-attachments/assets/daf5bf81-81eb-415c-9923-75af86cf9a01" alt="deltaSol3" width="400">
+</div>
+
 # Section Outcomes
 
 I can:
