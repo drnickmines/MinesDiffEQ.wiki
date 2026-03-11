@@ -64,3 +64,4 @@ Here are two more. On the left, an overdamped system that we hit with a delta fo
 I can:
 * Solve DEs with delta function forcing terms.
 * Interpret a delta function forcing term as an instantaneous jolt of energy into the system.
+* Recognize plots of solutions to problems with delta function forcing terms.
