@@ -58,7 +58,7 @@ Here's a plot of the solution. We can see the effect of the instantaneous kick o
 <img src="https://github.com/user-attachments/assets/27d73780-5d5d-4577-83fb-e71f174d4832" alt="deltaSol" width="400">
 </div>
 
-Here are two more. On the left, an overdamped system that we hit with a delta force. On the right, an underdamped system, initially at rest, that gets a delta kick:
+Here are two more. On the left, an overdamped system that we hit with a delta force at $\large t=5$. On the right, an underdamped system, initially at rest, that gets a delta kick at $\large t=10$:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
