@@ -9,7 +9,7 @@ We now have the tools to solve DEs with step functions in the forcing terms. In 
 
 VIDEO
 
-Here's a plot of the solution. We can see no motion until the forcing turns on at time $\large t=\pi$:
+Here's a plot of the solution. We see that there is no motion until the forcing turns on at time $\large t=\pi$, at which point the forcing causes the solution to be a sum of the natural oscillations and the forced oscillations:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
