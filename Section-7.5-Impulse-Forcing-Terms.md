@@ -44,7 +44,7 @@ Our actual DE problems are not very different than the problems in the previous 
 
 VIDEO
 
-Here's a plot of the solution. We can see the effect of the instantaneous kick of energy at time $\large t=4\pi$:
+Here's a plot of the solution. We can see the effect of the instantaneous kick of energy at time $\large t=4\pi$ (notice the slight increase in amplitude at that time):
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
