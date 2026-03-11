@@ -13,7 +13,7 @@ Here's a plot of the solution. We see that there is no motion until the forcing 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/ac987392-5b7e-45e4-ba89-2c1bb999ee7d" alt="StepSol" width="400">
+<img src="https://github.com/user-attachments/assets/775f5e88-de1f-4dbe-91a0-df7185555141" alt="StepSol" width="400">
 </div>
 
 As another example, let's look at $\large y''+2y'+10y=4U(t-6)\cos(t-6)$ with $\large y(0)=2$ and $\large y'(0)=-1$. This time, there is initial motion due to the initial conditions. It's an underdamped system, and we can see the decaying oscillation. Then, at time $\large t=6$, we see the forcing term kick in, and the oscillations from forcing begin. 
