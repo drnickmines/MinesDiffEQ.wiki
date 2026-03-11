@@ -9,6 +9,15 @@ We now have the tools to solve DEs with step functions in the forcing terms. In 
 
 VIDEO
 
+Here's a plot of the solution. We can see no motion until the forcing turns on at time $\large t=\pi$:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/ac987392-5b7e-45e4-ba89-2c1bb999ee7d" alt="StepSol" width="400">
+</div>
+
+
+
 # Section Outcomes
 
 I can:
