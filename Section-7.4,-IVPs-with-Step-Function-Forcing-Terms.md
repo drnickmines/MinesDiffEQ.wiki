@@ -30,4 +30,5 @@ As another example, let's look at $\large y''+2y'+10y=4U(t-6)\cos(t-6)$ with $\l
 
 I can:
 * Solve IVPs with step functions in the the forcing term.
+* Recognize plots of solutions involving step function forcing terms.
 
