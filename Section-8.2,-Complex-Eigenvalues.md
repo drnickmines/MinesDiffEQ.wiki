@@ -1,4 +1,4 @@
-Last time, we saw how to solve the system $\large \vec{y}'(t)=A\vec{y}(t)$ if $\large A$ has real eigenvalues. Today, we will tackle the complex case. 
+Last time, we saw how to solve the system $\large \vec{x}'(t)=A\vec{x}(t)$ if $\large A$ has real eigenvalues. Today, we will tackle the complex case. 
 
 # Case: Complex Eigenvalues
 
