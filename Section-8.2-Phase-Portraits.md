@@ -1,3 +1,27 @@
-We now know how to solve the linear system $\large y'(t) = Ay(t)$. Add two ICs, and we can pin down a single solution for $\large x(t)$ and one for $\large y(t)$. We can visualize those solutions with a plot. 
+We now know how to solve the linear system $\large \vec{x}'(t) = A\vec{x}(t)$. Add two ICs, and we can pin down a single solution for $\large x(t)$ and one for $\large y(t)$. We can visualize those solutions with a plot. 
 
-The <ins>phase portrait</ins> is another way to visualize solutions of $\large y'(t) = Ay(t)$. It allows us to the general behavior of all possible solutions at once (rather than a single set of solutions to a single IVP). This allows us to see differences in qualitative solution behaviors based on different IC locations. 
+# Phase Portraits
+
+The <ins>phase portrait</ins> is another way to visualize solutions of $\large \vec{x}'(t) = A\vec{x}(t)$. It allows us to the general behavior of all possible solutions at once (rather than a single set of solutions to a single IVP). This allows us to see differences in qualitative solution behaviors based on different IC locations. 
+
+In a phase portrait, instead of plotting solutions vs $\large t$, we plot $\large x(t)$ and $\large y(t)$ on the $\large xy$ plane. We do this for solutions starting at many different ICs, and it gives us a picture of what all the possible solutions do.  
+
+- Show a phase portrait and interpret it
+
+- Show video of how to construct one, a saddle (promise to show another in class tomorrow, a node)
+
+- Show a series of phase portraits and solutions side by side as gifs
+
+- Give link to phase portrait maker in geogebra or whatever
+
+- Key: increasing/decreasing = right/left for x, = up/down for y
+
+
+
+The images below show the types of phase portraits we can see out of a system like $\large \vec{x}'(t)=A\vec{x}$. 
+
+
+
+IMAGES
+
+We
