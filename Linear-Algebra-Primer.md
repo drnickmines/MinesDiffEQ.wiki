@@ -110,13 +110,13 @@ Because of this definition, matrix multiplication is not always defined. For $\l
 
 The video shows a larger example, but we will primarily see matrix multiplication between a $\large 2\times 2$ matrix and a column vector in the following way:
 
-$$\large A\vec{x} = \vec{b} \text{ with } A=\begin{bmatrix}
+$$\large 
 2 & -1 \\
 4 & 1 \\
-\end{bmatrix}, \vec{x} = \begin{bmatrix}
+\end{bmatrix}\begin{bmatrix}
 v_1 \\
 v_2 \\
-\end{bmatrix}, \text{ and } \vec{b}=\begin{bmatrix}
+\end{bmatrix}=\begin{bmatrix}
 2v_1-v_2 \\
 4v_1+v_2 \\
 \end{bmatrix}
