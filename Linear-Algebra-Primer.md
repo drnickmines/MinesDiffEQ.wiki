@@ -117,7 +117,8 @@ $$\large
 \begin{bmatrix}
 v_1 \\
 v_2 \\
-\end{bmatrix}=
+\end{bmatrix}
+=
 \begin{bmatrix}
 2v_1-v_2 \\
 4v_1+v_2 \\
