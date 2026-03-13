@@ -110,7 +110,7 @@ Because of this definition, matrix multiplication is not always defined. For $\l
 
 The video shows a larger example, but we will primarily see matrix multiplication between a $\large 2\times 2$ matrix and a column vector in the following way:
 
-$$\large 
+$$\large \begin{bmatrix}
 2 & -1 \\
 4 & 1 \\
 \end{bmatrix}
