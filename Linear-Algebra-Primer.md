@@ -113,10 +113,12 @@ The video shows a larger example, but we will primarily see matrix multiplicatio
 $$\large 
 2 & -1 \\
 4 & 1 \\
-\end{bmatrix}\begin{bmatrix}
+\end{bmatrix}
+\begin{bmatrix}
 v_1 \\
 v_2 \\
-\end{bmatrix}=\begin{bmatrix}
+\end{bmatrix}=
+\begin{bmatrix}
 2v_1-v_2 \\
 4v_1+v_2 \\
 \end{bmatrix}
