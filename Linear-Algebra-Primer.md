@@ -108,6 +108,20 @@ VIDEO
 
 Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. 
 
+The video shows a larger example, but we will primarily see matrix multiplication between a $\large 2\times 2$ matrix and a column vector in the following way:
+
+$$\large A\vec{x} = \vec{b} \text{ with } A=\begin{bmatrix}
+2 & -1 \\
+4 & 1 \\
+\end{bmatrix}, \vec{x} = \begin{bmatrix}
+v_1 \\
+v_2 \\
+\end{bmatrix}, \text{ and } \vec{b}=\begin{bmatrix}
+2v_1-v_2 \\
+4v_1+v_2 \\
+\end{bmatrix}
+$$
+
 # Linear Systems of Equations
 
 One reason matrix multiplication has such a funny definition is because it allows us to take a linear system like this:
