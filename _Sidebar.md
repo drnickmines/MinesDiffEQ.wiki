@@ -86,6 +86,8 @@
 
 [Section 8.2 Part II: Complex Eigenvalues](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.2,-Complex-Eigenvalues)
 
+[Section 8.2 Part III: Phase Portraits](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.2-Phase-Portraits)
+
 ### Applications
 
 # Review Material
