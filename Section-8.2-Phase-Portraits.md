@@ -33,6 +33,14 @@ The <ins>phase portrait</ins> is another way to visualize solutions of $\large \
 
 In a phase portrait, instead of plotting solutions vs $\large t$, we plot $\large x(t)$ and $\large y(t)$ on the $\large xy$ plane. We do this for solutions starting at many different ICs, and it gives us a picture of what all the possible solutions do.  
 
+As a first example, here's the phase portrait for the system we looked at above:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/3c5076cc-0014-43ef-a647-7d22d9be16b4" alt="phasePortrait" width="400">
+</div>
+
+
 - Show a phase portrait and interpret it
 
 - Show video of how to construct one, a saddle (promise to show another in class tomorrow, a node)
