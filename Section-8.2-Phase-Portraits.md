@@ -95,7 +95,7 @@ The following series of gifs show side-by-side solutions in the phase plane and 
 </div>
 
 >[!NOTE]
->This site does a nice job of creating phase portraits for both linear and nonlinear systems: [Geogebra PhaseMaker](https://www.geogebra.org/m/utcMvuUy)
+>The following site does a nice job of creating phase portraits for both linear and nonlinear systems: [Geogebra PhaseMaker](https://www.geogebra.org/m/utcMvuUy)
 
 
 # Section Outcomes
