@@ -49,6 +49,12 @@ These things look a little strange at first. How do we read this?
 
 A single <ins>trajectory</ins> is shown for the solution we plotted above with ICs $\large x(0)=1$ and $\large y(0)=-2$. The plots below show the same solutions: one in the phase plane and one as functions of $\large t$.
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7b0db7a2-e6df-49fd-877e-931f656f7958" alt="phase1" width="330">
+<img src="https://github.com/user-attachments/assets/c39c8564-ac68-48c0-989a-7b489244cb72" alt="Sol1" width="330">
+</div>
+
 - Show a phase portrait and interpret it
 
 - Show video of how to construct one, a saddle (promise to show another in class tomorrow, a node)
@@ -56,6 +62,8 @@ A single <ins>trajectory</ins> is shown for the solution we plotted above with I
 - Show a series of phase portraits and solutions side by side as gifs
 
 - Give link to phase portrait maker in geogebra or whatever
+
+
 
 - Key: increasing/decreasing = right/left for x, = up/down for y
 
