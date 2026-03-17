@@ -51,7 +51,7 @@ A single <ins>trajectory</ins> is shown for the solution we plotted above with I
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/7b0db7a2-e6df-49fd-877e-931f656f7958" alt="phase1" width="330">
+<img src="https://github.com/user-attachments/assets/d1f9fb8e-dcad-4e36-a0b4-abd05a39c607" alt="phase1" width="330">
 <img src="https://github.com/user-attachments/assets/c39c8564-ac68-48c0-989a-7b489244cb72" alt="Sol1" width="330">
 </div>
 
