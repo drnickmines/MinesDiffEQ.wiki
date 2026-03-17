@@ -44,7 +44,8 @@ These things look a little strange at first. How do we read this?
 
 * Pick an $\large (x,y)$ point. Think of this an ICs for the system of DEs.
 * The arrows will show where the solution goes: up/down for $\large y$ increasing/decreasing and right/left for $\large x$.
-* The 
+
+A single <ins>trajectory</ins> is shown for the solution we plotted above with ICs $\large x(0)=1$ and $\large y(0)=-2$. The plots below show the same solutions: one in the phase plane and one as functions of $\large t$.
 
 - Show a phase portrait and interpret it
 
