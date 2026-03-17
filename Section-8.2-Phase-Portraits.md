@@ -76,7 +76,7 @@ The following series of gifs show side-by-side solutions in the phase plane and 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/767f7e24-33e0-437d-baca-1f4e5f9d05f9" alt="spiralGif" width="800">
+<img src="https://github.com/user-attachments/assets/5b2a8b9f-2e49-46e9-b0d8-f1d35425bba7" alt="spiralGif" width="800">
 </div>
 
 >[!NOTE]
