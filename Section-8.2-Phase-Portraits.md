@@ -14,7 +14,7 @@ $$
 
 is
 
-$$x(t) &=\frac{1}{15}e^{t/2}\left(15\cos\left(\frac{sqrt{15}}{2}t\right)\right)$$
+$$x(t) =\frac{1}{15}e^{t/2}\left(15\cos\left(\frac{sqrt{15}}{2}t\right)\right)$$
 
 $$\large \begin{align}
 x(t) &=\frac{1}{15}e^{t/2}\left(15\cos\left(\frac{sqrt{15}}{2}t\right)+17\sqrt{15}\sin\left(\frac{\sqrt{15}}{2}t\right)\right)\\
