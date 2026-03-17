@@ -44,6 +44,8 @@ These things look a little strange at first. How do we read this?
 
 * Pick an $\large (x,y)$ point. Think of this an ICs for the system of DEs.
 * The arrows will show where the solution goes: up/down for $\large y$ increasing/decreasing and right/left for $\large x$.
+* The arrows represent the flow of time.
+* Trace a <ins>trajectory</ins> with your finger and think "x is increasing, now it's decreasing, now it's increasing again". That gives us an idea of what the $\large x(t)$ does. We do the same for $\large y(t)$.
 
 A single <ins>trajectory</ins> is shown for the solution we plotted above with ICs $\large x(0)=1$ and $\large y(0)=-2$. The plots below show the same solutions: one in the phase plane and one as functions of $\large t$.
 
