@@ -55,24 +55,35 @@ A single <ins>trajectory</ins> is shown for the solution we plotted above with I
 <img src="https://github.com/user-attachments/assets/c39c8564-ac68-48c0-989a-7b489244cb72" alt="Sol1" width="330">
 </div>
 
-- Show a phase portrait and interpret it
+#Sketching a Phase Portrait
 
-- Show video of how to construct one, a saddle (promise to show another in class tomorrow, a node)
+We will be asked to create sketches of phase portraits. The video below shows how to do this for 
 
-- Show a series of phase portraits and solutions side by side as gifs
+$$\large \vec{x}'=\begin{bmatrix}
+1 & 1 \\
+4 & 1 \\
+\end{bmatrix}
+\vec{x}
+$$
 
-- Give link to phase portrait maker in geogebra or whatever
+VIDEO
 
+We will see another example in class. 
 
+# Types of Portraits for Linear Systems
 
-- Key: increasing/decreasing = right/left for x, = up/down for y
-
-
-
-The images below show the types of phase portraits we can see out of a system like $\large \vec{x}'(t)=A\vec{x}$. 
-
-
+The following series of gifs show side-by-side solutions in the phase plane and vs. time for the types of phase portraits that exist for linear systems of DEs:
 
 IMAGES
 
-We
+
+>[!NOTE]
+>This site does a nice job of creating phase portraits for both linear and nonlinear systems: [Geogebra PhaseMaker](https://www.geogebra.org/m/utcMvuUy)
+
+
+
+# Section Outcomes
+
+I can:
+* Sketch a phase portrait for a linear system of 2 DEs.
+* Interpret a phase portrait by matching solution trajectories to solutions vs. time.
