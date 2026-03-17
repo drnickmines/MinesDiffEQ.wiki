@@ -6,7 +6,7 @@ $$\large \vec{x}'=\begin{bmatrix}
 1 & 2 \\
 3 & 4 \\
 \end{bmatrix}
-\vec{x} \hspace{.2in} \text{with} \hspace{2in} \vec{x}(0)=\begin{bmatrix}
+\vec{x} \hspace{.2in} \text{with} \hspace{.2in} \vec{x}(0)=\begin{bmatrix}
 3\\
 2\\
 \end{bmatrix}
