@@ -40,6 +40,11 @@ As a first example, here's the phase portrait for the system we looked at above:
 <img src="https://github.com/user-attachments/assets/3c5076cc-0014-43ef-a647-7d22d9be16b4" alt="phasePortrait" width="400">
 </div>
 
+These things look a little strange at first. How do we read this?
+
+* Pick an $\large (x,y)$ point. Think of this an ICs for the system of DEs.
+* The arrows will show where the solution goes: up/down for $\large y$ increasing/decreasing and right/left for $\large x$.
+* The 
 
 - Show a phase portrait and interpret it
 
