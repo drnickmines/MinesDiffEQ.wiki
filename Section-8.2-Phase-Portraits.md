@@ -20,7 +20,7 @@ $$\large \vec{x}=-e^{t/2}\left(\begin{bmatrix}
 \end{bmatrix}\cos(\sqrt{15}t/2) - \begin{bmatrix}
 \sqrt{15}\\
 0\\
-\end{bmatrix}\right)
+\end{bmatrix}\cos(\sqrt{15}t/2)\right)
 $$
 
 
