@@ -79,6 +79,21 @@ The following series of gifs show side-by-side solutions in the phase plane and 
 <img src="https://github.com/user-attachments/assets/5b2a8b9f-2e49-46e9-b0d8-f1d35425bba7" alt="spiralGif" width="800">
 </div>
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/65b038c4-b4d9-4449-9a5d-32d23560f07d" alt="saddleGif" width="800">
+</div>
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/d7191d04-dc54-4fee-b4e0-b005c3e6c97a" alt="centerGif" width="800">
+</div>
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/44cc95a0-0bf2-4c57-9fd9-3d06aa8a8ac7" alt="nodeGif" width="800">
+</div>
+
 >[!NOTE]
 >This site does a nice job of creating phase portraits for both linear and nonlinear systems: [Geogebra PhaseMaker](https://www.geogebra.org/m/utcMvuUy)
 
