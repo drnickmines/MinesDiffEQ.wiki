@@ -81,7 +81,7 @@ The following series of gifs show side-by-side solutions in the phase plane and 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/26eae45a-1e3d-4a50-bf5f-859d24969174" alt="saddleGif" width="800">
+<img src="https://github.com/user-attachments/assets/b84c1eb3-1eaa-4fc9-9cda-990df90a07ad" alt="saddleGif" width="800">
 </div>
 
 <p align="center"
