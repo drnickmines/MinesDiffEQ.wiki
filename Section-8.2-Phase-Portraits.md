@@ -16,14 +16,20 @@ is
 
 $$\large \begin{align}
 x(t) &= \frac{1}{15}e^{t/2}\left(15\cos\left(\frac{\sqrt{15}}{2}t\right)+17\sqrt{15}\sin\left(\frac{\sqrt{15}}{2}t\right)\right)\\
-x(t) &= \frac{1}{15}e^{t/2}\left(15\cos\left(\frac{\sqrt{15}}{2}t\right)+17\sqrt{15}\sin\left(\frac{\sqrt{15}}{2}t\right)\right)\\
+y(t) &= \frac{2}{15}e^{t/2}\left(-15\cos\left(\frac{\sqrt{15}}{2}t\right)+2\sqrt{15}\sin\left(\frac{\sqrt{15}}{2}t\right)\right)\\
 \end{align}
 $$
 
+Here is a plot of the $\large x(t)$ and $\large y(t)$ solutions:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/e87d5309-e223-4280-b72e-f07b2bafe096" alt="complexSol" width="400">
+</div>
 
 # Phase Portraits
 
-The <ins>phase portrait</ins> is another way to visualize solutions of $\large \vec{x}'(t) = A\vec{x}(t)$. It allows us to the general behavior of all possible solutions at once (rather than a single set of solutions to a single IVP). This allows us to see differences in qualitative solution behaviors based on different IC locations. 
+The <ins>phase portrait</ins> is another way to visualize solutions of $\large \vec{x}'(t) = A\vec{x}(t)$. **It allows us to the general behavior of all possible solutions at once** (rather than a single set of solutions to a single IVP). This allows us to see differences in qualitative solution behaviors based on different IC locations. 
 
 In a phase portrait, instead of plotting solutions vs $\large t$, we plot $\large x(t)$ and $\large y(t)$ on the $\large xy$ plane. We do this for solutions starting at many different ICs, and it gives us a picture of what all the possible solutions do.  
 
