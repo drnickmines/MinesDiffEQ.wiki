@@ -3,16 +3,26 @@ We now know how to solve the linear system $\large \vec{x}'(t) = A\vec{x}(t)$. A
 For example, the solution of the IVP
 
 $$\large \vec{x}'=\begin{bmatrix}
-1 & 2 \\
-3 & 4 \\
+1 & -4 \\
+1 & 0 \\
 \end{bmatrix}
 \vec{x} \hspace{.2in} \text{with} \hspace{.2in} \vec{x}(0)=\begin{bmatrix}
-3\\
-2\\
+1\\
+-2\\
 \end{bmatrix}
 $$
 
 is
+
+$$\large \vec{x}=-e^{t/2}\left(\begin{bmatrix}
+1  \\
+2  \\
+\end{bmatrix}\cos(\sqrt{15}t/2) - \begin{bmatrix}
+\sqrt{15}\\
+0\\
+\end{bmatrix}\right)
+$$
+
 
 # Phase Portraits
 
