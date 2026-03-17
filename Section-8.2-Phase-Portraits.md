@@ -1,5 +1,19 @@
 We now know how to solve the linear system $\large \vec{x}'(t) = A\vec{x}(t)$. Add two ICs, and we can pin down a single solution for $\large x(t)$ and one for $\large y(t)$. We can visualize those solutions with a plot. 
 
+For example, the solution of the IVP
+
+$$\large \vec{x}'=\begin{bmatrix}
+1 & 2 \\
+3 & 4 \\
+\end{bmatrix}
+\vec{x} \hspace{.2in} \text{with} \hspace \vec{x}(0)=\begin{bmatrix}
+3\\
+2\\
+\end{bmatrix}
+$$
+
+is
+
 # Phase Portraits
 
 The <ins>phase portrait</ins> is another way to visualize solutions of $\large \vec{x}'(t) = A\vec{x}(t)$. It allows us to the general behavior of all possible solutions at once (rather than a single set of solutions to a single IVP). This allows us to see differences in qualitative solution behaviors based on different IC locations. 
