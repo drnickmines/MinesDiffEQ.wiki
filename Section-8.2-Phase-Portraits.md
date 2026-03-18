@@ -31,7 +31,7 @@ Here is a plot of the $\large x(t)$ and $\large y(t)$ solutions:
 
 The <ins>phase portrait</ins> is another way to visualize solutions of $\large \vec{x}'(t) = A\vec{x}(t)$. **It allows us to the general behavior of all possible solutions at once** (rather than a single set of solutions to a single IVP). This allows us to see differences in solution behaviors based on different IC locations. 
 
-In a phase portrait, instead of plotting solutions vs $\large t$, we plot $\large x(t)$ and $\large y(t)$ on the $\large xy$ plane. We do this for solutions starting at many different ICs, and it gives us a picture of what all the possible solutions do.  
+In a phase portrait, instead of plotting solutions vs $\large t$, we plot $\large x(t)$ and $\large y(t)$ on the $\large xy$ plane. Technically, it is a parametric plot of $\large \left< x(t),y(t)\right>$. We do this for solutions starting at many different ICs, and it gives us a picture of what all the possible solutions do.  
 
 As a first example, here's the phase portrait for the system we looked at above:
 
