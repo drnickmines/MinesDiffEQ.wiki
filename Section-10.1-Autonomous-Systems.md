@@ -25,4 +25,25 @@ x'(t) & = -2x(t)\left(x(t)+5y(t)\right)\\
 \end{align}
 $$
 
-Typically, there is no method to solve a nonlinear autonomous system! 
+Typically, there is no method to solve a nonlinear autonomous system! Over the next few sections, we'll learn how to find and classify equilibrium solutions for autonomous systems, and this will allow us to understand the behavior of solutions even without having the solutions.
+
+# Equilibrium Solutions
+
+To find the equilibrium solutions for a nonlinear autonomous system, simply set the right hand sides to 0 and solve for $\large x$ and $\large y$. There will often be multiple solutions (which doesn't happen for linear systems). Here's an example:
+
+VIDEO
+
+As we see in the video, the process is:
+
+1. Set the right hand side of each equation to 0. We now have two algebraic equations.
+2. Pick one of the two algebraic equations to start with (whichever looks more friendly).
+3. Get all the possibilites from that first equation. 
+4. Plug each possibility from the first equation into the second equation, and see what combinations lead to 0 in both equations.
+
+>[!NOTE]
+>For a *linear* system, $\left< 0,0\right>$ is always the only equilibrium solution. 
+
+# Section Outcomes
+
+I can:
+* Find equilibrium solutions for an autonomous system of DEs.
