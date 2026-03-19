@@ -13,7 +13,7 @@ The linear systems we worked with in Chapter 8, such as
 
 $$\large \begin{align}
 x'(t) & = 3x(t)-y(t)\\
-x'(t) & = -2x(t)+5y(t)\\
+y'(t) & = -2x(t)+5y(t)\\
 \end{align}
 $$
 
@@ -21,7 +21,7 @@ Are autonomous (no explicit $\large t$ in the RHS). But we can solve these compl
 
 $$\large \begin{align}
 x'(t) & = y(t)\left(3x(t)-1\right)\\
-x'(t) & = -2x(t)\left(x(t)+5y(t)\right)\\
+y'(t) & = -2x(t)\left(x(t)+5y(t)\right)\\
 \end{align}
 $$
 
