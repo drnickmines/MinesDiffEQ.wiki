@@ -43,6 +43,8 @@ As we see in the video, the process is:
 >[!NOTE]
 >For a *linear* system, $\left< 0,0\right>$ is always the only equilibrium solution. 
 
+In Sections 10.2 and 10.3, we will see how to classify these equilibrium solutions.
+
 # Section Outcomes
 
 I can:
