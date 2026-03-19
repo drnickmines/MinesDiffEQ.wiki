@@ -37,7 +37,7 @@ As we see in the video, the process is:
 
 1. Set the right hand side of each equation to 0. We now have two algebraic equations.
 2. Pick one of the two algebraic equations to start with (whichever looks more friendly).
-3. Get all the possibilites from that first equation. 
+3. Get all the possibilites from that first equation (and value for $\large x$ or $\large y$ that will make the first equation equal 0). 
 4. Plug each possibility from the first equation into the second equation, and see what combinations lead to 0 in both equations.
 
 >[!NOTE]
