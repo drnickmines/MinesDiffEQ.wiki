@@ -104,7 +104,14 @@ $$\large C_{i,j}=\text{ the dot product of the ith row of A with the jth column 
 
 Here's a video example of how this works:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/aINrfMuSN7E">
+     <img 
+      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. 
 
@@ -170,11 +177,25 @@ Such vectors are called <ins>eigenvectors</ins>, and the corresponding scalars a
 
 Let's see how this is done:
 
-VIDEO 1
+<div align="center">
+      <a href="https://youtu.be/aINrfMuSN7E">
+     <img 
+      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 This video shows how to handle complex eigenvalues/vectors.
 
-VIDEO 2
+<div align="center">
+      <a href="https://youtu.be/aINrfMuSN7E">
+     <img 
+      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Section Outcomes
 
