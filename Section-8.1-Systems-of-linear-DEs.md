@@ -176,7 +176,14 @@ $$
 
 Here, each solution goes in a column of the matrix. If $\large W(\vec{y_1},\vec{y_2})\ne 0$, the two solutions are linearly independent. The following video shows an example of how we can use this to establish linear independence:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/t9KJYUa_W04">
+     <img 
+      src="https://img.youtube.com/vi/t9KJYUa_W04/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Section Outcomes
 
