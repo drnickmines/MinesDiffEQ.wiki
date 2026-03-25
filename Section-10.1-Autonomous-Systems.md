@@ -31,7 +31,14 @@ Typically, there is no method to solve a nonlinear autonomous system! Over the n
 
 To find the equilibrium solutions for a nonlinear autonomous system, simply set the right hand sides to 0 and solve for $\large x$ and $\large y$. There will often be multiple solutions (which doesn't happen for linear systems). Here's an example:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/kq_za6x6n7Y">
+     <img 
+      src="https://img.youtube.com/vi/kq_za6x6n7Y/0.jpg" 
+      alt="Equil. Solutions" 
+      style="width:100%;">
+      </a>
+    </div>
 
 As we see in the video, the process is:
 
