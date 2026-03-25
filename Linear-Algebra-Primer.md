@@ -105,9 +105,9 @@ $$\large C_{i,j}=\text{ the dot product of the ith row of A with the jth column 
 Here's a video example of how this works:
 
 <div align="center">
-      <a href="https://youtu.be/aINrfMuSN7E">
+      <a href="https://youtu.be/cXi0OSak530">
      <img 
-      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
