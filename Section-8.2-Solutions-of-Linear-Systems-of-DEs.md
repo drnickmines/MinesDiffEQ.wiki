@@ -42,7 +42,14 @@ $$\large \vec{x}(t)=c_1\vec{v_1}e^{\lambda_1 t}+c_2\vec{v_2}e^{\lambda_2 t}$$
 
 The following video shows an example of this case:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/1GvZR5q-pvU">
+     <img 
+      src="https://img.youtube.com/vi/1GvZR5q-pvU/0.jpg" 
+      alt="Real Distinct Eigenvalues" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We see that solutions in this case are either exponentially growing or decaying (or possibly constant in the case of $\large \lambda=0$).
 
@@ -72,7 +79,14 @@ $$\large \left(A-\lambda I\right)\vec{\eta}=\vec{v}$$
 
 The video shows an example of how to compute these solutions:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/W4U7Y5ulGpw">
+     <img 
+      src="https://img.youtube.com/vi/W4U7Y5ulGpw/0.jpg" 
+      alt="Real Repeated Eigenvalues" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Solutions in this case are also exponentially growing or decaying.
 
