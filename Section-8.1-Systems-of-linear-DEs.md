@@ -156,7 +156,14 @@ $$
 \end{bmatrix}
 $$
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/3thD_kw-XoQ">
+     <img 
+      src="https://img.youtube.com/vi/3thD_kw-XoQ/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # General Solution
 
