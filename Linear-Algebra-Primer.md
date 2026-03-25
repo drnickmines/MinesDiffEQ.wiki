@@ -84,7 +84,7 @@ $$
 
 * The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
 
-* The <ins>trace<ins> of a square matrix is the sum of the elements along the diagonal. 
+* The <ins>trace</ins> of a square matrix is the sum of the elements along the diagonal. 
 
 # Determinants
 
