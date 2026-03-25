@@ -33,7 +33,14 @@ dependnent variables! They all interact with each other through gravity.
 
 There is another reason we care about systems of DEs. *Any higher order DE can be written as a system of DEs.* The video shows how we can turn a mass-spring 2nd order differential equation $\large y''+2y'+3y=\cos(t)$ into a system of two first order differential equations:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/lPLO2VFEW4w">
+     <img 
+      src="https://img.youtube.com/vi/lPLO2VFEW4w/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Because of this, you will notice definite similarities between the types of solutions we encounter for systems in Chapter 8 and those we saw for second order equations in Chapter 4.
 
