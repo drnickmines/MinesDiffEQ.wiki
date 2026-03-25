@@ -84,6 +84,8 @@ $$
 
 * The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
 
+* The <ins>trace<ins> of a square matrix is the sum of the elements along the diagonal. 
+
 # Determinants
 
 Every *square* matrix is associated with a number called a <ins>determinant</ins>. For larger matrices, computing a determinant can be difficult. But we will only need to compute determinants for $\large 2\times 2$ matrices, and that computation is straightforward:
@@ -178,9 +180,9 @@ Such vectors are called <ins>eigenvectors</ins>, and the corresponding scalars a
 Let's see how this is done:
 
 <div align="center">
-      <a href="https://youtu.be/aINrfMuSN7E">
+      <a href="https://youtu.be/NWvxbvJ7154">
      <img 
-      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      src="https://img.youtube.com/vi/NWvxbvJ7154/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
@@ -189,9 +191,9 @@ Let's see how this is done:
 This video shows how to handle complex eigenvalues/vectors.
 
 <div align="center">
-      <a href="https://youtu.be/aINrfMuSN7E">
+      <a href="https://youtu.be/26V11lxE_Kk">
      <img 
-      src="https://img.youtube.com/vi/aINrfMuSN7E/0.jpg" 
+      src="https://img.youtube.com/vi/26V11lxE_Kk/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
