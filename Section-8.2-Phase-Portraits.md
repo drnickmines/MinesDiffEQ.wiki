@@ -65,7 +65,14 @@ $$\large \vec{x}'=\begin{bmatrix}
 \vec{x}
 $$
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/7DR4C5velOA">
+     <img 
+      src="https://img.youtube.com/vi/7DR4C5velOA/0.jpg" 
+      alt="Phase Portrait" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We will see another example in class. 
 
