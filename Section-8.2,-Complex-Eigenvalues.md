@@ -16,7 +16,14 @@ $$
 
 This is messy. It really just should be memorized, unfortunately. The video shows an example:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/Pq14IwY3pTA">
+     <img 
+      src="https://img.youtube.com/vi/Pq14IwY3pTA/0.jpg" 
+      alt="Complex Eigenvalues" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Solutions in this case are exponentially growing or decaying oscillations (or steady oscillations if $\large \alpha=0$). 
 
