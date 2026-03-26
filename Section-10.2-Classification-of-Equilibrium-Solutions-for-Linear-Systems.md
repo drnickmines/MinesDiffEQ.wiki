@@ -65,7 +65,7 @@ The diagram takes a small bit of getting used to. Here's how to use it efficient
 > *If $\large \tau^2-4\Delta \ge 0 $, we have a node
 > *If $\large \tau^2-4\Delta < 0 $, we have a spiral
 
-In the video, we see how to quickly use the trace-determinant place to classify the $\large \left 0, 0 \right>$ equilibrium solution of a linear system of DEs. 
+In the video, we see how to quickly use the trace-determinant place to classify the $\large \left< 0, 0 \right>$ equilibrium solution of a linear system of DEs. 
 
 VIDEO
 
