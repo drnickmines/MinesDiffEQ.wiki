@@ -48,7 +48,7 @@ IMAGE
 
 As we see above, the full classification of the $\large \left< 0, 0 \right>$ equilibrium depends on the eigenvalues of $\large A$. Finding eigenvalues can be time consuming. If we only want the classification $\large \left< 0, 0 \right>$ equilibrium (and not the full solution of the system), we can use a trick to classify the solution quickly.
 
-Notation: let us use $\large Delta$ to denote the determinant of $\large A$ and $\large \tau$ as the trace of $\large A$ (recall: the trace of $\large A$ is the sum of the elements on its diagonal).
+Notation: let us use $\large \Delta$ to denote the determinant of $\large A$ and $\large \tau$ as the trace of $\large A$ (recall: the trace of $\large A$ is the sum of the elements on its diagonal).
 
 We will see in class that the combination $\large \tau^2-4\Delta$ is enough to classify the $\large \left<0 , 0 \right>$ equilibrium solution. This is good news because both $\large \tau$ and $\large \Delta$ are easy and quick to compute.
 
@@ -62,8 +62,8 @@ The diagram takes a small bit of getting used to. Here's how to use it efficient
 2. If $\Delta<0$, we have a saddle (unstable).
 3. If $\Delta > 0$ and $\tau=0$, we have a center (stable).
 4. If $\Delta > 0$ and $\tau>0$, we are on the unstable side of things. If $\Delta > 0$ and $\tau<0$, we are on the stable side of things. We still need to determine whether we have a node or a spiral:
-> *If $\large \tau^2-4\Delta \ge 0 $, we have a node.
-> *If $\large \tau^2-4\Delta < 0 $, we have a spiral.
+>* If $\large \tau^2-4\Delta \ge 0 $, we have a node.
+>* If $\large \tau^2-4\Delta < 0 $, we have a spiral.
 
 In the video, we see how to quickly use the trace-determinant place to classify the $\large \left< 0, 0 \right>$ equilibrium solution of a linear system of DEs. 
 
