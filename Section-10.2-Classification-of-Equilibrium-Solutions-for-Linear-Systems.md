@@ -77,6 +77,8 @@ In the video, we see how to quickly use the trace-determinant place to classify 
 
 VIDEO
 
+# Section Outcomes
+
 I can:
 * Fully classify the $\large \left< 0, 0 \right>$ equilibrium solution of the linear system $\large \vec{x}'=A\vec{x}$, either by finding the eigenvalues of $\large A$ or by using the trace and the determinant of $\large A$. 
 * Recognize from a phase portrait whether an equilibrium solution is stable or unstable and whether it is a node, saddle, spiral, or center.
