@@ -20,7 +20,9 @@ IMAGES
 
 In addition to the big classification of stability, there are four types of equilibrium solutions for systems of DEs: nodes, saddles, spirals, and centers. Let's take a look at each one:
 
-1. If both eigenvalues are real and have the same sign, the equilibrium is known as a <ins>node</ins>:
+## Nodes
+
+If both eigenvalues are real and have the same sign, the equilibrium is known as a <ins>node</ins>:
 >* If $\large \lambda_1, \lambda_2 > 0$ we have an *unstable node* (also known as a *source*).
 >* If $\large \lambda_1, \lambda_2 < 0$ we have a *stable node* (also known as a *sink*).
 
@@ -28,11 +30,15 @@ Here we see the phase portrait for an unstable node on the left and a stable nod
 
 IMAGES
 
-2. If both eigenvalues are real, one is positive and one is negative, the equilibrium is known as a <ins>saddle</ins>. A saddle is unstable. Here we see the phase portrait for a saddle:
+## Saddles
+
+If both eigenvalues are real, one is positive and one is negative, the equilibrium is known as a <ins>saddle</ins>. A saddle is unstable. Here we see the phase portrait for a saddle:
 
 IMAGE
 
-3. If the eigenvalues are complex $\large \lambda_{1,2}=\alpha\pm \beta i$, the equilibrium is known as a <ins>spiral</ins>:
+## Spirals
+
+If the eigenvalues are complex $\large \lambda_{1,2}=\alpha\pm \beta i$, the equilibrium is known as a <ins>spiral</ins>:
 >* If $\large \alpha > 0$ we have an *unstable spiral*.
 >* If $\large \alpha < 0$ we have a *stable spiral*.
 
@@ -40,7 +46,9 @@ Here we see the phase portrait for an unstable spiral on the left and a stable s
 
 IMAGES
 
-4. If the eigenalues are strictly complex (the real part is 0) $\large \lambda_{1,2}=\pm \beta i$, the equilibrium is known as a <ins>center</ins>. A center is stable. Here we see the phase portrait for a center:
+## Centers
+
+If the eigenalues are strictly complex (the real part is 0) $\large \lambda_{1,2}=\pm \beta i$, the equilibrium is known as a <ins>center</ins>. A center is stable. Here we see the phase portrait for a center:
 
 IMAGE
 
