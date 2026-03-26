@@ -10,7 +10,7 @@ More than the other classifications to follow, we care about the stability of th
 * If solutions near the equilibrium solution do not move away from the equilibrium, the equilibrium is <ins>stable</inf>.
 
 >[!IMPORTANT]
->The stability of the $\large \left<0,0\right>$ equilibrium of $\large \vec{x}'(t)=A\vec{x}(t)$ depends entirely on the eigenvalues of $\large A$. If either of the eigenvalues is positive (or has a positive real part), the $\large \left 0, 0 \right>$ equilibrium solution is *unstable*. If both eigenvalues (or their real part) are greater than or equal to 0, the solution is *stable*. 
+>The stability of the $\large \left< 0,0 \right>$ equilibrium of $\large \vec{x}'(t)=A\vec{x}(t)$ depends entirely on the eigenvalues of $\large A$. If either of the eigenvalues is positive (or has a positive real part), the $\large \left 0, 0 \right>$ equilibrium solution is *unstable*. If both eigenvalues (or their real part) are greater than or equal to 0, the solution is *stable*. 
 
 # Additional Classifications
 
