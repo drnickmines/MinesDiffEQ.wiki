@@ -48,7 +48,7 @@ IMAGES
 
 ## Centers
 
-If the eigenalues are strictly complex (the real part is 0) $\large \lambda_{1,2}=\pm \beta i$, the equilibrium is known as a <ins>center</ins>. A center is stable. Here we see the phase portrait for a center:
+If the eigenalues are strictly complex $\large \lambda_{1,2}=\pm \beta i$ (the real part is 0), the equilibrium is known as a <ins>center</ins>. A center is stable. Here we see the phase portrait for a center:
 
 IMAGE
 
