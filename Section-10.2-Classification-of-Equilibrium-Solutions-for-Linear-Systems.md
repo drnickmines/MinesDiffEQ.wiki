@@ -13,7 +13,7 @@ For a physical example, consider the pendulum below. There are two equilibrium p
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/4d7c4d72-868f-4cda-bb2b-698dbb162d24" alt="pendulum" width="400">
+<img src="https://github.com/user-attachments/assets/4d7c4d72-868f-4cda-bb2b-698dbb162d24" alt="pendulum" width="200">
 
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Pendulum-no-text.gif</sub></sub>
 </div>
@@ -33,7 +33,12 @@ If both eigenvalues are real and have the same sign, the equilibrium is known as
 
 Here we see the phase portrait for an unstable node on the left and a stable node on the right:
 
-IMAGES
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/da6a0778-6566-45a9-99ff-0333cfca44f1" alt="unstableNode" width="300">
+<img src="https://github.com/user-attachments/assets/9c45e386-1a72-4d37-8648-0d7b61338732" alt="stableNode" width="300">
+</div>
+
 
 ## Saddles
 
