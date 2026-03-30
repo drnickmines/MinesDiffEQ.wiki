@@ -35,8 +35,8 @@ Here we see the phase portrait for an unstable node on the left and a stable nod
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/da6a0778-6566-45a9-99ff-0333cfca44f1" alt="unstableNode" width="300">
-<img src="https://github.com/user-attachments/assets/9c45e386-1a72-4d37-8648-0d7b61338732" alt="stableNode" width="300">
+<img src="https://github.com/user-attachments/assets/da6a0778-6566-45a9-99ff-0333cfca44f1" alt="unstableNode" width="400">
+<img src="https://github.com/user-attachments/assets/9c45e386-1a72-4d37-8648-0d7b61338732" alt="stableNode" width="400">
 </div>
 
 
@@ -46,7 +46,7 @@ If both eigenvalues are real, one is positive and one is negative, the equilibri
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/e45ecae0-ee75-4adc-bcdd-1ee0cd761434" alt="saddle" width="300">
+<img src="https://github.com/user-attachments/assets/e45ecae0-ee75-4adc-bcdd-1ee0cd761434" alt="saddle" width="400">
 </div>
 
 ## Spirals
@@ -59,8 +59,8 @@ Here we see the phase portrait for an unstable spiral on the left and a stable s
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/b98ccd0d-1558-40a6-8924-43089154fdf1" alt="unstableSpiral" width="300">
-<img src="https://github.com/user-attachments/assets/698b512d-3f26-40ba-a02c-c4cd2e2530b7" alt="stableSpiral" width="300">
+<img src="https://github.com/user-attachments/assets/b98ccd0d-1558-40a6-8924-43089154fdf1" alt="unstableSpiral" width="400">
+<img src="https://github.com/user-attachments/assets/698b512d-3f26-40ba-a02c-c4cd2e2530b7" alt="stableSpiral" width="400">
 </div>
 
 ## Centers
@@ -69,7 +69,7 @@ If the eigenalues are strictly complex $\large \lambda_{1,2}=\pm \beta i$ (the r
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/13948742-f91c-4149-9c75-96c943020a21" alt="saddle" width="300">
+<img src="https://github.com/user-attachments/assets/13948742-f91c-4149-9c75-96c943020a21" alt="center" width="400">
 </div>
 
 # The Trace-Determinant Plane
