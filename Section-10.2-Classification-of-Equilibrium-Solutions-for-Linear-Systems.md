@@ -44,7 +44,10 @@ Here we see the phase portrait for an unstable node on the left and a stable nod
 
 If both eigenvalues are real, one is positive and one is negative, the equilibrium is known as a <ins>saddle</ins>. A saddle is unstable. Here we see the phase portrait for a saddle:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/e45ecae0-ee75-4adc-bcdd-1ee0cd761434" alt="saddle" width="300">
+</div>
 
 ## Spirals
 
@@ -54,13 +57,20 @@ If the eigenvalues are complex $\large \lambda_{1,2}=\alpha\pm \beta i$, the equ
 
 Here we see the phase portrait for an unstable spiral on the left and a stable spiral on the right:
 
-IMAGES
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b98ccd0d-1558-40a6-8924-43089154fdf1" alt="unstableSpiral" width="300">
+<img src="https://github.com/user-attachments/assets/698b512d-3f26-40ba-a02c-c4cd2e2530b7" alt="stableSpiral" width="300">
+</div>
 
 ## Centers
 
 If the eigenalues are strictly complex $\large \lambda_{1,2}=\pm \beta i$ (the real part is 0), the equilibrium is known as a <ins>center</ins>. A center is stable. Here we see the phase portrait for a center:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/13948742-f91c-4149-9c75-96c943020a21" alt="saddle" width="300">
+</div>
 
 # The Trace-Determinant Plane
 
