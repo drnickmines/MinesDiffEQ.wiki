@@ -9,7 +9,7 @@ More than the other classifications to follow, we care about the stability of th
 * If solutions near the equilibrium solution move away from the equilibrium, the equilibrium is <ins>unstable</inf>.
 * If solutions near the equilibrium solution do not move away from the equilibrium, the equilibrium is <ins>stable</inf>.
 
-For a physical example, consider the pendulum below. There are two equilibrium positions: straight down and straight up. The straight down equilibrium is stable (if start a pendulum in motion near this equilibrium position, it will oscillate a bit and settle back into the equilibrium position). The straight up equilibrium is unstable (if we start a pendulum near this equilibrium position, it will move away from the equilibrium). 
+For a physical example, consider the pendulum below. There are two equilibrium positions: straight down and straight up. The straight down equilibrium is stable (if we start a pendulum in motion near this equilibrium position, it will oscillate a bit and settle back into the equilibrium position). The straight up equilibrium is unstable (if we start a pendulum near this equilibrium position, it will move away from the equilibrium). 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
