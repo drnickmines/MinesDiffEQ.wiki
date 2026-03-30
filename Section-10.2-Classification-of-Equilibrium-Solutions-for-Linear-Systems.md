@@ -89,6 +89,9 @@ The diagram below, known as the *trace-determinant* plane, is our map to quick c
 <sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Stability_Diagram.png</sub></sub>
 </div>
 
+>[!NOTE]
+>This diagram uses alternate popular names: source for an unstable node, sink for a stable node, spiral source for an unstable spiral, and spiral sink for a stable spiral.
+
 The diagram takes a small bit of getting used to. Here's how to use it efficiently:
 
 1. Find $\large \tau$ and $\large \Delta$
