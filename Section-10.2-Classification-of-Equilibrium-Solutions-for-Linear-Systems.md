@@ -9,9 +9,14 @@ More than the other classifications to follow, we care about the stability of th
 * If solutions near the equilibrium solution move away from the equilibrium, the equilibrium is <ins>unstable</inf>.
 * If solutions near the equilibrium solution do not move away from the equilibrium, the equilibrium is <ins>stable</inf>.
 
-For a physical example, consider the photos below of a pendulum. Both show the pendulum in an equilibrium position. But the equilibrium on the left is stable (if start a pendulum in motion near this equilibrium position, it will oscillate a bit and settle back into the equilibrium position). The equilibrium on the right is unstable (if we start a pendulum near this equilibrium position, it will move away from the equilibrium). 
+For a physical example, consider the pendulum below. There are two equilibrium positions: straight down and straight up. The straight down equilibrium is stable (if start a pendulum in motion near this equilibrium position, it will oscillate a bit and settle back into the equilibrium position). The straight up equilibrium is unstable (if we start a pendulum near this equilibrium position, it will move away from the equilibrium). 
 
-IMAGES
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/4d7c4d72-868f-4cda-bb2b-698dbb162d24" alt="pendulum" width="400">
+
+<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Pendulum-no-text.gif</sub></sub>
+</div>
 
 >[!IMPORTANT]
 >The stability of the $\large \left< 0,0 \right>$ equilibrium of $\large \vec{x}'(t)=A\vec{x}(t)$ depends entirely on the eigenvalues of $\large A$. If either of the eigenvalues is positive (or has a positive real part), the $\large \left< 0, 0 \right>$ equilibrium solution is *unstable*. If both eigenvalues (or their real part) are greater than or equal to 0, the solution is *stable*. 
