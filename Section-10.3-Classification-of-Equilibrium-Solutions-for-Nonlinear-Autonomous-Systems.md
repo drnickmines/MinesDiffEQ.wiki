@@ -1,0 +1,39 @@
+Now that we can find equilibrium solutions for nonlinear autonomous systems, and we know about classifications for equilibrium solutions, we are ready to classify the equilibrium solutions for nonlinear, autonomous systems.
+
+>[!IMPORTANT]
+>Since we typically can't *solve* nonlinear systems, the techniques of this section are essential for understanding how nonlinear systems behave.
+
+# The Jacobian
+
+Our general nonlinear, autonomous system of two DEs is:
+
+$$\large \begin{align}
+x' &= P(x,y)\\
+y' &= Q(x,y)\\
+\end{align}
+$$
+
+Or, we may just write the above as a vector valued function:
+
+$$\large \vec{x}'=\vec{f}(\vec{x})$$
+
+## A Calculus Reminder
+
+Our technique is based on a key idea from Calculus: 
+
+The <ins>local linearization</ins> of $\large f(x)$: 
+
+$$\large f(x) \approx f(a)+f'(a)(x-a)$$
+
+This approximation is valid for $\large x\approx a$. It is also known as the <ins>tangent line approximation</ins> or the <ins>first degree Taylor polynomial</ins>. Here's an illustration that we all saw back in calculus:
+
+IMAGE
+
+## A Higher Dimensional Version
+
+We can do a similar local linearization for our $\large \vec{f}(\vec{x})$, and it looks like this:
+
+$$\large \vec{f}(\vec{x})\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})$$
+
+
+# The New Trace Determinant Plane
