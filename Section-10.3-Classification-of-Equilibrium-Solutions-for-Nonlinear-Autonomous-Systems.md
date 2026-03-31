@@ -35,5 +35,17 @@ We can do a similar local linearization for our $\large \vec{f}(\vec{x})$, and i
 
 $$\large \vec{f}(\vec{x})\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})$$
 
+This approximation is valid for $\large \vec{x}\approx\vec{a}$. The $\large J_{\vec{f}}$ here is a matrix called the <ins>Jacobian</ins> of $\large \vec{f}$:
 
+$$\large \vec{f}=\begin{bmatrix}
+P(x,y)\\
+Q(x,y)\\
+\end{bmatrix} \hspace{.5in} J_{\vec{f}}=\begin{bmatrix}
+\frac{\partial P}{\partial x} & \frac{\partial P}{\partial y}\\
+\frac{\partial Q}{\partial x} & \frac{\partial Q}{\partial y}\\
+\end{bmatrix}
+$$
+
+>[!NOTE]
+>The Jacobian matrix contains all the possible first order derivatives of $\large P$ and $\large Q$.
 # The New Trace Determinant Plane
