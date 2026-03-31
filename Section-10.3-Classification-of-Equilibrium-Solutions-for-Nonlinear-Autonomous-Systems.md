@@ -64,7 +64,7 @@ If $\large \vec{a}$ is an equilibrium solution, we have
 
 $$\large \vec{f}(\vec{a})=\vec{0}$$
 
-The local linearization at $\large \vec{a]$ of the right hand side of our system of DEs is:
+The local linearization at $\large \vec{a}$ of the right hand side of our system of DEs is:
 
 $$\large \begin{align}
 \vec{x}'&\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
