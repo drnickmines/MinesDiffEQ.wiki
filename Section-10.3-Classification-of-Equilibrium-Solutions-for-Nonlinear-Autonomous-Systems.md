@@ -69,12 +69,13 @@ The local linearization at $\large \vec{a}$ of the right hand side of our system
 $$\large \begin{align}
 \vec{x}'&\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
 &\approx J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
+\end{align}
 $$
 
 This leads us to the key idea of this section:
 
 >[!IMPORTANT]
-> Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vex{x}'=J\vec{x]$
+> Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vex{x}'=J\vec{x}$
 
 
 
