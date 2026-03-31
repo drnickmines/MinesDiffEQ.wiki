@@ -48,4 +48,34 @@ $$
 
 >[!NOTE]
 >The Jacobian matrix contains all the possible first order derivatives of $\large P$ and $\large Q$.
+
+Consider the nonlinear, autonomous system:
+
+The Jacobian for this system is:
+
+
+## Local Linearization Near an Equilibrium Solution
+
+Once again, our nonlinear system is:
+
+$$\large \vec{x}'=\vec{f}(\vec{x})$$
+
+If $\large \vec{a}$ is an equilibrium solution, we have 
+
+$$\large \vec{f}(\vec{a})=\vec{0}$$
+
+The local linearization at $\large \vec{a]$ of the right hand side of our system of DEs is:
+
+$$\large \begin{align}
+\vec{x}'&\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
+&\approx J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
+$$
+
+This leads us to the key idea of this section:
+
+>[!IMPORTANT]
+> Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vex{x}'=J\vec{x]$
+
+
+
 # The New Trace Determinant Plane
