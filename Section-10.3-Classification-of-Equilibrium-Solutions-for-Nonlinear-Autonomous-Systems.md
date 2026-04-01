@@ -73,7 +73,7 @@ $$\large \begin{align}
 \end{align}
 $$
 
-This leads us to the key idea of this section:
+This leads us to **the key idea of this section**:
 
 >[!IMPORTANT]
 > Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vec{x}'=J\vec{x}$
@@ -81,3 +81,7 @@ This leads us to the key idea of this section:
 
 
 # The New Trace Determinant Plane
+
+The key idea stated above gives us an approach:
+
+1. 
