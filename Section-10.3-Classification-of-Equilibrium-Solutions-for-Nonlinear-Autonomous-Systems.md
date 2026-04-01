@@ -92,7 +92,7 @@ The steps and the video illustrate everything we need about this technique with 
 >This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution. Since it is only an approximation, the borderline cases in the trace-determinant plane are cases where we cannot know the correct classification without more investigation.
 
 The border cases in question are:
-* If our technique suggests that our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
+* If our technique suggests our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
 * If our technique suggests we have a degenerate node (the case when $\large \tau^2=4\Delta$), we may have a node or a spiral.
 
 # Section Outcomes
@@ -101,4 +101,3 @@ I can:
 * Compute the Jacobian of a nonlinear autonomous system.
 * Classify equilibrium solutions for nonlinear autonomous systems using the Jacobian.
 * Correctly identify when an equilibrium solution cannot be classified using the Jacobian (the border cases).
-* 
