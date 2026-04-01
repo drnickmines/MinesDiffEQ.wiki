@@ -69,12 +69,36 @@ $$
 This leads us to **the key idea of this section**:
 
 >[!IMPORTANT]
-> Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vec{x}'=J\vec{x}$
+> Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vec{x}'=J\vec{x}$. In particular, the classification of the equilibrium of $\large \vec{x}'=J\vec{x}$ will match the classification of the equilibrium for the full, nonlinear system.
 
 
 
 # The New Trace Determinant Plane
 
-The key idea stated above gives us an approach:
+The key idea stated above gives us an approach for a nonlinear, autonomous system:
 
-1. 
+1. Find the equilibrium solutions
+2. Find the Jacobian
+3. Evaluate the Jacobian at one of the equilibrium solutions
+4. Use the trace-determinant place to classify the equilibrium solution of $\large \vec{x}'=J\vec{x}$
+
+Using the same nonlinear system as above, the video shows how we can classify the equilibrium solutions using the Jacobian:
+
+VIDEO
+
+The steps and the video illustrate everything we need about this technique with just one exception:
+
+>[!WARNING]
+>This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution. Since it is only an approximation, the borderline cases in the trace-determinant plane are cases where we cannot know the correct classification without more investigation.
+
+The border cases in question are:
+* If our technique suggests that our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
+* If our technique suggests we have a degenerate node (the case when $\large \tau^2=4\Delta$), we may have a node or a spiral.
+
+# Section Outcomes
+
+I can:
+* Compute the Jacobian of a nonlinear autonomous system.
+* Classify equilibrium solutions for nonlinear autonomous systems using the Jacobian.
+* Correctly identify when an equilibrium solution cannot be classified using the Jacobian (the border cases).
+* 
