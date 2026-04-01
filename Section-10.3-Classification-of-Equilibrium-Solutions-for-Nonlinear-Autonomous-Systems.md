@@ -56,18 +56,11 @@ The Jacobian for this system is:
 
 ## Local Linearization Near an Equilibrium Solution
 
-Once again, our nonlinear system is:
-
-$$\large \vec{x}'=\vec{f}(\vec{x})$$
-
-If $\large \vec{a}$ is an equilibrium solution, we have 
-
-$$\large \vec{f}(\vec{a})=\vec{0}$$
-
-The local linearization at an equilibrium solution $\large \vec{a}$ of our system of DEs is:
+Now, let's take our nonlinear system and apply the local linearization approximation at an equilibrium solution $\large \vec{a}$ (so we know $\large \vec{f}(\vec{a})=\vec{0}$):
 
 $$\large \begin{align}
-\vec{x}'&\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
+\vec{x}'&=\vec{f}(\vec{x})\\
+&\approx \vec{f}(\vec{a})+J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
 &=\vec{0} + J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
 &=J_{\vec{f}}(\vec{a})(\vec{x}-\vec{a})\\
 \end{align}
