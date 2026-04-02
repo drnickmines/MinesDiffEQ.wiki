@@ -89,16 +89,18 @@ VIDEO
 The steps and the video illustrate everything we need about this technique with just one exception:
 
 >[!WARNING]
->This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution. Since it is only an approximation, the borderline cases in the trace-determinant plane are cases where we cannot know the correct classification without more investigation.
+>This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution (the closer we are to the equilibrium, the more the solutions will behave like the linear system). For cases on borders in the trace-determinant plane, there is no way to be certain of the correct classification without more investigation.
 
 The border cases in question are:
 * If our technique suggests our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
 * If our technique suggests we have a degenerate node (the case when $\large \tau^2=4\Delta$), we may have a node or a spiral.
 
+The plots below illustrate the uncertain cases for linearizations of nonlinear systems.
+
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/a66b0ce9-2760-4530-9af4-7d510fec12fb" alt="trace det plane" width="400">
-<img src="https://github.com/user-attachments/assets/56cd5173-d542-4ee4-9998-0ba11bcfd58f" alt="trace det plane2" width="400">
+<img src="https://github.com/user-attachments/assets/a66b0ce9-2760-4530-9af4-7d510fec12fb" alt="trace det plane" width="500">
+<img src="https://github.com/user-attachments/assets/56cd5173-d542-4ee4-9998-0ba11bcfd58f" alt="trace det plane2" width="500">
 </div>
 
 # Section Outcomes
