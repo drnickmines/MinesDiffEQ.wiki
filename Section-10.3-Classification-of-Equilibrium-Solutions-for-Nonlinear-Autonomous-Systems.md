@@ -95,6 +95,12 @@ The border cases in question are:
 * If our technique suggests our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
 * If our technique suggests we have a degenerate node (the case when $\large \tau^2=4\Delta$), we may have a node or a spiral.
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/a66b0ce9-2760-4530-9af4-7d510fec12fb" alt="trace det plane" width="400">
+<img src="https://github.com/user-attachments/assets/56cd5173-d542-4ee4-9998-0ba11bcfd58f" alt="trace det plane2" width="400">
+</div>
+
 # Section Outcomes
 
 I can:
