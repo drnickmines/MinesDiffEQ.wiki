@@ -100,7 +100,7 @@ VIDEO
 The steps and the video illustrate everything we need about this technique with just one exception:
 
 >[!WARNING]
->This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution (the closer we are to the equilibrium, the more the solutions will behave like the linear system). For cases on borders in the trace-determinant plane, there is no way to be certain of the correct classification without more investigation.
+>This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution (the closer we are to the equilibrium, the more our system will behave like the linearization). For cases on borders in the trace-determinant plane, there is no way to be certain of the correct classification without more investigation.
 
 The border cases in question are:
 * If our technique suggests our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
