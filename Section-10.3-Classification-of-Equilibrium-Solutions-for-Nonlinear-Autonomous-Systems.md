@@ -91,7 +91,7 @@ The key idea stated above gives us an approach for a nonlinear, autonomous syste
 1. Find the equilibrium solutions
 2. Find the Jacobian
 3. Evaluate the Jacobian at one of the equilibrium solutions
-4. Use the trace-determinant place to classify the equilibrium solution of $\large \vec{x}'=J\vec{x}$
+4. Use the trace-determinant place to classify the equilibrium solution 
 
 Using the same nonlinear system as above, the video shows how we can classify the equilibrium solutions using the Jacobian:
 
@@ -113,6 +113,8 @@ The plots below illustrate the uncertain cases for linearizations of nonlinear s
 <img src="https://github.com/user-attachments/assets/a66b0ce9-2760-4530-9af4-7d510fec12fb" alt="trace det plane" width="425">
 <img src="https://github.com/user-attachments/assets/56cd5173-d542-4ee4-9998-0ba11bcfd58f" alt="trace det plane2" width="425">
 </div>
+
+For these boundary cases on homeworks and tests, we should report "unknown" for the classification of the equilibrium solution. 
 
 # Section Outcomes
 
