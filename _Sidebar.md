@@ -92,6 +92,8 @@
 
 [Section 10.2 Classification of Equil. Sol's for Linear Systems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-10.2-Classification-of-Equilibrium-Solutions-for-Linear-Systems)
 
+[Section 10.3 Classification of Equil. Sol's for Nonlinear Systems](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-10.3-Classification-of-Equilibrium-Solutions-for-Nonlinear-Autonomous-Systems)
+
 ### Applications
 
 # Review Material
