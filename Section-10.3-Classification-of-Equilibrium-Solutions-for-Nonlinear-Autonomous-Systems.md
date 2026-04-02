@@ -99,8 +99,8 @@ The plots below illustrate the uncertain cases for linearizations of nonlinear s
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/a66b0ce9-2760-4530-9af4-7d510fec12fb" alt="trace det plane" width="450">
-<img src="https://github.com/user-attachments/assets/56cd5173-d542-4ee4-9998-0ba11bcfd58f" alt="trace det plane2" width="450">
+<img src="https://github.com/user-attachments/assets/a66b0ce9-2760-4530-9af4-7d510fec12fb" alt="trace det plane" width="425">
+<img src="https://github.com/user-attachments/assets/56cd5173-d542-4ee4-9998-0ba11bcfd58f" alt="trace det plane2" width="425">
 </div>
 
 # Section Outcomes
