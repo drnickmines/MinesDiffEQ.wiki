@@ -80,7 +80,7 @@ $$
 This leads us to **the key idea of this section**:
 
 >[!IMPORTANT]
-> Near an equilibrium solution, a nonlinear system behaves like the linear system $\large \vec{x}'=J\vec{x}$. In particular, the classification of the equilibrium of $\large \vec{x}'=J\vec{x}$ will match (with a few exceptions outlined below) the classification of the equilibrium for the full, nonlinear system.
+> Near an equilibrium solution, a nonlinear system **behaves like the linear system $\large \vec{x}'=J\vec{x}$**. In particular, the classification of the equilibrium of $\large \vec{x}'=J\vec{x}$ will match (with a few exceptions outlined below) the classification of the equilibrium for the full, nonlinear system.
 
 
 
