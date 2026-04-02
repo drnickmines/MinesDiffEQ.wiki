@@ -51,8 +51,19 @@ $$
 
 Consider the nonlinear, autonomous system:
 
+$$\large \begin{align}
+x'&=x^2-3xy\\
+y'&=-xy^2+2y\\
+\end{align}
+$$
+
 The Jacobian for this system is:
 
+$$\large J_{\vec{f}}=\begin{bmatrix}
+2x-3y & -3x\\
+-y^2 & -2xy+2\\
+\end{bmatrix}
+$$
 
 ## Local Linearization Near an Equilibrium Solution
 
