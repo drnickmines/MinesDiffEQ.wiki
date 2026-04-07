@@ -124,7 +124,7 @@ Next, we find the Jacobian and use it to classify each of the equilibrium soluti
 VIDEO
 
 
-# Nice, but why do we want to classify these equilibrium solutions?
+# What do we do with these classifications?
 
 With the equilibrium solutions and their classification, we have a general idea of how the nonlinear system behaves. In the example from the video, we know that if we have ICs close to $\large (-2,-1)$, the solutions will be decaying oscillations approching $\large x=-2$ and $\large y=-1$. We can do a quick sketch of a phase portrait, knowing we have a saddle at $\large (2,1)$ and a stable spiral at $\large (-2,-1)$. 
 
