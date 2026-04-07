@@ -105,6 +105,8 @@ The plots below illustrate the uncertain cases for linearizations of nonlinear s
 
 For these boundary cases on homeworks and tests, we should report "unknown" for the classification of the equilibrium solution. 
 
+# An Example
+
 We will use the following example and run through the steps two videos:
 
 $$\large \begin{align}
