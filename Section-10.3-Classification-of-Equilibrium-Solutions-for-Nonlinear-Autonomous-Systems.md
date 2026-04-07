@@ -117,12 +117,14 @@ With the equilibrium solutions and their classification, we have a general idea 
 
 Here's the actual phase portrait for this system. Note that the $\large (0,0)$ equilibrium, which we could not classify but knew to be unstable, is definitely unstable as expected. Note the correct location and classification of the other two equilibrium solutions. 
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/e99dd870-df90-47e7-8b7f-7a49a40b915f" alt="nonlinearPhase" width="500">
+</div>
 
 # Section Outcomes
 
 I can:
-![nonlinearPhase1](https://github.com/user-attachments/assets/e99dd870-df90-47e7-8b7f-7a49a40b915f)
 
 * Compute the Jacobian of a nonlinear autonomous system.
 * Classify equilibrium solutions for nonlinear autonomous systems using the Jacobian.
