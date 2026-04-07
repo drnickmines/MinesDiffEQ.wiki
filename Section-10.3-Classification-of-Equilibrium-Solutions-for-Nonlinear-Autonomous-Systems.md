@@ -46,7 +46,7 @@ This approximation is valid for $\large x\approx a$. It is also known as the <in
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/9013246a-4cd1-4233-b724-04e6bb926f3f" alt="linearApprox" width="500">
+<img src="https://github.com/user-attachments/assets/9013246a-4cd1-4233-b724-04e6bb926f3f" alt="linearApprox" width="350">
 </div>
 
 ## A Higher Dimensional Version
