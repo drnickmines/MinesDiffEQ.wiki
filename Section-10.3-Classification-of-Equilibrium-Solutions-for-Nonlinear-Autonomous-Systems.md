@@ -7,9 +7,9 @@ Nonlinear systems are complicated things, often with many equilibrium solutions.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/3c4a99eb-a441-4404-bf27-5f117b8571d1" alt="nonlinearPhase" width="350">
-<img src="https://github.com/user-attachments/assets/8cadf354-7e7a-4a06-804b-2e836576e965" alt="nonlinearPhase" width="350">
-<img src="https://github.com/user-attachments/assets/9749baf2-a51a-414a-9b0d-20ef44bd735b" alt="nonlinearPhase" width="350">
+<img src="https://github.com/user-attachments/assets/3c4a99eb-a441-4404-bf27-5f117b8571d1" alt="nonlinearPhase" width="325">
+<img src="https://github.com/user-attachments/assets/8cadf354-7e7a-4a06-804b-2e836576e965" alt="nonlinearPhase" width="325">
+<img src="https://github.com/user-attachments/assets/9749baf2-a51a-414a-9b0d-20ef44bd735b" alt="nonlinearPhase" width="325">
 </div>
 
 
