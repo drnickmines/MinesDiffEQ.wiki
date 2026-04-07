@@ -7,12 +7,10 @@ Nonlinear systems are complicated things, often with many equilibrium solutions.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/3c4a99eb-a441-4404-bf27-5f117b8571d1" alt="nonlinearPhase" width="275">
-<img src="https://github.com/user-attachments/assets/8cadf354-7e7a-4a06-804b-2e836576e965" alt="nonlinearPhase" width="275">
-<img src="https://github.com/user-attachments/assets/9749baf2-a51a-414a-9b0d-20ef44bd735b" alt="nonlinearPhase" width="275">
+<img src="https://github.com/user-attachments/assets/7c90e870-d70d-4b8e-be72-9c945bc44c8d" alt="nonlinearPhase" width="275">
+<img src="https://github.com/user-attachments/assets/2af4198b-9782-46f8-ae24-c0b389c58c70" alt="nonlinearPhase" width="275">
+<img src="https://github.com/user-attachments/assets/ec6415e6-0290-426c-ba45-acd78af0e310" alt="nonlinearPhase" width="275">
 </div>
-
-
 
 
 Our goal of this section is to be able to find and classify the equilibrium solutions of nonlinear systems so that we can know how solutions will behave near each equilibrium solution. This will often allow us to answer questions such as:
