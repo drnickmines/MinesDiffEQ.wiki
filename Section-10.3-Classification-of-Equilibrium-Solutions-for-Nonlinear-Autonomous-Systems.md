@@ -44,7 +44,10 @@ $$\large f(x) \approx f(a)+f'(a)(x-a)$$
 
 This approximation is valid for $\large x\approx a$. It is also known as the <ins>tangent line approximation</ins> or the <ins>first degree Taylor polynomial</ins>. Here's an illustration that we all saw back in calculus:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/9013246a-4cd1-4233-b724-04e6bb926f3f" alt="linearApprox" width="500">
+</div>
 
 ## A Higher Dimensional Version
 
