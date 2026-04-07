@@ -24,7 +24,7 @@ y' &= Q(x,y)\\
 \end{align}
 $$
 
-Or, we may just write the above as a vector valued function:
+Or, we may just write the above as a vector function:
 
 $$\large \vec{x}'=\vec{f}(\vec{x})$$
 
