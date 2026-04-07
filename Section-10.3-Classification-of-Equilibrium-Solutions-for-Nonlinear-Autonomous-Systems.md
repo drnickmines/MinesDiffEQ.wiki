@@ -75,7 +75,7 @@ The key idea stated above gives us an approach for a nonlinear, autonomous syste
 3. Evaluate the Jacobian at one of the equilibrium solutions
 4. Use the trace-determinant place to classify the equilibrium solution 
 
-We will use the following example and run through the steps in a series of videos
+We will use the following example and run through the steps two videos:
 
 $$\large \begin{align}
 x'&=x^2-2xy\\
@@ -87,11 +87,7 @@ In the first video, we find the equilibrium solutions:
 
 VIDEO
 
-Next, we find the Jacobian
-
-VIDEO
-
-Using the Jacobian, we classify each of the equilibrium solutions:
+Next, we find the Jacobian and use it to classify each of the equilibrium solutions:
 
 VIDEO
 
