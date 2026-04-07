@@ -5,7 +5,15 @@ Now that we can find equilibrium solutions for nonlinear autonomous systems, and
 
 Nonlinear systems are complicated things, often with many equilibrium solutions. Here are some examples of phase portraits for nonlinear systems:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/3c4a99eb-a441-4404-bf27-5f117b8571d1" alt="nonlinearPhase" width="350">
+<img src="https://github.com/user-attachments/assets/8cadf354-7e7a-4a06-804b-2e836576e965" alt="nonlinearPhase" width="350">
+<img src="https://github.com/user-attachments/assets/9749baf2-a51a-414a-9b0d-20ef44bd735b" alt="nonlinearPhase" width="350">
+</div>
+
+
+
 
 Our goal of this section is to be able to find and classify the equilibrium solutions of nonlinear systems so that we can know how solutions will behave near each equilibrium solution. This will often allow us to answer questions such as:
 
