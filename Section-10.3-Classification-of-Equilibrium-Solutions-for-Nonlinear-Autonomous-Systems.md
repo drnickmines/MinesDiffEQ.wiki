@@ -75,23 +75,7 @@ The key idea stated above gives us an approach for a nonlinear, autonomous syste
 3. Evaluate the Jacobian at one of the equilibrium solutions
 4. Use the trace-determinant place to classify the equilibrium solution 
 
-We will use the following example and run through the steps two videos:
-
-$$\large \begin{align}
-x'&=x^2-2xy\\
-y'&=-xy^2+2y\\
-\end{align}
-$$
-
-In the first video, we find the equilibrium solutions:
-
-VIDEO
-
-Next, we find the Jacobian and use it to classify each of the equilibrium solutions:
-
-VIDEO
-
-The steps and the video illustrate everything we need about this technique with just one exception:
+The steps include everything we need about this technique with just one exception:
 
 >[!WARNING]
 >This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution (the closer we are to the equilibrium, the more our system will behave like the linearization). For cases on borders in the trace-determinant plane, there is no way to be certain of the correct classification without more investigation.
@@ -110,9 +94,30 @@ The plots below illustrate the uncertain cases for linearizations of nonlinear s
 
 For these boundary cases on homeworks and tests, we should report "unknown" for the classification of the equilibrium solution. 
 
+We will use the following example and run through the steps two videos:
+
+$$\large \begin{align}
+x'&=x^2-2xy\\
+y'&=-xy^2+2y\\
+\end{align}
+$$
+
+In the first video, we find the equilibrium solutions:
+
+VIDEO
+
+Next, we find the Jacobian and use it to classify each of the equilibrium solutions:
+
+VIDEO
+
+
 # Nice, but why do we want to classify these equilibrium solutions?
 
-With the equilibrium solutions and their classification, we have a general idea of how the nonlinear system behaves. 
+With the equilibrium solutions and their classification, we have a general idea of how the nonlinear system behaves. In the example from the video, we know that if we have ICs close to $\large (-2,-1)$, the solutions will be decaying oscillations approching $\large x=-2$ and $\large y=-1$. We can do a quick sketch of a phase portrait, knowing we have a saddle at $\large (2,1)$ and a stable spiral at $\large (-2,-1)$. 
+
+Here's the actual phase portrait for this system. Note that the $\large (0,0)$ equilibrium, which we could not classify but knew to be unstable, is definitely unstable as expected. Note the correct location and classification of the other two equilibrium solutions. 
+
+IMAGE
 
 # Section Outcomes
 
