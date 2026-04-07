@@ -80,7 +80,7 @@ The steps include everything we need about this technique with just one exceptio
 >[!WARNING]
 >This technique is based on an approximation: the nonlinear system behaves *approximately* like the linear system $\large \vec{x}'=J\vec{x}$ near an equilibrium solution (the closer we are to the equilibrium, the more our system will behave like the linearization). For cases on borders in the trace-determinant plane, there is no way to be certain of the correct classification without more investigation.
 
-The border cases in question are:
+Two of the border cases in question are:
 * If our technique suggests our nonlinear system has a center, we actually may have an unstable spiral or a stable spiral. 
 * If our technique suggests we have a degenerate node (the case when $\large \tau^2=4\Delta$), we may have a node or a spiral.
 
@@ -122,6 +122,8 @@ IMAGE
 # Section Outcomes
 
 I can:
+![nonlinearPhase1](https://github.com/user-attachments/assets/e99dd870-df90-47e7-8b7f-7a49a40b915f)
+
 * Compute the Jacobian of a nonlinear autonomous system.
 * Classify equilibrium solutions for nonlinear autonomous systems using the Jacobian.
 * Correctly identify when an equilibrium solution cannot be classified using the Jacobian (the border cases).
