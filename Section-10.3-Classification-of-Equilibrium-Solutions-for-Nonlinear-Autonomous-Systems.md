@@ -3,6 +3,17 @@ Now that we can find equilibrium solutions for nonlinear autonomous systems, and
 >[!IMPORTANT]
 >Since we typically can't *solve* nonlinear systems, the techniques of this section are essential for understanding how nonlinear systems behave.
 
+Nonlinear systems are complicated things, often with many equilibrium solutions. Here are some examples of phase portraits for nonlinear systems:
+
+IMAGE
+
+Our goal of this section is to be able to find and classify the equilibrium solutions of nonlinear systems so that we can know how solutions will behave near each equilibrium solution. This will often allow us to answer questions such as:
+
+* Do the solutions stay bounded or go to infinity?
+* Do the solutions oscillate?
+* Do solutions asymptotically approach certain values?
+* How do these behaviors depend on initial conditions?
+
 # The Jacobian
 
 Our general nonlinear, autonomous system of two DEs is:
