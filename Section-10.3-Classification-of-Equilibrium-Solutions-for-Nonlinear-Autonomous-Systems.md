@@ -49,22 +49,6 @@ $$
 >[!NOTE]
 >The Jacobian matrix contains all the possible first order derivatives of $\large P$ and $\large Q$.
 
-Consider the nonlinear, autonomous system:
-
-$$\large \begin{align}
-x'&=x^2-3xy\\
-y'&=-xy^2+2y\\
-\end{align}
-$$
-
-The Jacobian for this system is:
-
-$$\large J_{\vec{f}}=\begin{bmatrix}
-2x-3y & -3x\\
--y^2 & -2xy+2\\
-\end{bmatrix}
-$$
-
 ## Local Linearization Near an Equilibrium Solution
 
 Now, let's take our nonlinear system and apply the local linearization approximation at an equilibrium solution $\large \vec{a}$ (so we know $\large \vec{f}(\vec{a})=\vec{0}$):
@@ -82,8 +66,6 @@ This leads us to **the key idea of this section**:
 >[!IMPORTANT]
 > Near an equilibrium solution, a nonlinear system **behaves like the linear system $\large \vec{x}'=J\vec{x}$**. In particular, the classification of the equilibrium of $\large \vec{x}'=J\vec{x}$ will match (with a few exceptions outlined below) the classification of the equilibrium for the full, nonlinear system.
 
-
-
 # The New Trace Determinant Plane
 
 The key idea stated above gives us an approach for a nonlinear, autonomous system:
@@ -93,7 +75,23 @@ The key idea stated above gives us an approach for a nonlinear, autonomous syste
 3. Evaluate the Jacobian at one of the equilibrium solutions
 4. Use the trace-determinant place to classify the equilibrium solution 
 
-Using the same nonlinear system as above, the video shows how we can classify the equilibrium solutions using the Jacobian:
+We will use the following example and run through the steps in a series of videos
+
+$$\large \begin{align}
+x'&=x^2-2xy\\
+y'&=-xy^2+2y\\
+\end{align}
+$$
+
+In the first video, we find the equilibrium solutions:
+
+VIDEO
+
+Next, we find the Jacobian
+
+VIDEO
+
+Using the Jacobian, we classify each of the equilibrium solutions:
 
 VIDEO
 
@@ -115,6 +113,10 @@ The plots below illustrate the uncertain cases for linearizations of nonlinear s
 </div>
 
 For these boundary cases on homeworks and tests, we should report "unknown" for the classification of the equilibrium solution. 
+
+# Nice, but why do we want to classify these equilibrium solutions?
+
+With the equilibrium solutions and their classification, we have a general idea of how the nonlinear system behaves. 
 
 # Section Outcomes
 
