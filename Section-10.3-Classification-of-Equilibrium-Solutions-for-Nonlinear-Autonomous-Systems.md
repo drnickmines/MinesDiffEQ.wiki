@@ -127,9 +127,9 @@ $$
 In the first video, we find the equilibrium solutions:
 
 <div align="center">
-      <a href="https://youtu.be/rG2zizFz-dQ">
+      <a href="https://youtu.be/AoXgERwR1Cc">
      <img 
-      src="https://img.youtube.com/vi/rG2zizFz-dQ/0.jpg" 
+      src="https://img.youtube.com/vi/AoXgERwR1Cc/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
