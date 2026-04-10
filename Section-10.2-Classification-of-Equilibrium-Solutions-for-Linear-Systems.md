@@ -103,7 +103,14 @@ The diagram takes a small bit of getting used to. Here's how to use it efficient
 
 In the video, we see how to quickly use the trace-determinant place to classify the $\large \left< 0, 0 \right>$ equilibrium solution of a linear system of DEs. 
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/iz99ah34Eg4">
+     <img 
+      src="https://img.youtube.com/vi/iz99ah34Eg4/0.jpg" 
+      alt="trace determinant plane" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Section Outcomes
 
