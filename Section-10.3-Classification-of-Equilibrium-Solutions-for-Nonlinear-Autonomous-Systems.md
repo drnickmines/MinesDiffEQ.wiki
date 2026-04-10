@@ -126,11 +126,25 @@ $$
 
 In the first video, we find the equilibrium solutions:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/rG2zizFz-dQ">
+     <img 
+      src="https://img.youtube.com/vi/rG2zizFz-dQ/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Next, we find the Jacobian and use it to classify each of the equilibrium solutions:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/rG2zizFz-dQ">
+     <img 
+      src="https://img.youtube.com/vi/rG2zizFz-dQ/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 
 # What do we do with these classifications?
