@@ -53,7 +53,7 @@ $$\large x'(t)=\alpha x(t)-\beta x(t)y(t)$$
 
 We now have two terms - one positive and one negative (and the negative term is nonlinear!). If $\large y(t)$ is large, the negative term might be larger in magnitude than the growth term, and the overall rate of change of the rabbit population may be negative. On the other hand, if there aren't many foxes, the $\large x'(t)$ growth term will remain positive.
 
-## A Second Equation
+## The Full Model
 
 We have an equation for rabbits; let's add one for the foxes. This is the final predator-prey model.
 
