@@ -70,8 +70,8 @@ Look at the fox equation; it also has one positive and one negative term. But th
 Now that we have a model, we should analyze it. Let's pick parameters and work on the following specific predator-prey model:
 
 $$\large \begin{align}
-x'(t) & = \alpha x(t)-\beta x(t)y(t)\\
-y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
+x'(t) & = 3x(t)-2x(t)y(t)\\
+y'(t) & = -5y(t)+3x(t)y(t)\\
 \end{align}
 $$
 
