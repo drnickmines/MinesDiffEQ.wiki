@@ -21,12 +21,12 @@ We saw populations before back in Chapter 3, but that was for a single species (
 
 <sub>
 <strong>Figure.</strong>
-Animation from Wikipedia Commons:
+Images from Wikipedia Commons:
 <a href="https://commons.wikimedia.org/wiki/File:Bunny_rabbit_at_Alligator_Bay,_Beauvoir,_France.jpg">
 Bunny
 </a>
 (left) and
-<a href="https://commons.wikimedia.org/wiki/File:Red_Fox_Portrait.png"
+<a href="https://commons.wikimedia.org/wiki/File:Red_Fox_Portrait.png">
 Red Fox
 </a>
 (right).
