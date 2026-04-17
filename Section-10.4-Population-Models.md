@@ -67,7 +67,7 @@ Look at the fox equation; it also has one positive and one negative term. But th
 
 ## Analysis
 
-Now that we have a model, we should analyze it. Let's pick parameters and work on the following specific predator-prey model:
+Now that we have a model, we should analyze it. Let's work on the following specific predator-prey model:
 
 $$\large \begin{align}
 x'(t) & = 3x(t)-2x(t)y(t)\\
