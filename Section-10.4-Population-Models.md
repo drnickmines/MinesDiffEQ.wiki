@@ -109,7 +109,7 @@ $$
 
 <p>&nbsp;</p>
 
-In this system, both species do well on their own (positive growth rates) but are slowed down by the other species. This is an example of a competition model.
+>In this system, both species do well on their own (positive growth rates) but are slowed down by the other species. This is an example of a competition model.
 
 <p>&nbsp;</p>
 </details>
@@ -117,8 +117,8 @@ In this system, both species do well on their own (positive growth rates) but ar
 What dynamics are modeled with the following system?
 
 $$\large \begin{align}
-x'(t) & = -\alpha x(t)+\beta x(t)y(t)\\
-y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
+x'(t) & = -4x(t)+2x(t)y(t)\\
+y'(t) & = -3y(t)+5x(t)y(t)\\
 \end{align}
 $$
 
@@ -127,7 +127,7 @@ $$
 
 <p>&nbsp;</p>
 
-In this system, neither species does well on its own (negative growth rates), but each species is helped by the other. This is mutual symbiosis.
+>In this system, neither species does well on its own (negative growth rates), but each species is helped by the other. This is mutual symbiosis.
 
 <p>&nbsp;</p>
 </details>
