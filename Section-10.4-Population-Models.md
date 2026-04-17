@@ -89,6 +89,8 @@ With predator-prey models, one of equilibrium solutions cannot be classified wit
 
 # Variations on Predator-Prey
 
+## Other Population Behaviors
+
 The predator-prey system is a type of population model known as a <ins>Lotka-Volterra</ins> model. By simply changing signs in the model, we can model other population dynamics such as symbiosis (mutualism or parasitism) or competition.
 
 Think about the signs and their impact on species growth rates, and answer the following questions:
@@ -96,10 +98,21 @@ Think about the signs and their impact on species growth rates, and answer the f
 What dynamics are modeled with the following system?
 
 $$\large \begin{align}
-x'(t) & = \alpha x(t)-\beta x(t)y(t)\\
-y'(t) & = \lambda y(t)-\gamma x(t)y(t)\\
+x'(t) & = 6x(t)-2x(t)y(t)\\
+y'(t) & = 3y(t)-x(t)y(t)\\
 \end{align}
 $$
+
+<details>
+  <summary>Click to see the answers</summary>
+
+
+<p>&nbsp;</p>
+
+In this system, both species do well on their own (positive growth rates) but are slowed down by the other species. This is an example of a competition model.
+
+<p>&nbsp;</p>
+</details>
 
 What dynamics are modeled with the following system?
 
@@ -109,4 +122,24 @@ y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
 \end{align}
 $$
 
+<details>
+  <summary>Click to see the answers</summary>
 
+<p>&nbsp;</p>
+
+In this system, neither species does well on its own (negative growth rates), but each species is helped by the other. This is mutual symbiosis.
+
+<p>&nbsp;</p>
+</details>
+
+## Logistic Growth
+
+
+
+
+# Section Outcomes
+
+I can:
+* Correctly identify a population model (predator-prey, competition, symbiosis, etc.).
+* Analyze a population model: find equilibrium solutions, classify them, and interpret the results in terms of the populations.
+* Sketch/interpret a phase portrait for a population model. 
