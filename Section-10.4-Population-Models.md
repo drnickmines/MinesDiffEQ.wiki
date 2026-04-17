@@ -4,6 +4,37 @@ Now that we can find and classify equilibrium solutions for nonlinear autonomous
 
 We saw populations before back in Chapter 3, but that was for a single species (a single dependent variable and a single DE). We can now look at *interactive species*. Consider an ecosystem with foxes and rabbits. We'll let $\large x(t)$ represent the number of rabbits at time $\large t$, and $\large y(t)$ will be the number of foxes.
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="[h](https://github.com/user-attachments/assets/79e4bd7f-0921-43d1-9e90-6e0fd9f4de23)"
+           alt="Bunny"
+           width="300">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/a080e41e-ad52-4fbc-a22d-66238b4e3c70"
+           alt="Fox"
+           width="300">
+    </td>
+  </tr>
+</table>
+
+<sub>
+<strong>Figure.</strong>
+Animation from Wikipedia Commons:
+<a href="https://commons.wikimedia.org/wiki/File:Bunny_rabbit_at_Alligator_Bay,_Beauvoir,_France.jpg">
+Bunny
+</a>
+(left) and
+<a href="https://commons.wikimedia.org/wiki/File:Red_Fox_Portrait.png"
+Red Fox
+</a>
+(right).
+</sub>
+
+<br>
+<br>
+
 IMAGES
 
 We will build this model one step at a time and then analyze it.
