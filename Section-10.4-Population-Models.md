@@ -134,7 +134,19 @@ $$
 
 ## Logistic Growth
 
+With a single population in Chapter 1, we started with exponential growth but then added a carrying capacity to have *logistic growth*:
 
+$$\large y'(t) = ky\left(1-\frac{y}{C}\right)$$
+
+This is a more realistic population model since it doesn't grow to $\large \infty$. We can make a similar modification to our population models. Perhaps the rabbits in our predator-prey model face ecological constraints. We could add a carrying capacity to that population:
+
+$$\large \begin{align}
+x'(t) & = \alpha x(t)\left(1-\frac{x(t)}{C}\right)-\beta x(t)y(t)\\
+y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
+\end{align}
+$$
+
+The analysis is the same: find and classify the equilibrium solutions. But the model is more realistic and useful. We may see logistic terms in our HW and/or test problems.
 
 
 # Section Outcomes
