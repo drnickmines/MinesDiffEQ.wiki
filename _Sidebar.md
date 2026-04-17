@@ -96,6 +96,8 @@
 
 ### Applications
 
+[Section 10.4, Part 1, Population Models](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-10.4-Population-Models)
+
 # Review Material
 
 ### Algebra
