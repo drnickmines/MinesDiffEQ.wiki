@@ -147,7 +147,7 @@ $$
 
 With a single population in Chapter 1, we started with exponential growth but then added a carrying capacity to have *logistic growth*:
 
-$$\large y'(t) = ky\left(1-\frac{y}{C}\right)$$
+$$\large y'(t) = ky(t)\left(1-\frac{y(t)}{C}\right)$$
 
 This is a more realistic population model since it doesn't grow to $\large \infty$. We can make a similar modification to our population models. Perhaps the rabbits in our predator-prey model face ecological constraints. We could add a carrying capacity to that population:
 
