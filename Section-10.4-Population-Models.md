@@ -86,6 +86,17 @@ With predator-prey models, one of the equilibrium solutions cannot be classified
 <img src="https://github.com/user-attachments/assets/f4f6ce33-1cb7-4e0c-940e-f5430d84b5ec" alt="PredatorPreyGif" width="800">
 </div>
 
+Look at the solutions above. Explain why this periodic behavior makes sense.
+
+<details>
+  <summary>Click to see the answer</summary>
+
+<p>&nbsp;</p>
+
+>When there are a lot of rabbits, the foxes feast, and their population grows. This causes the rabbit population to die off. When the rabbits die off, the foxes have no food, so their population decreases. Once the fox population is low, the rabbit population is able to grow, and we are back where we started!
+
+<p>&nbsp;</p>
+</details>
 
 # Variations on Predator-Prey
 
@@ -104,7 +115,7 @@ y'(t) & = 3y(t)-x(t)y(t)\\
 $$
 
 <details>
-  <summary>Click to see the answers</summary>
+  <summary>Click to see the answer</summary>
 
 
 <p>&nbsp;</p>
@@ -123,7 +134,7 @@ y'(t) & = -3y(t)+5x(t)y(t)\\
 $$
 
 <details>
-  <summary>Click to see the answers</summary>
+  <summary>Click to see the answer</summary>
 
 <p>&nbsp;</p>
 
