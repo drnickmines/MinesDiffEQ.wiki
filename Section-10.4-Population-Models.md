@@ -4,10 +4,76 @@ Now that we can find and classify equilibrium solutions for nonlinear autonomous
 
 We saw populations before back in Chapter 3, but that was for a single species (a single dependent variable and a single DE). We can now look at *interactive species*. Consider an ecosystem with foxes and rabbits. We'll let $\large x(t)$ represent the number of rabbits at time $\large t$, and $\large y(t)$ will be the number of foxes.
 
-We use the following model to show the interactions of these two species:
+IMAGES
+
+We will build this model one step at a time and then analyze it.
+
+## Just Rabbits
+
+If we have only rabbits, we expect them to multiply like rabbits! So we start with simple exponential growth:
+
+$$\large x'(t)=\alpha x(t)$$
+
+We know from chapters two and three that this population will grow exponentially. 
+
+## Add Foxes
+
+Now, if we add foxes to the mix, some percentange of interactions between rabbits and foxes will lead to fewer rabbits. We typically model population interactions with a product:
+
+$$\large x'(t)=\alpha x(t)-\beta x(t)y(t)$$
+
+We now have two terms - one positive and one negative (and the negative term is nonlinear!). If $\large y(t)$ is large, the negative term might be larger in magnitude than the growth term, and the overall rate of change of the rabbit population may be negative. On the other hand, if there aren't many foxes, the $\large x'(t)$ growth term will remain positive.
+
+## A Second Equation
+
+We have an equation for rabbits; let's add one for the foxes. This is the final predator-prey model.
 
 $$\large \begin{align}
 x'(t) & = \alpha x(t)-\beta x(t)y(t)\\
 y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
 \end{align}
 $$
+
+Look at the fox equation; it also has one positive and one negative term. But the signs are reversed. If there are no rabbits, the foxes have no food. They eat grass and die. We see that if $\large x(t)$ is small, the growth rate of the foxes will be negative. On the other hand, if there are a lot of rabbits, $\large y'(t)$ will be positive overall, and the fox population will thrive.
+
+## Analysis
+
+Now that we have a model, we should analyze it. Let's pick parameters and work on the following specific predator-prey model:
+
+$$\large \begin{align}
+x'(t) & = \alpha x(t)-\beta x(t)y(t)\\
+y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
+\end{align}
+$$
+
+In the following video, we take the customary steps to analyze a nonlinear system (find and classify the equilibrium solutions):
+
+VIDEO
+
+With predator-prey models, one of equilibrium solutions cannot be classified with a Jacobian. From the phase portrait, however, we can see that the equilibrium is a center. Here is the phase portrait as well as solutions vs. time for a particular set of initial conditions:
+
+IMAGE/GIF
+
+# Variations on Predator-Prey
+
+The predator-prey system is a type of population model known as a <ins>Lotka-Volterra</ins> model. By simply changing signs in the model, we can model other population dynamics such as symbiosis (mutualism or parasitism) or competition.
+
+Think about the signs and their impact on species growth rates, and answer the following questions:
+
+What dynamics are modeled with the following system?
+
+$$\large \begin{align}
+x'(t) & = \alpha x(t)-\beta x(t)y(t)\\
+y'(t) & = \lambda y(t)-\gamma x(t)y(t)\\
+\end{align}
+$$
+
+What dynamics are modeled with the following system?
+
+$$\large \begin{align}
+x'(t) & = -\alpha x(t)+\beta x(t)y(t)\\
+y'(t) & = -\lambda y(t)+\gamma x(t)y(t)\\
+\end{align}
+$$
+
+
