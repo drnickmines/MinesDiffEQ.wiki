@@ -35,8 +35,6 @@ Red Fox
 <br>
 <br>
 
-IMAGES
-
 We will build this model one step at a time and then analyze it.
 
 ## Just Rabbits
@@ -83,7 +81,11 @@ VIDEO
 
 With predator-prey models, one of equilibrium solutions cannot be classified with a Jacobian. From the phase portrait, however, we can see that the equilibrium is a center. Here is the phase portrait as well as solutions vs. time for a particular set of initial conditions:
 
-IMAGE/GIF
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/f4f6ce33-1cb7-4e0c-940e-f5430d84b5ec" alt="PredatorPreyGif" width="800">
+</div>
+
 
 # Variations on Predator-Prey
 
