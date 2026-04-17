@@ -7,7 +7,7 @@ We saw populations before back in Chapter 3, but that was for a single species (
 <table align="center">
   <tr>
     <td align="center">
-      <img src="[h](https://github.com/user-attachments/assets/79e4bd7f-0921-43d1-9e90-6e0fd9f4de23)"
+      <img src="https://github.com/user-attachments/assets/79e4bd7f-0921-43d1-9e90-6e0fd9f4de23"
            alt="Bunny"
            width="300">
     </td>
