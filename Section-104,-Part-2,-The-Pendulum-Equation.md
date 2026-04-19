@@ -1,0 +1,22 @@
+Our second nonlinear application will be the pendulum. This is a simple mechanical system that turns out to be fairly complex mathematically. Our set up is shown in the free body diagram:
+
+IMAGE
+
+Newton's Second Law applied to this diagram leads to the pendulum equation:
+
+$$\large \theta''(t)+\frac{g}{L}\sin(\theta(t))=0$$
+
+The equation looks pretty simple, but that $\large \sin(\theta))$ term is nonlinear. This is actually a very difficult equation to solve. We can't solve it with any of our MATH225 techniques! There are some more advanced techniques we can use, but even those only give us the solution in terms of an integral we can't integrate!
+
+Even without the solution, though, we can still use the techniques we've learned to explore the dynamics of the pendulum.
+
+# Get a System
+
+The first thing we want to do is turn this DE into a system. See [Section 8.1](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.1-Systems-of-linear-DEs) for a reminder on how we do this. We get the following system:
+
+$$\large \begin{align}
+\theta'(t) &= v(t)\\
+v'(t) &= -\frac{g}{L}\sin(\theta(t))\\ 
+\end{align}
+$$
+
