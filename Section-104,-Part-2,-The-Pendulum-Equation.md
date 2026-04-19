@@ -15,8 +15,27 @@ Even without the solution, though, we can still use the techniques we've learned
 The first thing we want to do is turn this DE into a system. See [Section 8.1](https://github.com/drnickmines/MinesDiffEQ/wiki/Section-8.1-Systems-of-linear-DEs) for a reminder on how we do this. We get the following system:
 
 $$\large \begin{align}
-\theta'(t) &= v(t)\\
-v'(t) &= -\frac{g}{L}\sin(\theta(t))\\ 
+\theta'(t) &= \omega(t)\\
+\omega'(t) &= -\frac{g}{L}\sin(\theta(t))\\ 
 \end{align}
 $$
+
+Our dependent variables are angle $\large \theta$ and angular velocity $\large \omega$.
+
+# Find and Classify Equilibrium Solutions
+
+Now that we have our system, we will do the analysis we've learned in Chapter 10. Finding the equilibrium solutions is relatively straightforward. They are $\large \left<0,\pm n\pi\right>$ for any integer $\large n$.
+
+The Jacobian is:
+
+$$\large J = \begin{bmatrix}
+0 & 1\\
+-\frac{g}{L}\cos(\theta) & 0 \\
+\end{bmatrix}
+$$
+
+
+# Phase portraits
+
+# Adding friction
 
