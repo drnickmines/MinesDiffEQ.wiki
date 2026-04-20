@@ -34,35 +34,59 @@ $$\large J = \begin{bmatrix}
 \end{bmatrix}
 $$
 
+We will classify these equilibrium solutions in class, and we will see that for $\large n$ even, we get a stable equilibrium. For $\large n$ odd, we get an unstable equilibrium (a saddle). 
 
 # Phase portraits
+
+We can see the stable and unstable equilibria here in the phase portraits. In the animations below, we see the phase portrait for the pendulum and how to interpret it in terms of the actual physical system. First, we have a trajectory that is periodic:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/97b7ba91-3f42-4836-b6dc-d3551aa60f12" alt="PendyGIF" width="800">
 </div>
 
+If we start with more angular velocity, the pendulum just spins around forever. Here's what that looks like in the phase portrait:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/b2902a54-d5d7-47c4-855a-2512b940c09d" alt="PendyGIF2" width="800">
 </div>
 
-
-
 # Adding friction
 
+Our model to this point is an idealized model with no friction. If we add friction proportional to the angular velocity, the equation becomes $$\large \theta''(t)+\beta \theta'(t) +\frac{g}{L}\sin(\theta(t))=0$$. As a system, this is
 
+$$\large \begin{align}
+\theta'(t) &= \omega(t)\\
+\omega'(t) &= -\frac{g}{L}\sin(\theta(t))-\beta\omega(t)\\ 
+\end{align}
+$$
+
+The Jacobian for this system is:
+
+$$\large J = \begin{bmatrix}
+0 & 1\\
+-\frac{g}{L}\cos(\theta) & -\beta \\
+\end{bmatrix}
+$$
+
+We will do the analysis in class and will see that we still have a series of stable and unstable equilibrium solutions. The stable solutions are now spirals, though.
+
+The animation below is for a low level of damping:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/589eb86b-ee53-486b-986c-8b97224dfa20" alt="PendyGIF3" width="800">
 </div>
 
+Here, we increase the damping a bit:
+
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/c89eb409-d476-4a09-8af6-60c2c3d46c6a" alt="PendyGIF4" width="800">
 </div>
+
+And, finally, pretty high damping:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
