@@ -6,7 +6,7 @@ Newton's Second Law applied to this diagram leads to the pendulum equation:
 
 $$\large \theta''(t)+\frac{g}{L}\sin(\theta(t))=0$$
 
-The equation looks pretty simple, but that $\large \sin(\theta))$ term is nonlinear. This is actually a very difficult equation to solve. We can't solve it with any of our MATH225 techniques! There are some more advanced techniques we can use, but even those only give us the solution in terms of an integral we can't integrate!
+The equation looks pretty simple, but that $\large \sin(\theta)$ term is nonlinear. This is actually a very difficult equation to solve. We can't solve it with any of our MATH225 techniques! There are some more advanced techniques we can use, but even those only give us the solution in terms of an integral we can't integrate!
 
 Even without the solution, though, we can still use the techniques we've learned to explore the dynamics of the pendulum.
 
