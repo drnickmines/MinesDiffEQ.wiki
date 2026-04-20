@@ -1,6 +1,11 @@
 Our second nonlinear application will be the pendulum. This is a simple mechanical system that turns out to be fairly complex mathematically. Our set up is shown in the free body diagram:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7323f08c-91b4-4980-8084-39c8cbf8100b" alt="PendyFreeBody" width="300">
+</div>
+
+
 
 Newton's Second Law applied to this diagram leads to the pendulum equation:
 
