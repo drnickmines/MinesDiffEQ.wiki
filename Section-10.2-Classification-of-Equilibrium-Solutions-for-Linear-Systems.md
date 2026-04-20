@@ -42,7 +42,7 @@ Here we see the phase portrait for an unstable node on the left and a stable nod
 
 ## Saddles
 
-If both eigenvalues are real, one is positive and one is negative, the equilibrium is known as a <ins>saddle</ins>. A saddle is unstable. Here we see the phase portrait for a saddle:
+If both eigenvalues are real with one positive and one negative, the equilibrium is known as a <ins>saddle</ins>. A saddle is unstable. Here we see the phase portrait for a saddle:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
