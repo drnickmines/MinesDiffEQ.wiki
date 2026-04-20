@@ -93,3 +93,8 @@ And, finally, pretty high damping:
 <img src="https://github.com/user-attachments/assets/36a9f899-d08e-4863-a8af-c95e86f76a64" alt="PendyGIF5" width="800">
 </div>
 
+# Section Outcomes
+
+I can:
+* Find the classify the equilibrium solutions for the pendulum equation.
+* Interpret pendulum phase portraits.
