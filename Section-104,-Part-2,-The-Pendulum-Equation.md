@@ -37,5 +37,12 @@ $$
 
 # Phase portraits
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/97b7ba91-3f42-4836-b6dc-d3551aa60f12" alt="PendyGIF" width="800">
+</div>
+
+
+
 # Adding friction
 
