@@ -43,6 +43,11 @@ $$
 </div>
 
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b2902a54-d5d7-47c4-855a-2512b940c09d" alt="PendyGIF2" width="800">
+</div>
+
+
 
 # Adding friction
-
