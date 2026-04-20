@@ -51,3 +51,21 @@ $$
 
 
 # Adding friction
+
+
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/589eb86b-ee53-486b-986c-8b97224dfa20" alt="PendyGIF3" width="800">
+</div>
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/c89eb409-d476-4a09-8af6-60c2c3d46c6a" alt="PendyGIF4" width="800">
+</div>
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/36a9f899-d08e-4863-a8af-c95e86f76a64" alt="PendyGIF5" width="800">
+</div>
+
