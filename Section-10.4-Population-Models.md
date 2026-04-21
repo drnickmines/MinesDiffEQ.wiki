@@ -77,7 +77,14 @@ $$
 
 In the following video, we take the customary steps to analyze a nonlinear system (find and classify the equilibrium solutions):
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/4A_WPReEGbI">
+     <img 
+      src="https://img.youtube.com/vi/4A_WPReEGbI/0.jpg" 
+      alt="Predator Prey" 
+      style="width:100%;">
+      </a>
+    </div>
 
 With predator-prey models, one of the equilibrium solutions cannot be classified with a Jacobian. From the phase portrait, however, we can see that the equilibrium is a center. Here is the phase portrait as well as solutions vs. time for a particular set of initial conditions:
 
