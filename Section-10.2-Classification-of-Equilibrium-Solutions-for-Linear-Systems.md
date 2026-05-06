@@ -69,7 +69,7 @@ If the eigenalues are strictly complex $\large \lambda_{1,2}=\pm \beta i$ (the r
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/13948742-f91c-4149-9c75-96c943020a21" alt="center" width="400">
+<img src="https://github.com/user-attachments/assets/13948742-f91c-4149-9c75-96c943020a21" alt="center" width="500">
 </div>
 
 # The Trace-Determinant Plane
@@ -107,7 +107,7 @@ In the video, we see how to quickly use the trace-determinant place to classify 
      <img 
       src="https://img.youtube.com/vi/iz99ah34Eg4/0.jpg" 
       alt="trace determinant plane" 
-      style="width:30%;">
+      style="width:100%;">
       </a>
     </div>
 
