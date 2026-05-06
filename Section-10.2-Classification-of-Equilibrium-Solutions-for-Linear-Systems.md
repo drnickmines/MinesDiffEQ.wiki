@@ -108,7 +108,7 @@ In the video, we see how to quickly use the trace-determinant place to classify 
      <img 
       src="https://github.com/user-attachments/assets/b7c4354c-0b05-482a-aed1-67ba2def5f00" 
       alt="trace determinant plane" 
-      style="width:50%;">
+      style="width:30%;">
       </a>
     </div>
 
