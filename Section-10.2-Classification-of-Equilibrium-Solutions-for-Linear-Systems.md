@@ -84,7 +84,7 @@ The diagram below, known as the *trace-determinant* plane, is our map to quick c
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/b7c4354c-0b05-482a-aed1-67ba2def5f00" width="600">
+<img src="https://github.com/user-attachments/assets/b7c4354c-0b05-482a-aed1-67ba2def5f00" width="700">
 
 </div>
 
