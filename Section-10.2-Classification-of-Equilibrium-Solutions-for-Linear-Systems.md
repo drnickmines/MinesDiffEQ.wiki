@@ -84,9 +84,8 @@ The diagram below, known as the *trace-determinant* plane, is our map to quick c
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/5d9dc684-502a-421e-89d4-b4b62188ee23" alt="trace-determinant plane" width="600">
+<img src="https://github.com/user-attachments/assets/b7c4354c-0b05-482a-aed1-67ba2def5f00" width="600">
 
-<sup><sup>Image from: https://commons.wikimedia.org/wiki/File:Stability_Diagram.png</sub></sub>
 </div>
 
 >[!NOTE]
@@ -106,7 +105,7 @@ In the video, we see how to quickly use the trace-determinant place to classify 
 <div align="center">
       <a href="https://youtu.be/iz99ah34Eg4">
      <img 
-      src="https://github.com/user-attachments/assets/b7c4354c-0b05-482a-aed1-67ba2def5f00" 
+      src="https://img.youtube.com/vi/iz99ah34Eg4/0.jpg" 
       alt="trace determinant plane" 
       style="width:30%;">
       </a>
