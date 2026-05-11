@@ -53,7 +53,7 @@ Here, we have an increasing amplitude on our cosine oscillations! Here's a plot 
 <img src="https://github.com/user-attachments/assets/09781db8-6b22-4b00-97ac-10aaf5f587a7" alt="resonance" width="600">
 </div>
 
-The oscillations get larger and larger; we call this <ins>resonance</ins>. Eventually, the spring will break! This phenomenon occurs in various systems. We will see some examples in class. 
+The oscillations get larger and larger; we call this <ins>resonance</ins>. Eventually, the spring will break! This phenomenon occurs in various systems. We will see some examples in class. Resonance can also occur (with a slightly different solution also characterized by linear growth in the amplitude of oscillation) if we have a sine forcing term rather than a cosine.
 
 # RLC Circuits
 
