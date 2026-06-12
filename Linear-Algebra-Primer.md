@@ -84,6 +84,9 @@ $$
 
 * The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
 
+* The <ins>trace</ins> of a square matrix is the sum of the elements along the diagonal. 
+
+
 # Determinants
 
 Every *square* matrix is associated with a number called a <ins>determinant</ins>. For larger matrices, computing a determinant can be difficult. But determinants for $\large 2\times 2$ matrices are straightforward:
