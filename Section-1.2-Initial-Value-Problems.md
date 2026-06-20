@@ -7,7 +7,7 @@ We saw in Section 1.1 that DEs typically have infinitely many solutions. Here's 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/a4286e7b-6cc5-4dbb-b2f8-a0ea75c06151" alt="genSol" width="400">
+<img src="https://github.com/user-attachments/assets/464c2eab-a467-4bbb-a9ec-7c20f0dac730" alt="genSol" width="400">
 </div>
 
 How can we know which solution is the solution we care about? Notice that in the plot above, no one solution crosses over another. If we pick any $\large (x,y)$ point, there is only one solution that passes through that point. This fact motivates the following definition:
